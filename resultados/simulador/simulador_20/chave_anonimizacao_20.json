@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "question": "O ano de 1968 foi um divisor de águas na relação entre o Estado brasileiro e a sociedade civil. O regime militar, consolidado após 1964, via no movimento estudantil não apenas uma oposição à gestão universitária, mas um foco de subversão política. Nas ruas e nos diretórios acadêmicos, a pauta estudantil transcendeu as demandas por verbas ou melhorias nas instalações, passando a incorporar o repúdio aos instrumentos de repressão e a exigência pelo retorno do debate público. Esse embate evidenciou a dificuldade do projeto autoritário em conciliar o controle da ordem com a crescente demanda por participação política de diversos setores da sociedade.\n\nConsiderando o contexto histórico de 1968, a atuação do movimento estudantil brasileiro pode ser analisada como uma manifestação de:",
+    "options": "A) O movimento estudantil representava uma oposição política que visava o restabelecimento de direitos civis e o questionamento da legitimidade autoritária do regime.\nB) A pauta de reivindicações dos estudantes restringia-se a questões técnicas de infraestrutura universitária, mantendo-se distante das tensões políticas do período.\nC) A adesão de lideranças estudantis a projetos de centralização administrativa propostos pelo governo militar como forma de solucionar problemas de gestão universitária.\nD) A atuação dos estudantes concentrava-se na manutenção da estabilidade institucional, priorizando a colaboração com o Estado para a preservação da ordem pública.\nE) A estratégia de confronto dos estudantes buscava a substituição do regime militar por uma nova forma de governo centralizado sob controle de lideranças universitárias.",
+    "spec_id": "H15-M-BR",
+    "habilidade": "H15",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "A",
+    "mapa_alternativas": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C",
+      "E": "E"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 2,
+    "question": "A Conferência de Berlim, ocorrida entre 1884 e 1885, não foi o início da presença europeia na África, mas representou a formalização de um processo de ocupação. O encontro reuniu representantes das potências europeias com o objetivo de estabelecer regras para a corrida colonial, evitando que as disputas por territórios africanos degenerassem em conflitos armados diretos entre os países europeus. Nesse processo, o continente foi dividido em esferas de influência, desenhando fronteiras que pouco ou nada consideravam as dinâmicas sociais, étnicas ou históricas das populações que ali viviam. A conferência consolidou, assim, a lógica do imperialismo, na qual a legitimidade da ocupação era conferida pelo reconhecimento mútuo entre os Estados europeus, ignorando a soberania dos povos africanos.\n\nCom base no texto, a Conferência de Berlim foi marcada por qual das seguintes características?",
+    "options": "A) A promoção de uma mediação diplomática destinada a garantir a estabilidade política e a integração econômica das sociedades africanas.\nB) A formalização de um acordo entre potências europeias que estabeleceu regras de ocupação ignorando as estruturas sociais e políticas africanas.\nC) A valorização das fronteiras étnicas e culturais preexistentes como critério fundamental para a demarcação das novas esferas de influência.\nD) O reconhecimento da autonomia das lideranças locais como interlocutoras legítimas nas negociações de partilha.\nE) O foco no desenvolvimento das infraestruturas sociais e educacionais como precondição para a exploração econômica dos territórios.",
+    "spec_id": "H15-F-GL",
+    "habilidade": "H15",
+    "dificuldade_alvo": "facil",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "C",
+      "B": "B",
+      "C": "E",
+      "D": "A",
+      "E": "D"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 3,
+    "question": "Durante a seca de 1915, milhares de famílias do sertão cearense deixaram suas terras e seguiram a pé ou de trem em direção a Fortaleza. Para conter a chegada dos retirantes à capital, o governo estadual criou abarracamentos nos arredores da cidade, onde as famílias recebiam rações e eram mantidas sob vigilância.\n\nCom base no texto, o deslocamento das famílias sertanejas para Fortaleza, durante a seca de 1915, é um exemplo de migração motivada pela:",
+    "options": "A) atração exercida pela expansão das lavouras de café que necessitavam de trabalhadores.\nB) mudança da sede administrativa do governo para uma cidade do interior cearense.\nC) oportunidade de acesso a novas terras férteis localizadas no litoral norte.\nD) busca por postos de trabalho nas indústrias têxteis que se expandiam no interior do estado.\nE) necessidade de buscar meios de subsistência diante da falta de recursos em suas terras de origem.",
+    "spec_id": "H11-F-BR2",
+    "habilidade": "H11",
+    "dificuldade_alvo": "facil",
+    "eixo": "brasil",
+    "gabarito_original": "C",
+    "gabarito_simulador": "E",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "B",
+      "C": "E",
+      "D": "A",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 4,
+    "question": "A Guerra do Vietnã, inserida na lógica de blocos da Guerra Fria, representou para os Estados Unidos não apenas um desafio militar, mas uma profunda crise de legitimidade interna. Conforme o conflito se prolongava e as imagens dos confrontos chegavam diariamente às residências americanas, o consenso sobre a necessidade da contenção do comunismo passou a ser confrontado por uma sociedade civil cada vez mais mobilizada. Esse movimento de oposição, que transcendia as divisões partidárias tradicionais, questionava os fundamentos morais e a eficácia da intervenção, forçando a classe política a lidar com a desconexão entre os objetivos estratégicos globais e o crescente desgaste social provocado pela perda de soldados e pela devastação imposta à população local.\n\nA partir da análise do contexto histórico da Guerra do Vietnã, a crescente resistência interna nos Estados Unidos ao envolvimento militar no Sudeste Asiático reflete, fundamentalmente:",
+    "options": "A) o fortalecimento da cooperação logística entre os grupos civis americanos e as forças guerrilheiras do Vietnã do Norte.\nB) a consolidação da hegemonia regional dos Estados Unidos por meio da diplomacia multilateral e do fortalecimento de alianças militares.\nC) a deslegitimação da narrativa governamental de contenção do comunismo diante da exposição dos custos humanos e políticos do conflito.\nD) a implementação de reformas econômicas baseadas no planejamento centralizado como alternativa ao modelo de desenvolvimento capitalista.\nE) a preservação da estabilidade das instituições políticas do Vietnã do Sul como condição necessária para a paz duradoura na região.",
+    "spec_id": "H15-M-GL",
+    "habilidade": "H15",
+    "dificuldade_alvo": "medio",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "C",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C",
+      "E": "E"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 5,
+    "question": "Durante o apogeu do imperialismo no final do século XIX e início do XX, uma vasta gama de objetos produzidos por sociedades africanas — como máscaras cerimoniais e esculturas votivas — foi levada para centros urbanos europeus. Inicialmente expostos em museus etnográficos sob a ótica da alteridade colonial, esses artefatos foram gradualmente observados por artistas de vanguarda. Para esses criadores, tais objetos tornaram-se referências de uma linguagem visual que contrastava com os cânones da representação ocidental. A simplificação geométrica, a deformação expressiva e a ausência de perspectiva convencional observadas nessas peças ofereceram caminhos alternativos para a experimentação artística, impactando o desenvolvimento de correntes estéticas que buscavam romper com a tradição acadêmica.\n\nA circulação de máscaras e esculturas africanas na Europa, durante o período de expansão imperialista, colocou em contato diferentes sistemas de representação artística. Ao serem retirados de seus contextos rituais e incorporados a coleções europeias, esses objetos foram observados por artistas de vanguarda que buscavam novas formas de expressão. Considerando a diversidade do patrimônio cultural, como essa interação reflete a relação entre diferentes sociedades?",
+    "options": "A) o uso dessas peças na arte moderna europeia resultou na manutenção do papel ritual e do sentido social original dos artefatos em novos contextos.\nB) a circulação dos objetos africanos na Europa promoveu um diálogo de igualdade entre as diversas tradições artísticas e os sistemas culturais de produção.\nC) o interesse dos artistas europeus residia no reconhecimento da diversidade cultural e na valorização das práticas rituais das sociedades de origem dos objetos.\nD) a incorporação de elementos visuais africanos na arte europeia exemplifica o encontro entre diferentes sistemas de representação, desafiando a hegemonia de um padrão estético único.\nE) o contato com a produção artística africana consolidou a permanência dos métodos de representação naturalistas que eram predominantes nas academias de arte europeias.",
+    "spec_id": "H5-M-GL",
+    "habilidade": "H5",
+    "dificuldade_alvo": "medio",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "D",
+    "mapa_alternativas": {
+      "A": "E",
+      "B": "D",
+      "C": "A",
+      "D": "B",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 6,
+    "question": "No início do século XX, a estrutura industrial de São Paulo consolidou-se sobre a exploração intensiva da mão de obra, submetendo mulheres e crianças a jornadas exaustivas e remunerações precarizadas. Em julho de 1917, o cenário de insatisfação culminou em um movimento de paralisação generalizada que transcendia o ambiente das fábricas têxteis, articulando diversas categorias em torno de pautas comuns, como a redução da jornada laboral e o combate à exploração infantil. O evento revelou a capacidade de organização dos trabalhadores diante de um sistema que, até então, impunha unilateralmente as condições de produção.\n\nA partir do contexto apresentado, a mobilização dos trabalhadores paulistanos em 1917 evidencia uma mudança na postura do operariado, caracterizada por:",
+    "options": "A) a especialização das mulheres em atividades rurais, como forma de diversificar a renda das famílias operárias residentes na cidade.\nB) o deslocamento da mão de obra fabril para as regiões cafeeiras, em busca de melhores salários e condições de moradia.\nC) a convergência de diferentes categorias laborais em ações coletivas de resistência, visando a transformação da realidade fabril.\nD) a atuação das operárias na esfera política institucional, através da ocupação de cargos legislativos para a criação de leis trabalhistas.\nE) a conformidade das operárias com as condições laborais impostas, priorizando a estabilidade do emprego diante da instabilidade econômica da época.",
+    "spec_id": "H11-M-BR3",
+    "habilidade": "H11",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "C",
+    "mapa_alternativas": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "E",
+      "E": "A"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 7,
+    "question": "A complexidade do Bumba meu boi maranhense reside na sua capacidade de congregar, em um único ciclo festivo, diferentes cosmologias e narrativas que, historicamente, foram postas em contato no ambiente colonial e pós-colonial. A celebração não é um bloco monolítico, mas um mosaico que integra a musicalidade, os instrumentos e a estrutura coreográfica de matrizes indígenas, africanas e europeias. Ao longo dos séculos, essa manifestação deixou de ser apenas um ritual para se tornar um espaço de encenação da memória social, onde a hierarquia dos personagens, a indumentária e o enredo sobre a morte e a ressurreição do animal funcionam como um espelho das tensões e das alianças entre diferentes grupos sociais, mantendo-se como uma tradição viva que se reinventa a cada temporada.\n\nO Bumba meu boi do Maranhão é uma das expressões mais emblemáticas da cultura brasileira, sendo reconhecido como patrimônio cultural. Considerando o processo de formação dessa manifestação, analise a relação entre essa prática cultural contemporânea e sua historicidade.",
+    "options": "A) A celebração do Bumba meu boi expressa a prevalência de uma estrutura festiva de origem colonial que absorveu, de forma assimétrica, elementos rituais e musicais de matrizes indígenas e africanas.\nB) A importância atual do Bumba meu boi reside fundamentalmente na sua capacidade de atrair investimentos turísticos, consolidando-se como um produto cultural voltado para o consumo de massa.\nC) O reconhecimento do Bumba meu boi como patrimônio cultural tem como principal objetivo a cristalização da manifestação em um formato único, impedindo que novas influências contemporâneas alterem suas características originais.\nD) O Bumba meu boi é uma construção simbólica que articula memórias e identidades, refletindo o encontro e a ressignificação de elementos culturais de diferentes matrizes étnicas ao longo do tempo.\nE) A manutenção da festividade demonstra a resistência das comunidades locais em adotar inovações tecnológicas, preservando uma forma de expressão cultural imune às influências externas.",
+    "spec_id": "H3-M-BR3",
+    "habilidade": "H3",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "A",
+    "gabarito_simulador": "D",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "C",
+      "C": "E",
+      "D": "A",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 8,
+    "question": "A legislação trabalhista brasileira, consolidada na década de 1940, não surgiu como uma concessão isolada, mas como parte de um projeto mais amplo de organização da sociedade e da economia. Ao instituir regras claras para o mercado de trabalho, o Estado buscou não apenas tutelar o trabalhador urbano, protegendo-o de abusos, mas também conferir ao aparato estatal o papel de mediador fundamental entre os interesses patronais e as reivindicações operárias. Nesse cenário, o cotidiano fabril foi reorganizado, transformando a fábrica em um espaço de disciplina produtiva, onde o acesso a direitos básicos, como férias, descanso semanal e carteira assinada, era indissociável da aceitação de uma nova ordem política que desencorajava a autonomia sindical e o conflito direto.\n\nA promulgação da Consolidação das Leis do Trabalho (CLT) em 1943 representou um marco na relação entre o Estado brasileiro e os trabalhadores urbanos. Analisando esse processo, é correto afirmar que a legislação promoveu:",
+    "options": "A) A integração do trabalhador urbano em uma estrutura de direitos mediada pelo Estado, que vinculava a concessão de benefícios à subordinação política e à institucionalização dos conflitos.\nB) A consolidação do poder sindical, que passou a atuar de forma autônoma frente às demandas de aumento salarial das categorias urbanas.\nC) A eliminação das hierarquias no ambiente fabril, promovendo uma gestão democrática que concedia aos operários o controle direto sobre os meios de produção.\nD) A descentralização das decisões sobre jornadas de trabalho, permitindo que cada fábrica estabelecesse suas próprias regras de produtividade e descanso.\nE) A promoção de uma reforma agrária estrutural, que visava deslocar a força de trabalho das fábricas para o campo, garantindo a subsistência familiar.",
+    "spec_id": "H11-M-BR",
+    "habilidade": "H11",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "C",
+    "gabarito_simulador": "A",
+    "mapa_alternativas": {
+      "A": "C",
+      "B": "A",
+      "C": "E",
+      "D": "D",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 9,
+    "question": "O grafismo indígena, longe de ser apenas uma decoração, funciona como uma linguagem complexa que comunica a posição social, a filiação clânica e a inserção do indivíduo no cosmos. Quando essas artes são registradas como patrimônio imaterial, o foco da política de salvaguarda desloca-se da materialidade do objeto — como a pintura em cerâmica ou em tecidos — para os processos de transmissão de conhecimentos. Esse reconhecimento oficial valoriza a vitalidade das tradições orais e a continuidade das práticas rituais que dão sentido aos traços, cores e padrões geométricos, reconhecendo a singularidade e a diversidade das formas de expressão que conectam o presente dos povos indígenas às suas ancestralidades e ao seu território.\n\nO registro oficial de grafismos e artes indígenas como patrimônio cultural imaterial exige a compreensão dessas manifestações não apenas como objetos, mas como expressões da diversidade cultural de diferentes sociedades. Com base no texto, a proteção oficial busca:",
+    "options": "A) Adaptar as dinâmicas rituais para a exibição pública em espaços urbanos, visando a democratização do acesso às artes indígenas.\nB) Padronizar os métodos de produção e as técnicas de execução para garantir a uniformidade estética das artes indígenas.\nC) Estimular a inserção de artefatos artísticos no mercado consumidor para ampliar a visibilidade econômica dessas comunidades.\nD) Promover a preservação estática de coleções de objetos em museus para garantir a salvaguarda da memória material das sociedades.\nE) Valorizar a diversidade de saberes e sistemas de significação que sustentam a singularidade das expressões culturais de cada povo.",
+    "spec_id": "H5-M-BR",
+    "habilidade": "H5",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "C",
+    "gabarito_simulador": "E",
+    "mapa_alternativas": {
+      "A": "E",
+      "B": "A",
+      "C": "B",
+      "D": "D",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 10,
+    "question": "A exploração mineral clandestina em terras indígenas, como a dos Yanomami, constitui um dos desafios mais críticos da atualidade na Amazônia. Longe de ser um evento fortuito ou restrito a ações individuais de subsistência, essa prática articula-se a cadeias produtivas globais que demandam insumos minerais, pressionando as fronteiras de proteção ambiental. A permanência desse cenário revela uma tensão persistente entre a garantia dos direitos territoriais dos povos originários, respaldados por marcos constitucionais, e as pressões por um modelo de desenvolvimento regional que, frequentemente, prioriza a exploração de recursos naturais em detrimento da integridade ecológica e sociocultural. A ineficiência das políticas de controle é agravada por uma rede de logística e financiamento que se infiltra nas lacunas da governança territorial, transformando o território em palco de disputas cujos impactos extrapolam as fronteiras locais, afetando a saúde pública e a conservação da biodiversidade.\n\nConsiderando a dinâmica do garimpo ilegal em terras Yanomami e os desdobramentos socioambientais na Amazônia, avalie a complexidade dessa questão contemporânea.",
+    "options": "A) O agravamento dos conflitos socioambientais em territórios protegidos é consequência direta da rigidez das normas de demarcação de terras, que impedem a integração econômica dessas áreas ao restante do país.\nB) A expansão do garimpo reflete a intersecção entre a demanda global por minerais, a precarização das estruturas de fiscalização e as tensões entre projetos de desenvolvimento regional e a preservação de direitos territoriais originários.\nC) O conflito socioambiental na região Yanomami é motivado primordialmente pelo choque de visões de mundo entre as populações tradicionais e os trabalhadores que buscam sustento na atividade extrativista artesanal.\nD) A persistência da atividade garimpeira em terras protegidas decorre, fundamentalmente, da ausência de mecanismos técnicos de vigilância remota nas áreas florestais.\nE) A solução definitiva para o conflito ambiental na Amazônia reside na promoção de programas de capacitação profissional para que os trabalhadores do garimpo migrem para atividades agrícolas sustentáveis na região.",
+    "spec_id": "H15-D-BR",
+    "habilidade": "H15",
+    "dificuldade_alvo": "dificil",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "E",
+      "B": "B",
+      "C": "C",
+      "D": "A",
+      "E": "D"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 11,
+    "question": "A transição democrática brasileira foi marcada pela promulgação da Lei de Anistia de 1979, um diploma legal que, embora tenha permitido o retorno de exilados e a soltura de presos políticos, consolidou uma interpretação jurídica sobre o alcance da medida que gerou debates persistentes sobre sua abrangência. Décadas mais tarde, a Comissão Nacional da Verdade, instituída em 2012, buscou investigar as graves violações de direitos humanos ocorridas entre 1946 e 1988, produzindo um vasto acervo documental e testimonial. O tensionamento entre esses dois marcos institucionais revela que a construção de uma memória oficial não é um processo neutro, mas um campo de disputa onde se confrontam a necessidade de pactos políticos para a estabilidade da transição e o imperativo ético de reconhecimento das vítimas e responsabilização dos atos violadores.\n\nA tensão entre a Lei de Anistia de 1979 e as diretrizes da Comissão Nacional da Verdade (2012) reflete dilemas fundamentais enfrentados por sociedades que buscam consolidar regimes democráticos após períodos de autoritarismo. Com base no contexto apresentado, como se caracteriza o embate ético-político sobre a memória e a justiça nesse cenário, considerando a importância dos valores éticos na estruturação política?",
+    "options": "A) O debate entre a preservação da Lei de Anistia e as recomendações da Comissão Nacional da Verdade evidencia o conflito entre a valorização da conciliação política como ferramenta de estabilidade e o imperativo ético de responsabilização por violações de direitos, fundamental para a consolidação de valores republicanos.\nB) A tensão observada demonstra que a política e a ética ocupam esferas distintas, sendo a estabilidade institucional um objetivo que deve ser perseguido independentemente de considerações éticas sobre o passado, reservando-se a moralidade apenas para o âmbito privado dos cidadãos.\nC) A controvérsia em torno do legado da ditadura resume-se a uma disputa de narrativas políticas entre grupos ideológicos, sendo a busca por justiça um elemento que, ao não oferecer consenso, compromete a harmonia política necessária para a estruturação do Estado.\nD) A manutenção do status jurídico da Lei de Anistia é uma medida técnica necessária para a estabilidade democrática, pois a revisão de leis pretéritas, independentemente de seu conteúdo ético, é considerada uma ameaça à segurança jurídica indispensável às instituições contemporâneas.\nE) A ênfase na memória coletiva e na verdade histórica é um entrave para a estruturação política de uma sociedade, uma vez que o debate sobre o passado impede que as instituições foquem em consensos pragmáticos que garantam a ordem social no presente.",
+    "spec_id": "H23-D-BR",
+    "habilidade": "H23",
+    "dificuldade_alvo": "dificil",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "A",
+    "mapa_alternativas": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A",
+      "E": "E"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 12,
+    "question": "Nos anos 1990, o sul do Pará concentrou disputas relacionadas à posse e ao uso da terra. Ocupações de áreas rurais foram seguidas por despejos e confrontos, em um contexto marcado pela acentuada concentração fundiária e pelos desafios na implementação da política de reforma agrária no território brasileiro.\n\nAo analisar o cenário de conflitos agrários no sul do Pará durante a década de 1990, observa-se que a dinâmica das ocupações de terra reflete a:",
+    "options": "A) incompatibilidade técnica entre o modelo de produção latifundiário e as práticas de cultivo adotadas por grupos que buscam a ocupação de áreas rurais.\nB) competição direta no mercado de commodities entre diferentes modelos de gestão produtiva pela definição dos preços internacionais dos produtos agrícolas.\nC) dificuldade de adaptação ao manejo de solos e às condições climáticas da região, o que inviabiliza a permanência produtiva nas áreas ocupadas.\nD) contradição estrutural entre o princípio da função social da propriedade e os elevados índices de concentração fundiária, que impulsiona a mobilização por acesso à terra.\nE) disputa regional pelo controle de infraestruturas logísticas e redes de transporte necessárias para o escoamento da produção agropecuária na fronteira agrícola.",
+    "spec_id": "H15-M-BR2",
+    "habilidade": "H15",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "A",
+    "gabarito_simulador": "D",
+    "mapa_alternativas": {
+      "A": "B",
+      "B": "D",
+      "C": "E",
+      "D": "A",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 13,
+    "question": "No Oriente Médio, a configuração territorial e a segurança nacional estão intrinsecamente ligadas à posse e ao controle de recursos estratégicos. Enquanto o petróleo permanece como o principal motor da inserção dessas economias no sistema internacional, a água, devido à sua escassez crônica e caráter transfronteiriço, emerge como uma variável de segurança existencial. As tensões não se limitam à escassez física desses insumos, mas refletem disputas por soberania, onde o controle de bacias hidrográficas e de campos de extração funciona como um mecanismo de projeção de poder. A gestão desses recursos, muitas vezes realizada sem mecanismos de governança transnacional eficazes, transforma a infraestrutura de extração e distribuição em alvos estratégicos, tornando a cooperação regional um desafio diante de interesses estatais divergentes e da busca pela hegemonia local.\n\nConsiderando a dinâmica geopolítica descrita e a natureza dos recursos envolvidos, qual é a dimensão crítica das disputas territoriais no Oriente Médio contemporâneo?",
+    "options": "A) A deficiência técnica na gestão de redes de distribuição hídrica é o fator preponderante para a instabilidade política regional.\nB) A instrumentalização do acesso aos recursos naturais fundamenta estratégias de hegemonia regional e consolidação do poder estatal.\nC) O aumento da pressão demográfica sobre os recursos naturais é o único determinante para os conflitos que assolam a estabilidade da região.\nD) A necessidade de preservação ambiental compartilhada atua como catalisador para a integração política entre as nações do Oriente Médio.\nE) A subordinação da exploração hídrica às oscilações dos preços internacionais do petróleo inviabiliza acordos regionais de cooperação.",
+    "spec_id": "H15-D-GL",
+    "habilidade": "H15",
+    "dificuldade_alvo": "dificil",
+    "eixo": "global",
+    "gabarito_original": "C",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "C",
+      "C": "E",
+      "D": "D",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 14,
+    "question": "A globalização das cadeias produtivas fragmentou o processo de fabricação, deslocando etapas intensivas em mão de obra para países com legislações trabalhistas e ambientais flexíveis. Esse fenômeno, embora tenha integrado mercados, criou um vácuo de governança onde a responsabilidade pelo bem-estar dos trabalhadores tornou-se difusa. O desabamento de edifícios industriais, frequentemente negligenciados em favor da redução de custos operacionais, expõe o conflito entre a lógica da maximização do lucro e a necessidade de salvaguardar direitos fundamentais. A partir desse contexto, o debate político contemporâneo transita da esfera puramente econômica para a exigência de uma arquitetura institucional que vincule a atividade empresarial a compromissos éticos universais, desafiando a soberania das decisões corporativas em escala global.\n\nO desastre do Rana Plaza em 2013, ocorrido em um complexo têxtil que operava sob condições precárias, tornou-se um marco na discussão sobre a globalização econômica. À luz do papel dos valores éticos na estruturação política das sociedades, como se deve avaliar a responsabilidade política diante desse cenário de cadeias produtivas globais?",
+    "options": "A) A autonomia estatal sobrepõe-se a demandas externas, visto que a regulação das condições laborais é uma prerrogativa da organização interna de cada nação.\nB) A prevenção de desastres industriais baseia-se na implementação de programas de responsabilidade social voluntária, que dispensam a necessidade de regulação política estatal.\nC) A integração das cadeias produtivas demanda a internalização de padrões éticos que transcendam as legislações nacionais, estabelecendo a responsabilidade política das empresas como um pilar da governança global.\nD) O controle de riscos nas cadeias de produção globalizadas é uma função do mercado, sendo os consumidores os agentes capazes de punir práticas antiéticas por meio de boicotes.\nE) O desenvolvimento industrial em países emergentes legitima a flexibilização das normas de segurança, priorizando o aumento da produtividade e a inserção competitiva no mercado internacional.",
+    "spec_id": "H23-D-GL",
+    "habilidade": "H23",
+    "dificuldade_alvo": "dificil",
+    "eixo": "global",
+    "gabarito_original": "C",
+    "gabarito_simulador": "C",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "E",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 15,
+    "question": "No contexto sul-africano, a organização do espaço urbano durante o regime de segregação não foi um fenômeno acidental, mas o resultado de um planejamento estratégico que visava a fragmentação do território. Os townships, áreas periféricas destinadas a grupos específicos, foram concebidos como \"cidades-dormitório\" situadas a distâncias consideráveis dos centros econômicos. Essas áreas, caracterizadas pela escassez de investimentos em infraestrutura e serviços básicos, operavam como barreiras físicas e sociais, restringindo o acesso dos moradores a oportunidades de trabalho qualificadas e à vida urbana central. A arquitetura desses espaços, marcada por vias de acesso controladas e densidade populacional elevada, revela uma lógica de gestão que subordinava o planejamento urbano aos imperativos da estratificação racial e do controle da força de trabalho.\n\nCom base no contexto da segregação espacial na África do Sul, avalie o papel dos townships no regime do Apartheid, considerando as estratégias de organização do território.",
+    "options": "A) Resultaram de processos espontâneos de ocupação do solo, refletindo escolhas habitacionais de grupos que buscavam proximidade com as áreas de trabalho industrial.\nB) Atenderam a critérios de planejamento urbano sustentável, priorizando a preservação das áreas verdes ao redor dos centros urbanos para o bem-estar dos moradores.\nC) Consolidaram-se como polos de desenvolvimento socioeconômico, garantindo a integração dos grupos residentes à infraestrutura urbana das metrópoles.\nD) Constituíram-se como enclaves de autonomia política e cultural, que permitiram o florescimento de formas de organização social independentes da tutela estatal.\nE) Funcionaram como dispositivos de controle territorial, restringindo a mobilidade e assegurando a manutenção da hierarquia racial no acesso aos recursos urbanos.",
+    "spec_id": "H11-D-GL",
+    "habilidade": "H11",
+    "dificuldade_alvo": "dificil",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "E",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "E",
+      "C": "A",
+      "D": "C",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 16,
+    "question": "O Quilombo dos Palmares não deve ser compreendido como um refúgio de escravizados fugidos, mas como um projeto de sociedade que emergiu no contexto das tensões do período colonial. A Serra da Barriga serviu de palco para a confluência de indivíduos originários de diversas regiões da África, cujas bagagens culturais foram reconfiguradas diante da necessidade de sobrevivência. A estabilidade política e o crescimento demográfico de Palmares dependiam, em grande medida, da mediação entre os conhecimentos agrícolas trazidos pelos africanos, a apropriação de técnicas de defesa e a negociação constante com os povoados coloniais vizinhos, estabelecendo um sistema complexo de trocas que desafiava a lógica do domínio colonial.\n\nO Quilombo dos Palmares, ao longo do século XVII, tornou-se um símbolo de resistência ao sistema colonial. Considerando a complexidade da formação dessa sociedade, como se pode avaliar o papel das práticas culturais e organizacionais dos grupos que compuseram Palmares em relação à sua permanência no tempo e no espaço?",
+    "options": "A) A estrutura política de Palmares configurou-se pela transposição direta de hierarquias de linhagem das sociedades da África Centro-Ocidental, consolidando o poder através da manutenção de tradições ancestrais inalteradas.\nB) A longevidade do quilombo resultou da capacidade de seus habitantes em sintetizar diferentes tradições culturais e conhecimentos técnicos para adaptar-se ao ambiente da Serra da Barriga.\nC) A organização social de Palmares encontrou barreiras para sua manutenção a longo prazo devido às limitações impostas pela geografia da Serra da Barriga e pela fragilidade das redes de comunicação internas.\nD) A resistência palmarina pautou-se pelo fortalecimento de milícias armadas, priorizando a preparação para o conflito bélico em detrimento da estruturação de sistemas produtivos agrícolas.\nE) O distanciamento das redes de comércio regional foi a estratégia central para garantir a autonomia produtiva e proteger os recursos coletivos da cobiça dos colonizadores.",
+    "spec_id": "H11-D-BR",
+    "habilidade": "H11",
+    "dificuldade_alvo": "dificil",
+    "eixo": "brasil",
+    "gabarito_original": "C",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "C",
+      "C": "E",
+      "D": "D",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 17,
+    "question": "O episódio de 1969, em Nova York, transcendeu o confronto imediato com a autoridade policial, consolidando-se como um marco na exigência de que o Estado reconhecesse a dignidade de sujeitos até então marginalizados. Esse movimento forçou uma revisão dos critérios éticos que sustentavam a legislação da época, deslocando o foco da repressão normativa para a proteção da liberdade individual como um valor indispensável à legitimidade das instituições políticas contemporâneas.\n\nConsiderando o papel dos movimentos sociais na transformação das normas sociais e políticas, o episódio descrito ilustra uma mudança na compreensão da ética política, pois revela que:",
+    "options": "A) A estabilidade das instituições políticas depende prioritariamente da preservação das normas de controle social, desconsiderando as demandas por reconhecimento de novos sujeitos de direito.\nB) A estruturação política das sociedades modernas exige a imposição de uma moralidade homogênea, que busca padronizar o comportamento de todos os cidadãos.\nC) As mudanças legislativas constituem processos de adaptação pragmática, desvinculados de reflexões sobre a justiça social ou a ética das relações interpessoais.\nD) A esfera pública deve ser regida por critérios técnicos e administrativos, dissociando o debate sobre valores morais da estruturação das instituições democráticas.\nE) A reconfiguração da cidadania pressupõe a incorporação de valores de alteridade e reconhecimento, fundamentais para a legitimidade das instituições democráticas.",
+    "spec_id": "H23-M-GL2",
+    "habilidade": "H23",
+    "dificuldade_alvo": "medio",
+    "eixo": "global",
+    "gabarito_original": "C",
+    "gabarito_simulador": "E",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "E",
+      "C": "D",
+      "D": "B",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 18,
+    "question": "No decorrer do século XIX, a paisagem urbana inglesa foi transformada pela proliferação das chaminés e pelo incessante movimento das máquinas a vapor. Dentro das fábricas, não se tratava apenas de mudar a técnica produtiva, mas de instaurar um novo ordenamento da vida. O trabalhador, antes habituado ao ciclo das estações ou às jornadas flexíveis do artesanato, viu-se submetido ao rigor do relógio. A pontualidade e a vigilância constante tornaram-se pilares indispensáveis para o funcionamento da engrenagem produtiva, moldando não apenas o comportamento dentro da fábrica, mas também a percepção de si mesmo e do tempo fora dos portões.\n\nA partir da análise do texto sobre o cotidiano operário no século XIX, é possível identificar que a inserção desses trabalhadores no ambiente industrial provocou mudanças significativas em suas práticas sociais. Nesse contexto, a transformação mais profunda vivenciada por esse grupo foi:",
+    "options": "A) o ambiente das fábricas favoreceu a continuidade das formas tradicionais de solidariedade e autonomia dos trabalhadores artesanais.\nB) a urbanização acelerada proporcionou aos trabalhadores melhores condições de moradia e maior acesso a espaços de lazer comunitário.\nC) a intervenção estatal nas fábricas garantiu a preservação da saúde dos trabalhadores, equilibrando as demandas da produção industrial.\nD) a imposição da disciplina fabril reconfigurou a vivência do tempo, subordinando o cotidiano operário à lógica da produtividade mecanizada.\nE) o domínio tecnológico das máquinas permitiu aos operários maior controle sobre o seu ritmo de produção diário.",
+    "spec_id": "H11-M-GL",
+    "habilidade": "H11",
+    "dificuldade_alvo": "medio",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "D",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "C",
+      "C": "E",
+      "D": "B",
+      "E": "A"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 19,
+    "question": "O Cais do Valongo, principal porto de entrada de africanos escravizados nas Américas, permaneceu soterrado por décadas sob o aterro urbano da zona portuária do Rio de Janeiro. Sua redescoberta e posterior reconhecimento como patrimônio cultural provocaram um debate sobre a natureza da memória nacional. Diferente de monumentos que celebram grandes feitos ou personagens históricos, o Valongo impõe ao tecido urbano a presença física de um passado marcado pelo trauma, pela violência do tráfico transatlântico e pela resistência dos povos diaspóricos. O sítio deixou de ser apenas um vestígio arqueológico para se tornar um espaço de preservação da memória, onde se busca o reconhecimento da herança africana como componente fundamental da diversidade que compõe a sociedade brasileira.\n\nA inscrição do Cais do Valongo na lista de Patrimônio Mundial pela UNESCO, em 2017, transcendeu a relevância arqueológica das estruturas de pedra encontradas no Rio de Janeiro. Considerando as manifestações do patrimônio cultural e a diversidade das sociedades, de que modo o reconhecimento desse sítio contribui para a representação da memória coletiva?",
+    "options": "A) A valorização do sítio como evidência técnica da eficiência logística e do desenvolvimento tecnológico dos portos de entrada.\nB) A promoção de uma síntese cultural que busca unificar as diversas origens da população brasileira em um único padrão identitário.\nC) A valorização da pluralidade de experiências da diáspora africana, garantindo visibilidade a sujeitos e culturas historicamente marginalizados na memória nacional.\nD) A exaltação da infraestrutura portuária como um marco de integração econômica e modernização arquitetônica do período colonial.\nE) A preservação da cultura material das elites administrativas que viabilizaram a logística do tráfico transatlântico na capital imperial.",
+    "spec_id": "H5-D-BR",
+    "habilidade": "H5",
+    "dificuldade_alvo": "dificil",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "C",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "E",
+      "C": "B",
+      "D": "A",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 20,
+    "question": "O palácio de Alhambra, em Granada, é uma das expressões máximas da arquitetura produzida sob domínio islâmico na Península Ibérica. Suas construções refletem uma sofisticada integração entre espaços internos e jardins, onde a luz, a água e os materiais construtivos são manipulados para criar ambientes de serenidade. A decoração, marcada por intrincados desenhos que se repetem harmoniosamente, revela uma concepção artística que privilegia a abstração e a complexidade visual em detrimento da figuração direta.\n\nO palácio de Alhambra, em Granada, é uma das expressões máximas da arquitetura produzida sob domínio islâmico na Península Ibérica. Suas construções refletem uma sofisticada integração entre espaços internos e jardins, onde a luz, a água e os materiais construtivos são manipulados para criar ambientes de serenidade. A decoração, marcada por intrincados desenhos que se repetem harmoniosamente, revela uma concepção artística que privilegia a abstração e a complexidade visual em detrimento da figuração direta.\\n\\nDe acordo com o texto, qual é a principal característica da concepção artística da arquitetura descrita?",
+    "options": "A) A preferência por padrões geométricos e abstração em vez de figuras humanas.\nB) A ênfase na representação realista de figuras humanas e cenas do cotidiano nas paredes.\nC) A adoção de técnicas construtivas típicas do estilo gótico europeu na organização dos espaços.\nD) A construção de espaços despojados, funcionais e sem qualquer tipo de ornamentação interna.\nE) O fechamento hermético das construções, evitando qualquer contato com o ambiente externo.",
+    "spec_id": "H5-F-GL",
+    "habilidade": "H5",
+    "dificuldade_alvo": "facil",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "A",
+    "mapa_alternativas": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D",
+      "E": "E"
+    },
+    "seed": 20261202
+  }
+]

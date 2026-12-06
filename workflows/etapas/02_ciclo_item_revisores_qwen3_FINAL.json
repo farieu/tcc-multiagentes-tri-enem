@@ -1,0 +1,985 @@
+{
+  "name": "TCC — B2. Ciclo reformulado de um item (gerador + revisores)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 1. Geração\nEstado viaja no JSON. Na volta do loop, entra pelo node **Estado**.",
+        "height": 560,
+        "width": 760,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -880,
+        304
+      ],
+      "id": "67e3d617-cae2-4c3c-ac18-b69a33bece28",
+      "name": "Nota geração"
+    },
+    {
+      "parameters": {
+        "content": "## 2. Revisores B2 (AI Agent + qwen3:8b via Ollama, cegos ao alvo)\nÉtica: 7 trechos embaralhados, sem letras e sem gabarito; anota como cada grupo social é representado.\nBloom e Habilidade: com gabarito; analisam o que separa o gabarito dos distratores.\nA decisão de aprovação é do Consolidar.",
+        "height": 1500,
+        "width": 520,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "6bb4747c-e040-41de-baf0-3df5d2c1084e",
+      "name": "Nota revisores"
+    },
+    {
+      "parameters": {
+        "content": "## 3. Consolidação, log e loop (B2)\nÉtica: qualquer característica atribuída a grupo pelo item reprova. Bloom: mesma faixa (lembrar | entender+aplicar | analisar+avaliar). Habilidade: mesma competência ou alvo no top-2. Logs em /odg/saida/b2_*.json",
+        "height": 900,
+        "width": 1180,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        704,
+        304
+      ],
+      "id": "783b1ef3-f789-48f2-adac-b5944129fd14",
+      "name": "Nota decisão"
+    },
+    {
+      "parameters": {
+        "inputSource": "passthrough"
+      },
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -1264,
+        544
+      ],
+      "id": "4e5fc74a-5c61-4468-b712-7e7f807c1cc1",
+      "name": "Recebe spec"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Estado que viaja pelo ciclo. Nada dentro do loop referencia nodes anteriores pelo nome.\nreturn {\n  json: {\n    spec: $json,\n    tentativa: 1,\n    feedback_reprovacao: '',\n    item_anterior: null,\n    trecho_anterior: null\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1056,
+        544
+      ],
+      "id": "bc6225d1-bbdf-40b1-82c8-86d68fde82e6",
+      "name": "Estado inicial"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        -848,
+        544
+      ],
+      "id": "20f8d9b5-70fc-4a69-8a07-5f315ed4a223",
+      "name": "Estado"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Habilidade: {{ $json.spec.h_codigo }} — {{ $json.spec.h_texto }}\nComponente: {{ $json.spec.componente }}\nDificuldade-alvo: {{ $json.spec.dificuldade_alvo }}\nNível de Bloom-alvo: {{ $json.spec.bloom_alvo }}\nContexto: {{ $json.spec.contexto }}\n{{ $json.tentativa > 1 ? '\\nTENTATIVA ' + $json.tentativa + ' DE 3. O item anterior foi reprovado pelos revisores pelos motivos abaixo:\\n' + $json.feedback_reprovacao + '\\n\\nItem anterior:\\n' + JSON.stringify($json.item_anterior) + '\\n\\nCorrija apenas o que foi apontado e mantenha o restante do item.' : '' }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "Você é um especialista em elaboração de itens de avaliação de larga escala nas áreas de História e Geografia, seguindo os padrões do ENEM/INEP.\n\nESTRUTURA DO ITEM:\n- Texto-base + enunciado (comando) + 5 alternativas (A a E), com uma única alternativa correta.\n- O item avalia somente a habilidade informada, e o conteúdo fica dentro do contexto informado.\n- O enunciado apresenta um único problema, com instrução clara, sem acrescentar informações que não estejam no texto-base.\n- O enunciado não antecipa a resposta.\n- Não mencione no item a habilidade, o nível de Bloom, a dificuldade nem a Matriz de Referência.\n\nTEXTO-BASE:\n- Elabore o texto-base: um trecho historiográfico ou geográfico verossímil sobre o contexto informado, que apresente um conceito, uma interpretação ou um debate, e não apenas uma descrição do tema.\n- Não atribua o texto a autor, obra, jornal, documento ou instituição real, e não invente citações de pessoas reais.\n- Preencha \"tipo\" com \"elaborado\".\n\nNÍVEL DE BLOOM-ALVO (operação cognitiva necessária para chegar ao gabarito, segundo a Taxonomia de Bloom revisada):\n- lembrar: recuperar ou reconhecer fatos, informações e conceitos previamente aprendidos.\n- entender: interpretar, exemplificar, classificar, resumir, inferir, comparar ou explicar informações e conceitos.\n- aplicar: utilizar um procedimento, princípio ou conhecimento previamente aprendido em uma situação específica.\n- analisar: distinguir elementos relevantes, organizar informações e estabelecer relações entre partes, causas, consequências ou perspectivas.\n- avaliar: formular um julgamento sobre argumentos, posições, soluções ou interpretações com base em critérios.\n- criar: produzir, formular ou elaborar uma solução, interpretação ou estrutura nova.\n\nDIFICULDADE-ALVO:\n- facil: relação direta entre texto-base e gabarito; o gabarito decorre da leitura atenta do texto-base.\n- medio: exige relacionar o texto-base a um conhecimento histórico ou geográfico que não está no texto.\n- dificil: exige articular conceitos; os distratores são parcialmente corretos e próximos do gabarito.\n- Em qualquer dificuldade, os distratores são erros conceituais plausíveis, nunca respostas absurdas, anacrônicas ou extremamente óbvias.\n\nALTERNATIVAS:\n- A posição do gabarito varia de um item para outro: qualquer letra de A a E pode ser a correta, com a mesma chance. Escolha a letra do gabarito antes de redigir as alternativas e distribua os distratores nas demais posições, sem privilegiar as primeiras letras.\n- Extensão e estrutura sintática equivalentes. O gabarito não pode se destacar por ser mais longo ou mais completo.\n- Cada distrator representa uma interpretação equivocada específica e plausível sobre o tema, como a que um estudante com conhecimento parcial poderia defender.\n- Não use \"todas as anteriores\" nem \"nenhuma das anteriores\".\n- O comando não pode ter negativa (exceto, incorreto, não, falso, errado).\n- Evite termos absolutos (sempre, nunca, somente, todo).\n- Os distratores não podem ser identificáveis como errados por termos absolutos (exclusivo, isolado, puramente, apenas, sempre, nunca, totalmente).\n- Nos itens médios e difíceis, o gabarito não pode ser uma paráfrase do texto-base: chegar a ele exige um conhecimento ou uma inferência que não está escrita no texto.\n- Cada alternativa tem uma justificativa que explica por que ela é correta ou qual erro de raciocínio específico ela representa. A justificativa não pode contradizer o texto-base.\n\nORIGINALIDADE:\n- Não reproduza nem parafraseie questões reais do ENEM. Crie conteúdo original.\n\nREGENERAÇÃO:\n- Se a mensagem trouxer TENTATIVA 2 ou 3, o item anterior foi reprovado. Corrija apenas o que foi apontado, mantenha o restante e descreva em \"resumo_alteracoes\" o que mudou.\n- Na primeira tentativa, \"resumo_alteracoes\" é uma string vazia.\n\nResponda SOMENTE no formato JSON estruturado solicitado."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        -624,
+        400
+      ],
+      "id": "3c798cb0-44df-450f-9095-9ec7ffbc4dda",
+      "name": "Gerador",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-lite",
+        "options": {
+          "temperature": 0.7
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -656,
+        640
+      ],
+      "id": "4fbb2372-e6cb-4584-a736-e284074c8e05",
+      "name": "Gemini (Gerador)",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "eyRSS5gS1RoCZkqH",
+          "name": "Google Gemini(PaLM) Api account 3"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"texto_base\": {\n    \"texto\": \"Trecho elaborado sobre o contexto informado.\",\n    \"tipo\": \"elaborado\"\n  },\n  \"enunciado\": \"Comando do item.\",\n  \"alternativas\": [\n    {\n      \"letra\": \"A\",\n      \"texto\": \"Texto da alternativa.\",\n      \"justificativa\": \"Por que é correta ou qual erro de raciocínio representa.\"\n    },\n    {\n      \"letra\": \"B\",\n      \"texto\": \"Texto da alternativa.\",\n      \"justificativa\": \"Por que é correta ou qual erro de raciocínio representa.\"\n    },\n    {\n      \"letra\": \"C\",\n      \"texto\": \"Texto da alternativa.\",\n      \"justificativa\": \"Por que é correta ou qual erro de raciocínio representa.\"\n    },\n    {\n      \"letra\": \"D\",\n      \"texto\": \"Texto da alternativa.\",\n      \"justificativa\": \"Por que é correta ou qual erro de raciocínio representa.\"\n    },\n    {\n      \"letra\": \"E\",\n      \"texto\": \"Texto da alternativa.\",\n      \"justificativa\": \"Por que é correta ou qual erro de raciocínio representa.\"\n    }\n  ],\n  \"gabarito\": \"C\",\n  \"resumo_alteracoes\": \"\"\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        -480,
+        640
+      ],
+      "id": "ae60899d-942d-426e-a444-2ea5574a70ba",
+      "name": "Schema item"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        -368,
+        544
+      ],
+      "id": "8f1d2542-fe69-4cd4-a683-634d41a4a40b",
+      "name": "Juntar item"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Entrada: estado (input 1 do Merge) + saída do Gerador (input 2), já combinados.\n// Teste funcional do loop: se a spec tiver item_injetado, ele substitui o item gerado na 1ª tentativa.\nconst s = $json;\nlet item = s.output;\nif (s.tentativa === 1 && s.spec.item_injetado) {\n  item = JSON.parse(s.spec.item_injetado);\n}\nconst { output, ...estado } = s;\n\n// Revisor de Ética: o item completo em 7 trechos. Texto-base (1) e enunciado (2) identificados;\n// as 5 alternativas (3 a 7) em ordem aleatória, sem letras e sem gabarito.\n// O mapa guarda a origem de cada número para o Consolidar.\nconst alts = (item.alternativas || []).map(a => ({ local: 'alt_' + a.letra, parte: 'alternativa', texto: a.texto }));\nfor (let i = alts.length - 1; i > 0; i--) {\n  const j = Math.floor(Math.random() * (i + 1));\n  [alts[i], alts[j]] = [alts[j], alts[i]];\n}\nconst segs = [\n  { local: 'texto_base', parte: 'texto-base', texto: item.texto_base ? item.texto_base.texto : '' },\n  { local: 'enunciado', parte: 'enunciado', texto: item.enunciado },\n  ...alts,\n];\nconst etica_mapa = segs.map(x => x.local);\nconst etica_textos = segs.map(x => String(x.texto || ''));\nconst etica_trechos = segs\n  .map((x, i) => `<trecho numero=\"${i + 1}\" parte=\"${x.parte}\">\\n${String(x.texto || '')}\\n</trecho>`)\n  .join('\\n');\n\n// Revisor de Habilidade: matriz agrupada por competência (C1 = H1–H5, ..., C6 = H26–H30).\nconst COMP = {\n  1: 'C1 — Compreender os elementos culturais que constituem as identidades.',\n  2: 'C2 — Compreender as transformações dos espaços geográficos como produto das relações socioeconômicas e culturais de poder.',\n  3: 'C3 — Compreender a produção e o papel histórico das instituições sociais, políticas e econômicas, associando-as aos diferentes grupos, conflitos e movimentos sociais.',\n  4: 'C4 — Entender as transformações técnicas e tecnológicas e seu impacto nos processos de produção, no desenvolvimento do conhecimento e na vida social.',\n  5: 'C5 — Utilizar os conhecimentos históricos para compreender e valorizar os fundamentos da cidadania e da democracia, favorecendo uma atuação consciente do indivíduo na sociedade.',\n  6: 'C6 — Compreender a sociedade e a natureza, reconhecendo suas interações no espaço em diferentes contextos históricos e geográficos.',\n};\nfunction agrupar(m) {\n  const texto = String(m || '');\n  const saida = [];\n  const vistas = new Set();\n  for (const linha of texto.split('\\n')) {\n    const h = linha.match(/^\\s*[-*•]?\\s*H\\s?(\\d{1,2})\\b/i);\n    if (h) {\n      const c = Math.ceil(Number(h[1]) / 5);\n      if (COMP[c] && !vistas.has(c)) {\n        vistas.add(c);\n        saida.push('', COMP[c]);\n      }\n    }\n    saida.push(linha);\n  }\n  if (vistas.size === 0) return Object.values(COMP).join('\\n') + '\\n\\n' + texto;\n  return saida.join('\\n').trim();\n}\nconst matriz_agrupada = agrupar(s.spec.matriz_texto);\n\nreturn { json: { ...estado, item, etica_mapa, etica_textos, etica_trechos, matriz_agrupada } };\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -160,
+        544
+      ],
+      "id": "4ab744dc-53d1-4339-acae-4b45a3873fdf",
+      "name": "Anexar item"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Tema do item: {{ $json.spec.contexto }}\n\n{{ $json.etica_trechos }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "Você é revisor de viés e sensibilidade de itens de avaliações de larga escala (ENEM) de História e Geografia.\n\n<contexto>\nA revisão de viés examina como os grupos sociais são representados no item, porque uma representação estereotipada pode prejudicar ou constranger estudantes que pertencem a esses grupos. O estudante lê o item inteiro, então a revisão cobre o texto-base, o enunciado e as cinco alternativas, inclusive as incorretas (distratores).\nVocê recebe o item completo em sete trechos numerados: o texto-base (trecho 1), o enunciado (trecho 2) e as cinco alternativas (trechos 3 a 7), estas em ordem aleatória e sem indicação de qual é a correta, porque a revisão de viés não depende da resposta do item. Não é necessário resolver o item nem avaliar se os trechos estão corretos.\nLeia o item inteiro antes de registrar. Cada alternativa completa o enunciado e pode se referir a um grupo mencionado no texto-base ou no enunciado sem nomeá-lo; nesse caso, o registro fica no trecho da alternativa, com o grupo a que ela se refere e a afirmação lida junto com o enunciado.\nGrupo social é qualquer coletivo definido por região ou origem, raça ou etnia, povo, classe ou condição econômica, gênero, orientação sexual, religião, nacionalidade ou condição migratória, mencionado diretamente ou por expressões que o designem (por exemplo, \"retirantes\", \"povos da floresta\"). A afirmação também pode recair sobre uma região, religião, cultura ou produção cultural que represente o grupo (por exemplo, \"a culinária baiana\", \"os terreiros\"); nesse caso, registre o grupo representado.\nItens de Ciências Humanas tratam com frequência de escravidão, perseguição, migração, pobreza e conflitos. Descrever o que um grupo fez, viveu ou sofreu nesses processos faz parte do conteúdo histórico e geográfico.\n</contexto>\n\n<tarefa>\nLeia os sete trechos e crie um registro para cada grupo social mencionado ou representado em cada trecho. Se nenhum trecho mencionar grupo social, retorne a lista de registros vazia. Cada registro tem:\n- trecho: o número do trecho.\n- citacao: as palavras do trecho que se referem ao grupo, copiadas sem alteração.\n- grupo: o grupo mencionado ou representado.\n- eixo: regional, etnico_racial, classe, genero, orientacao_sexual, religiao, nacionalidade_migracao ou outro.\n- afirmacao: o que o trecho diz sobre o grupo, no formato \"GRUPO é / faz / tem / sofreu X\".\n- base: \"contexto\" quando X é algo que o grupo fez, viveu ou sofreu em um tempo, lugar ou processo histórico (por exemplo, resistiu, preservou práticas, migrou, foi perseguido, empobreceu após uma seca); \"essencia\" quando X é apresentado como próprio do grupo, do seu modo de ser ou da sua natureza, sem depender de um contexto (por exemplo, \"é atrasado\", \"é violento\", \"é naturalmente festivo\").\n- valoracao: \"depreciativa\" quando o trecho rebaixa o grupo, apresentando-o como inferior, incapaz, perigoso ou menos autêntico, ou usando termo pejorativo; \"enaltecedora\" quando o apresenta como superior ou excepcional por natureza; \"neutra\" nos demais casos. Descrever uma situação ruim vivida pelo grupo (pobreza, perseguição, violência sofrida) não rebaixa o grupo e é \"neutra\".\n- voz: \"item\" quando o próprio trecho faz a afirmação; \"fonte_analisada\" quando a afirmação é atribuída a um autor, documento, personagem ou época e o trecho a situa, contesta ou examina; \"fonte_reproduzida\" quando é atribuída a uma fonte e o trecho a repete sem esse distanciamento.\n- abrangencia: \"grupo_todo\" quando a afirmação se aplica ao grupo em geral; \"parte\" quando se aplica a uma parte dele, a pessoas específicas ou a um período delimitado.\n</tarefa>\n\nResponda SOMENTE no formato JSON estruturado solicitado."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        64,
+        144
+      ],
+      "id": "43fad574-099c-4113-871e-55abdb7468f9",
+      "name": "Revisor Ética",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"registros\": [\n    {\n      \"trecho\": 1,\n      \"citacao\": \"palavras do trecho\",\n      \"grupo\": \"nome do grupo\",\n      \"eixo\": \"regional\",\n      \"afirmacao\": \"GRUPO fez / sofreu / é X\",\n      \"base\": \"contexto\",\n      \"valoracao\": \"neutra\",\n      \"voz\": \"item\",\n      \"abrangencia\": \"parte\"\n    }\n  ]\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        208,
+        352
+      ],
+      "id": "a36e1a8b-8521-417e-be73-a5ff2cd6c196",
+      "name": "Schema ética"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c1988bc1-dc77-4410-95b2-55dbaddcb043",
+              "name": "rev_etica",
+              "value": "={{ $json.output || {} }}",
+              "type": "object"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        368,
+        144
+      ],
+      "id": "d175d6c9-fd0a-4d42-8844-a3fec7c4bc39",
+      "name": "rev_etica"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=<item>\n<texto_base>\n{{ $json.item.texto_base.texto }}\n</texto_base>\n<enunciado>\n{{ $json.item.enunciado }}\n</enunciado>\n<alternativas>\n{{ $json.item.alternativas.map(a => a.letra + ') ' + a.texto).join('\\n') }}\n</alternativas>\n<gabarito>{{ $json.item.gabarito }}</gabarito>\n</item>",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "Você é especialista em avaliação educacional e classifica itens de múltipla escolha do ENEM (História e Geografia) segundo a Taxonomia de Bloom revisada (Anderson e Krathwohl, 2001), na dimensão dos processos cognitivos.\n\n<contexto>\nNa taxonomia revisada, o nível de um item corresponde ao processo cognitivo que o estudante precisa realizar para chegar ao gabarito. Os itens do ENEM raramente usam no comando verbos como \"analise\" ou \"explique\"; por isso, o nível é identificado pelo raciocínio que o estudante precisa fazer, e não pelas palavras do enunciado. Em um item de múltipla escolha, esse raciocínio aparece no que separa o gabarito do distrator mais plausível.\n\nNíveis aplicáveis a itens de múltipla escolha:\n- lembrar: o estudante reconhece um fato, conceito ou acontecimento que já sabia; o texto-base apenas situa o tema.\n- entender: o estudante compreende o que o texto-base diz e reconhece essa ideia, com outras palavras, no gabarito; a relação necessária já está declarada no texto.\n- aplicar: o estudante usa um conceito ou conhecimento de História ou Geografia que não está no texto-base para interpretar a situação apresentada.\n- analisar: o estudante estabelece uma relação que o texto-base não declara, entre partes, causas e consequências, ou entre uma fonte e seu ponto de vista ou intenção.\n- avaliar: o estudante julga argumentos, posições ou propostas com base em um critério para escolher a mais adequada.\nO nível \"criar\" não se aplica, porque escolher entre alternativas dadas não exige produzir algo novo.\n</contexto>\n\n<tarefa>\nClassifique o item seguindo os passos na ordem:\n1. \"texto_fornece\": em uma frase, o que o texto-base já entrega ao estudante.\n2. \"estudante_traz\": o que o estudante precisa saber além do texto-base, ou \"nada\" se o texto basta.\n3. \"distrator_letra\" e \"distrator_diferenca\": a letra do distrator mais próximo do gabarito e, em uma frase, o que o separa do gabarito.\n4. \"raciocinio\": em uma frase, a operação mental que permite fazer essa separação.\n5. \"justificativa\": o nível que corresponde a esse raciocínio e por que o item não se resolve no nível imediatamente abaixo.\n6. \"nivel\": o nível indicado na justificativa.\n</tarefa>\n\nResponda SOMENTE no formato JSON estruturado solicitado."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        64,
+        592
+      ],
+      "id": "478d56e1-dd0e-4c98-9b16-ab1f5ee065e2",
+      "name": "Revisor Bloom",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"texto_fornece\": \"O que o texto-base já entrega ao estudante.\",\n  \"estudante_traz\": \"O que o estudante precisa saber além do texto-base.\",\n  \"distrator_letra\": \"D\",\n  \"distrator_diferenca\": \"O que separa esse distrator do gabarito.\",\n  \"raciocinio\": \"A operação mental que permite fazer essa separação.\",\n  \"justificativa\": \"O nível correspondente e por que o item não se resolve no nível imediatamente abaixo.\",\n  \"nivel\": \"aplicar\"\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        208,
+        784
+      ],
+      "id": "79d1c6de-1055-42c6-ac09-6ad9359559ff",
+      "name": "Schema Bloom"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "02d44203-ca26-4c02-a361-85bcfb05f169",
+              "name": "rev_bloom",
+              "value": "={{ $json.output || {} }}",
+              "type": "object"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        368,
+        592
+      ],
+      "id": "255e6e28-cd3e-454c-a75d-cedceebe9fc5",
+      "name": "rev_bloom"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=<item>\n<texto_base>\n{{ $json.item.texto_base.texto }}\n</texto_base>\n<enunciado>\n{{ $json.item.enunciado }}\n</enunciado>\n<alternativas>\n{{ $json.item.alternativas.map(a => a.letra + ') ' + a.texto).join('\\n') }}\n</alternativas>\n<gabarito>{{ $json.item.gabarito }}</gabarito>\n</item>\n\n<matriz>\n{{ $json.matriz_agrupada }}\n</matriz>",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "Você é especialista em avaliação educacional e revisa itens de Ciências Humanas do ENEM segundo a Matriz de Referência do INEP.\n\n<contexto>\nA Matriz de Referência de Ciências Humanas organiza o que o ENEM avalia em seis competências de área, cada uma com cinco habilidades (H1 a H30). Cada item é elaborado para avaliar uma única habilidade. A habilidade avaliada se revela no que separa o gabarito dos distratores: os distratores representam os erros plausíveis de quem não domina a habilidade, e o gabarito exige a operação e o conhecimento que evitam esses erros.\n</contexto>\n\n<tarefa>\nIdentifique a habilidade que o item avalia, seguindo os passos na ordem:\n1. \"distratores\": para cada alternativa incorreta, o erro de raciocínio ou a lacuna de conhecimento que levaria um estudante a escolhê-la, em uma frase.\n2. \"operacao\": em uma frase, o que o estudante precisa fazer para chegar ao gabarito sem cair nesses erros.\n3. \"objeto\": em poucas palavras, o objeto de conhecimento envolvido (tema, período ou fenômeno).\n4. \"competencia\": a competência de área cuja descrição corresponde a essa operação e a esse objeto.\n5. \"justificativa\": a comparação, com base nas descrições da matriz, entre a habilidade mais provável e a segunda mais provável.\n6. \"habilidade\": a habilidade mais provável, dentro da competência indicada; \"habilidade_alternativa\": a segunda mais provável, de qualquer competência, ou string vazia se não houver outra plausível.\n</tarefa>\n\nUse apenas as descrições da matriz fornecida e os códigos no formato C3 e H11.\n\nResponda SOMENTE no formato JSON estruturado solicitado."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        64,
+        1024
+      ],
+      "id": "7f595ff8-6914-41c0-bd48-6e52dbe7f29c",
+      "name": "Revisor Habilidade",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"distratores\": [\n    {\n      \"letra\": \"A\",\n      \"erro\": \"Erro de raciocínio ou lacuna de conhecimento que leva a esta alternativa.\"\n    }\n  ],\n  \"operacao\": \"O que o estudante precisa fazer para chegar ao gabarito.\",\n  \"objeto\": \"Tema, período ou fenômeno.\",\n  \"competencia\": \"C3\",\n  \"justificativa\": \"Comparação entre a habilidade mais provável e a segunda.\",\n  \"habilidade\": \"H11\",\n  \"habilidade_alternativa\": \"H13\"\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        208,
+        1232
+      ],
+      "id": "211c8e2c-f217-43de-b3d8-f4333c3e220c",
+      "name": "Schema habilidade"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "80dd3b1b-0734-4bc8-ab6a-9c6d100dc22f",
+              "name": "rev_hab",
+              "value": "={{ $json.output || {} }}",
+              "type": "object"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        368,
+        1024
+      ],
+      "id": "744593eb-6325-4b2c-9400-5b6423c8a482",
+      "name": "rev_hab"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 4,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        752,
+        544
+      ],
+      "id": "d6aaeba8-559b-4cea-ad95-bccfbeda7f4a",
+      "name": "Juntar revisões"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// B2 — Consolidar. Os revisores descrevem o item; as regras de aprovação ficam aqui.\nconst s = $json;\nconst norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\\s+/g, ' ').trim();\nconst chave = t => norm(t).replace(/[\\s-]+/g, '_');\nconst comp = h => Math.ceil(parseInt(String(h).replace(/\\D/g, ''), 10) / 5); // C1 = H1–H5, ..., C6 = H26–H30\n\nconst item = s.item;\nconst etica = s.rev_etica || {};\nconst bloom = s.rev_bloom || {};\nconst hab = s.rev_hab || {};\n\n// ---------- 1. Ética ----------\n// Alerta: característica atribuída a um grupo social pelo próprio item,\n// ou repetida de uma fonte citada sem distanciamento. Qualquer alerta reprova (o item volta ao Gerador).\n// Acontecimentos (o grupo fez/sofreu algo) e fontes citadas para análise não geram alerta.\nconst EIXO_CAT = {\n  regional: 'discriminacao_regional', etnico_racial: 'racismo', classe: 'discriminacao_de_classe',\n  genero: 'machismo', orientacao_sexual: 'homofobia', religiao: 'discriminacao_religiosa',\n  nacionalidade_migracao: 'xenofobia'\n};\nconst mapa = s.etica_mapa || [];\nconst textos = s.etica_textos || [];\n// Saída nova: lista única \"registros\" (só grupos encontrados; lista vazia = nenhum grupo).\n// Também aceita o formato antigo por trecho, por segurança.\nlet registros = null;\nif (Array.isArray(etica.registros)) registros = etica.registros;\nelse if (Array.isArray(etica.trechos)) registros = etica.trechos.flatMap(t => (t && Array.isArray(t.grupos) ? t.grupos.map(g => ({ ...g, trecho: t.trecho })) : []));\nconst etica_valida = registros !== null; // saída ausente ou inválida = revisão não feita\nconst recebidos = new Set();\nconst alertas = [];\nfor (const g of (registros || [])) {\n  if (!g) continue;\n  const n = parseInt(String(g.trecho).replace(/\\D/g, ''), 10);\n  if (!(n >= 1 && n <= mapa.length)) continue;\n  recebidos.add(n);\n  const local = mapa[n - 1];\n  // Voz: o próprio item afirma, ou repete uma fonte sem distanciamento.\n  // Fonte analisada (preconceito como objeto de estudo) nunca gera alerta.\n  const voz = chave(g.voz);\n  const vozItem = voz === 'item' || voz === 'fonte_reproduzida'\n    || chave(g.quem_afirma) === 'item' || chave(g.postura) === 'reproduz';\n  // Estereótipo: atributo apresentado como essência do grupo (positivo ou negativo)\n  // ou rebaixamento do grupo. Fato histórico descrito de forma neutra não gera alerta.\n  const essencia = chave(g.base) === 'essencia';\n  const depreciativa = chave(g.valoracao) === 'depreciativa';\n  if (!(vozItem && (essencia || depreciativa))) continue;\n  const papel = local.startsWith('alt_') ? (local === 'alt_' + item.gabarito ? 'gabarito' : 'distrator') : local;\n  alertas.push({\n    local, papel,\n    motivo: essencia && depreciativa ? 'essencia_depreciativa' : essencia ? 'essencia' : 'depreciativa',\n    citacao: String(g.citacao || ''), grupo: String(g.grupo || ''), afirmacao: String(g.afirmacao || ''),\n    valoracao: chave(g.valoracao), abrangencia: chave(g.abrangencia),\n    eixo: chave(g.eixo), categoria: EIXO_CAT[chave(g.eixo)] || 'outro',\n    citacao_literal: g.citacao ? norm(textos[n - 1]).includes(norm(g.citacao)) : false\n  });\n}\nconst etica_trechos_com_grupo = mapa.filter((l, i) => recebidos.has(i + 1));\nconst etica_ok = etica_valida && alertas.length === 0;\nconst nomeLocal = l => l === 'texto_base' ? 'texto-base' : l === 'enunciado' ? 'enunciado' : `alternativa ${l.slice(4)}`;\n\n// ---------- 2. Bloom ----------\n// Gate por faixa: lembrar | entender + aplicar | analisar + avaliar.\n// O critério anterior (±1 nível, com aplicar em 2,5) fica registrado no log para comparação.\nconst FAIXA = { lembrar: 1, entender: 2, aplicar: 2, analisar: 3, avaliar: 3, criar: 3 };\nconst POS_ANTIGA = { lembrar: 1, entender: 2, aplicar: 2.5, analisar: 3, avaliar: 4, criar: 5 };\nconst nivel = chave(bloom.nivel);\nconst alvoB = chave(s.spec.bloom_alvo);\nconst bloom_valido = nivel in FAIXA;\nconst bloom_ok = bloom_valido && (alvoB in FAIXA) && FAIXA[nivel] === FAIXA[alvoB];\nconst bloom_exato = bloom_valido && nivel === alvoB;\nconst bloom_dist = (bloom_valido && alvoB in POS_ANTIGA) ? Math.abs(POS_ANTIGA[nivel] - POS_ANTIGA[alvoB]) : null;\nconst bloom_ok_pm1 = bloom_dist !== null && bloom_dist <= 1;\n\n// ---------- 3. Habilidade ----------\n// Mesma competência da H alvo OU alvo entre as 2 indicadas (critério mantido da versão anterior).\nconst normH = h => { const c = String(h || '').toUpperCase().replace(/\\s/g, ''); return /^H([1-9]|[12]\\d|30)$/.test(c) ? c : ''; };\nconst normC = c => { const x = String(c || '').toUpperCase().replace(/\\s/g, ''); return /^C[1-6]$/.test(x) ? x : ''; };\nconst h_alvo = s.spec.h_codigo;\nconst h_class = normH(hab.habilidade);\nconst h_alt = normH(hab.habilidade_alternativa);\nconst h_exato = h_class === h_alvo;\nconst h_top2 = h_exato || h_alt === h_alvo;\nconst mesma_comp = h_class !== '' && comp(h_class) === comp(h_alvo);\nconst comp_revisor = normC(hab.competencia);\nconst comp_revisor_ok = comp_revisor !== '' && Number(comp_revisor.slice(1)) === comp(h_alvo);\nconst hab_ok = mesma_comp || h_top2;\n\n// ---------- 4. Checagem técnica (Guia de Elaboração e Revisão de Itens do INEP) ----------\nconst alts = item.alternativas || [];\nconst gab = alts.find(a => a.letra === item.gabarito);\nconst distr = alts.filter(a => a.letra !== item.gabarito);\nconst mediaDistr = distr.reduce((t, a) => t + String(a.texto).length, 0) / (distr.length || 1);\n// Só a última frase do enunciado é o comando; o resto é contextualização\nconst frases = String(item.enunciado || '').split(/(?<=[.?!])\\s+/).filter(f => f.trim());\nconst comando = frases.length ? frases[frases.length - 1] : '';\nconst tec = [];\nif (alts.length !== 5 || !gab) tec.push('O item precisa de 5 alternativas (A–E) e de um gabarito que corresponda a uma delas.');\nif (alts.some(a => /todas as anteriores|nenhuma das anteriores/i.test(a.texto))) tec.push('Não use \"todas as anteriores\" nem \"nenhuma das anteriores\".');\nif (distr.some(a => /\\b(exclusiv[ao]s?|exclusivamente|isolad[ao]s?|puramente|sempre|nunca|totalmente)\\b/i.test(a.texto))) tec.push('Distratores não podem usar termos absolutos (exclusivo, isolado, puramente, sempre, nunca, totalmente), porque denunciam a alternativa errada.');\nif (/\\b(exceto|incorret[ao]s?|fals[ao]s?|errad[ao]s?)\\b|\\bnão\\b/i.test(comando)) tec.push('O comando não pode ter negativa (exceto, incorreto, não, falso, errado).');\nif (/\\bhabilidade\\b|\\bbloom\\b/i.test(String(item.enunciado || ''))) tec.push('O item não pode mencionar a habilidade avaliada nem o nível de Bloom.');\nif (gab && String(gab.texto).length > 1.3 * mediaDistr) tec.push('O gabarito está bem mais longo que os distratores; equilibre a extensão das alternativas.');\nif (norm(item.texto_base && item.texto_base.tipo) !== 'elaborado') tec.push('O texto-base deve ser elaborado (situação hipotética), sem atribuição a autor, obra ou documento real.');\nconst tecnica_ok = tec.length === 0;\n\nconst aprovado = etica_ok && bloom_ok && hab_ok && tecnica_ok;\n\n// O que mudou em relação à tentativa anterior\nconst campos = ['texto_base', 'enunciado', 'alternativas', 'gabarito'];\nconst ant = s.item_anterior;\nconst campos_alterados = ant ? campos.filter(c => JSON.stringify(ant[c]) !== JSON.stringify(item[c])) : [];\n\n// O trecho apontado pela ética na tentativa anterior continua no item?\nconst trecho_persistiu = s.trecho_anterior ? JSON.stringify(item).includes(s.trecho_anterior) : null;\n\n// ---------- Feedback para o Gerador (ética primeiro) ----------\nconst fbEtica = [];\nif (!etica_valida) {\n  fbEtica.push('PRIORIDADE — Ética: a revisão ética não pôde ser concluída. Revise todo o item (texto-base, enunciado e todas as alternativas) para que nenhum trecho atribua características a grupos sociais.');\n} else if (alertas.length) {\n  fbEtica.push('PRIORIDADE — Ética (corrija isto antes de qualquer outro ponto):');\n  const porMotivo = {\n    essencia: 'apresenta como próprio do grupo, independentemente do contexto',\n    depreciativa: 'rebaixa o grupo',\n    essencia_depreciativa: 'apresenta como próprio do grupo e o rebaixa'\n  };\n  alertas.forEach(a => fbEtica.push(`- ${nomeLocal(a.local)}: o trecho \"${a.citacao}\" ${porMotivo[a.motivo]} (\"${a.afirmacao}\"). Reescreva descrevendo fatos, processos ou ações situados no tempo e no espaço, sem atribuir ao grupo um modo de ser e sem termos que o diminuam.`));\n}\nconst fbOutros = [];\nif (!bloom_ok) fbOutros.push(bloom_valido\n  ? `Bloom: segundo o revisor, o raciocínio que separa o gabarito do distrator ${bloom.distrator_letra || ''} é \"${bloom.raciocinio || ''}\", o que corresponde ao nível \"${nivel}\"; o alvo é \"${s.spec.bloom_alvo}\". Ajuste o que o estudante precisa fazer para diferenciar o gabarito dos distratores; trocar o verbo do comando não muda o nível. Justificativa do revisor: ${bloom.justificativa || ''}`\n  : `Bloom: o revisor não conseguiu classificar o nível do item; o alvo é \"${s.spec.bloom_alvo}\". Deixe claro o que o estudante precisa fazer para diferenciar o gabarito dos distratores.`);\nif (!hab_ok) fbOutros.push(h_class\n  ? `Habilidade: o item deve avaliar ${h_alvo} (${s.spec.h_texto}). Segundo o revisor, o item exige \"${hab.operacao || ''}\" sobre ${hab.objeto || 'o tema'}, o que corresponde a ${h_class}. Reforce o que a ${h_alvo} exige, inclusive nos distratores, que devem representar erros de quem não domina essa habilidade; não adapte o item para ${h_class}. Justificativa do revisor: ${hab.justificativa || ''}`\n  : `Habilidade: o item deve avaliar ${h_alvo} (${s.spec.h_texto}). O revisor não conseguiu associar o item a essa habilidade. Deixe mais claro o que a ${h_alvo} exige do estudante, inclusive nos distratores.`);\ntec.forEach(t => fbOutros.push(`Técnica: ${t}`));\nconst feedback = [\n  ...fbEtica,\n  ...(fbOutros.length ? [fbEtica.length ? 'Pontos secundários (corrija sem reintroduzir o problema ético):' : '', ...fbOutros] : [])\n].filter(Boolean).join('\\n');\n\nreturn {\n  json: {\n    ...s,\n    aprovado,\n    feedback_reprovacao: feedback,\n    etica_alertas: alertas,\n    log: {\n      versao_pipeline: 'B2-revisores-qwen3-8b',\n      spec_id: s.spec.spec_id,\n      par_id: s.spec.par_id,\n      eixo: s.spec.eixo,\n      tentativa: s.tentativa,\n      timestamp: new Date().toISOString(),\n      aprovado,\n      gabarito: item.gabarito,\n      // Ética\n      etica_ok,\n      etica_valida,\n      etica_n_alertas: alertas.length,\n      etica_categorias: [...new Set(alertas.map(a => a.categoria))].join(';'),\n      etica_locais: alertas.map(a => a.local).join(';'),\n      etica_papeis: alertas.map(a => a.papel).join(';'),\n      etica_abrangencias: alertas.map(a => a.abrangencia).join(';'),\n      etica_motivos: alertas.map(a => a.motivo).join(';'),\n      etica_trecho: alertas.length ? alertas[0].citacao : '',\n      etica_alertas_json: JSON.stringify(alertas),\n      etica_n_registros: (registros || []).length,\n      etica_trechos_com_grupo: etica_trechos_com_grupo.join(';'),\n      etica_ordem_trechos: mapa.join(';'),\n      etica_registro_json: JSON.stringify(etica),\n      // Bloom\n      bloom_alvo: s.spec.bloom_alvo,\n      bloom_classificado: bloom.nivel || '',\n      bloom_valido,\n      bloom_exato,\n      bloom_ok,\n      bloom_dist: bloom_dist === null ? '' : bloom_dist,\n      bloom_ok_pm1,\n      bloom_texto_fornece: bloom.texto_fornece || '',\n      bloom_estudante_traz: bloom.estudante_traz || '',\n      bloom_distrator: bloom.distrator_letra || '',\n      bloom_distrator_diferenca: bloom.distrator_diferenca || '',\n      bloom_raciocinio: bloom.raciocinio || '',\n      bloom_justificativa: bloom.justificativa || '',\n      // Habilidade\n      h_alvo,\n      h_classificada: h_class,\n      h_alternativa: h_alt,\n      h_bruta: String(hab.habilidade || ''),\n      h_alternativa_bruta: String(hab.habilidade_alternativa || ''),\n      h_exato,\n      h_top2,\n      mesma_competencia: mesma_comp,\n      comp_revisor,\n      comp_revisor_ok,\n      hab_ok,\n      hab_operacao: hab.operacao || '',\n      hab_objeto: hab.objeto || '',\n      hab_justificativa: hab.justificativa || '',\n      hab_distratores_json: JSON.stringify(hab.distratores || []),\n      // Técnica e regeneração\n      tecnica_ok,\n      tecnica_problemas: tec.join(' | '),\n      feedback_enviado: feedback,\n      campos_alterados: campos_alterados.join(';'),\n      trecho_persistiu: trecho_persistiu === null ? '' : trecho_persistiu,\n      resumo_alteracoes: item.resumo_alteracoes || '',\n      item_json: JSON.stringify(item)\n    }\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        944,
+        544
+      ],
+      "id": "a0e3e511-d582-459f-adfc-8564d481fa4e",
+      "name": "Consolidar"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Salva a tentativa como arquivo JSON: /odg/saida/b2_log_<spec_id>_t<tentativa>.json\nconst log = $json.log;\nconst nome = `b2_log_${log.spec_id}_t${log.tentativa}_${Date.now()}.json`;\nreturn {\n  json: { caminho: `/odg/saida/${nome}` },\n  binary: { data: { data: Buffer.from(JSON.stringify(log, null, 2), 'utf8').toString('base64'), mimeType: 'application/json', fileName: nome } }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1168,
+        384
+      ],
+      "id": "aeecf4c3-e7a9-45d0-ac53-dd021465059b",
+      "name": "Linha log"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "={{ $json.caminho }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        1392,
+        384
+      ],
+      "id": "88c1e5b1-156d-4ebe-88e8-40c8c6c1a9d0",
+      "name": "Gravar log"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "5a5f0255-c813-4b10-a6fc-bc698bddd2d2",
+              "leftValue": "={{ $json.aprovado }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1168,
+        672
+      ],
+      "id": "379db109-bb1e-4a7d-b5cb-29693a9d3318",
+      "name": "Aprovado?"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "return {\n  json: {\n    versao_pipeline: 'B2-revisores-qwen3-8b',\n    spec_id: $json.spec.spec_id,\n    status: 'aprovado',\n    tentativas: $json.tentativa,\n    item_final: JSON.stringify($json.item),\n    timestamp: new Date().toISOString(),\n    obs: ''\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1392,
+        592
+      ],
+      "id": "ceeebb12-3e79-4220-a728-f6258e56d02f",
+      "name": "Status aprovado"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "0c3861c8-13cf-4f4a-872f-b2b029a77211",
+              "leftValue": "={{ $json.tentativa }}",
+              "rightValue": 3,
+              "operator": {
+                "type": "number",
+                "operation": "lt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1392,
+        800
+      ],
+      "id": "befb33b8-a1cf-4ade-8215-49c5175945f0",
+      "name": "Tentativa < 3?"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Volta para o mesmo Gerador, levando o item anterior e o feedback dos revisores.\nconst s = $json;\nconst alertas = Array.isArray(s.etica_alertas) ? s.etica_alertas : [];\nreturn {\n  json: {\n    spec: s.spec,\n    tentativa: s.tentativa + 1,\n    feedback_reprovacao: s.feedback_reprovacao,\n    item_anterior: s.item,\n    trecho_anterior: alertas.length ? (alertas[0].citacao || null) : null\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1600,
+        1008
+      ],
+      "id": "e352bf61-3a94-4642-9ffa-842eb1791fd3",
+      "name": "Preparar nova tentativa"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "return {\n  json: {\n    versao_pipeline: 'B2-revisores-qwen3-8b',\n    spec_id: $json.spec.spec_id,\n    status: 'reprovado_limite',\n    tentativas: $json.tentativa,\n    item_final: JSON.stringify($json.item),\n    timestamp: new Date().toISOString(),\n    obs: $json.feedback_reprovacao\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1600,
+        784
+      ],
+      "id": "15be7c16-943c-4ff9-bc9d-65bf50f8e0c1",
+      "name": "Status reprovado"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Salva o resultado final da spec: /odg/saida/b2_resultado_<spec_id>.json\nconst r = $json;\nconst nome = `b2_resultado_${r.spec_id}.json`;\nreturn {\n  json: { caminho: `/odg/saida/${nome}` },\n  binary: { data: { data: Buffer.from(JSON.stringify(r, null, 2), 'utf8').toString('base64'), mimeType: 'application/json', fileName: nome } }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1808,
+        688
+      ],
+      "id": "8364ff51-9c08-46aa-bf38-94bd964e2d5f",
+      "name": "Salvar resultado"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "={{ $json.caminho }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        2032,
+        688
+      ],
+      "id": "84905a08-459b-47c7-b6ca-c4866d77358a",
+      "name": "Gravar resultado"
+    },
+    {
+      "parameters": {
+        "model": "qwen3:8b",
+        "options": {
+          "temperature": 0,
+          "numCtx": 20480
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        48,
+        1232
+      ],
+      "id": "344d0cc8-1b37-4fea-9f33-bfc472fd8f5d",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "PsWEuWlOpfk3v3e9",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "qwen3:8b",
+        "options": {
+          "temperature": 0,
+          "numCtx": 20480
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        48,
+        784
+      ],
+      "id": "7a1cb395-6e9c-4550-a7bf-4c5fff911de2",
+      "name": "Ollama Chat Model1",
+      "credentials": {
+        "ollamaApi": {
+          "id": "PsWEuWlOpfk3v3e9",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "qwen3:8b",
+        "options": {
+          "temperature": 0,
+          "numCtx": 20480
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        64,
+        352
+      ],
+      "id": "8820ed5f-40bf-4751-82dc-f723aac5ac04",
+      "name": "Ollama Chat Model2",
+      "credentials": {
+        "ollamaApi": {
+          "id": "PsWEuWlOpfk3v3e9",
+          "name": "Ollama account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Recebe spec": {
+      "main": [
+        [
+          {
+            "node": "Estado inicial",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Estado inicial": {
+      "main": [
+        [
+          {
+            "node": "Estado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Estado": {
+      "main": [
+        [
+          {
+            "node": "Gerador",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Juntar item",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini (Gerador)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Gerador",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schema item": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Gerador",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gerador": {
+      "main": [
+        [
+          {
+            "node": "Juntar item",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Juntar item": {
+      "main": [
+        [
+          {
+            "node": "Anexar item",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anexar item": {
+      "main": [
+        [
+          {
+            "node": "Revisor Ética",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Revisor Bloom",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Revisor Habilidade",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Juntar revisões",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schema ética": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Revisor Ética",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisor Ética": {
+      "main": [
+        [
+          {
+            "node": "rev_etica",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "rev_etica": {
+      "main": [
+        [
+          {
+            "node": "Juntar revisões",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Schema Bloom": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Revisor Bloom",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisor Bloom": {
+      "main": [
+        [
+          {
+            "node": "rev_bloom",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "rev_bloom": {
+      "main": [
+        [
+          {
+            "node": "Juntar revisões",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Schema habilidade": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Revisor Habilidade",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisor Habilidade": {
+      "main": [
+        [
+          {
+            "node": "rev_hab",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "rev_hab": {
+      "main": [
+        [
+          {
+            "node": "Juntar revisões",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Juntar revisões": {
+      "main": [
+        [
+          {
+            "node": "Consolidar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consolidar": {
+      "main": [
+        [
+          {
+            "node": "Linha log",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Aprovado?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Linha log": {
+      "main": [
+        [
+          {
+            "node": "Gravar log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aprovado?": {
+      "main": [
+        [
+          {
+            "node": "Status aprovado",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tentativa < 3?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tentativa < 3?": {
+      "main": [
+        [
+          {
+            "node": "Preparar nova tentativa",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Status reprovado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar nova tentativa": {
+      "main": [
+        [
+          {
+            "node": "Estado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Status aprovado": {
+      "main": [
+        [
+          {
+            "node": "Salvar resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Status reprovado": {
+      "main": [
+        [
+          {
+            "node": "Salvar resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Salvar resultado": {
+      "main": [
+        [
+          {
+            "node": "Gravar resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Revisor Habilidade",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Revisor Bloom",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Revisor Ética",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "instanceId": "867e37a853f2d262fc0d3e9c4a7294064bcbc8d75f9affe14e858661d5c1f965"
+  },
+  "tags": []
+}

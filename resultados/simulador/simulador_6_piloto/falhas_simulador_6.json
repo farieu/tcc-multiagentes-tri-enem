@@ -1,0 +1,9 @@
+[
+  {
+    "id_anon": 6,
+    "id_lote": 9,
+    "spec_id": "H3-D-BR",
+    "erro": "Failed to parse tool arguments from chat model response. Text: \"[]\". SyntaxError: Unexpected token '.', ...\"dents\": [ ... ]}}\" is not valid JSON\n\nTroubleshooting URL: https://js.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE/\n",
+    "timestamp": "2026-12-02T20:49:32.016Z"
+  }
+]

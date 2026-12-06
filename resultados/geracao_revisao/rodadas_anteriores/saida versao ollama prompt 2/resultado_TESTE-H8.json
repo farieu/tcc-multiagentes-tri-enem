@@ -1,0 +1,8 @@
+{
+  "spec_id": "TESTE-H8",
+  "status": "erro_spec",
+  "tentativas": 0,
+  "item_final": "",
+  "timestamp": "2026-12-01T20:03:12.264Z",
+  "obs": "habilidade \"H8\" fora das selecionadas (H3, H5, H11, H15, H23)"
+}

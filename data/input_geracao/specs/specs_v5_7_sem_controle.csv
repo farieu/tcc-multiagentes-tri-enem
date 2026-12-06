@@ -1,0 +1,8 @@
+spec_id,par_id,componente,h_codigo,dificuldade_alvo,bloom_alvo,eixo,contexto,item_injetado,rodar
+H3-F-BR2,H3-F,história,H3,facil,entender,brasil,Indígenas em contexto urbano em Manaus e suas associações,,sim
+H5-M-GL2,H5-M,história,H5,medio,analisar,global,Pinturas aborígenes australianas e sua circulação em museus e galerias,,sim
+H11-F-BR2,H11-F,história,H11,facil,entender,brasil,Retirantes da seca de 1915 no Ceará e o deslocamento para Fortaleza,,sim
+H15-M-BR2,H15-M,geografia,H15,medio,analisar,brasil,Conflitos agrários e ocupações de terra no sul do Pará nos anos 1990,,sim
+H23-M-GL2,H23-M,história,H23,medio,analisar,global,"Revolta de Stonewall (Nova York, 1969) e a luta por direitos civis",,sim
+H15-F-GL3,H15-F,história,H15,facil,entender,global,Chegada de refugiados sírios à Europa em 2015 e a crise migratória,,sim
+H11-M-BR3,H11-M,história,H11,medio,analisar,brasil,Trabalho feminino nas fábricas têxteis de São Paulo e a greve geral de 1917,,sim

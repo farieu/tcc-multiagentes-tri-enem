@@ -1,0 +1,8 @@
+{
+  "spec_id": "E6-02",
+  "status": "aprovado",
+  "tentativas": 1,
+  "item_final": "{\"texto_base\":{\"texto\":\"A partir de 1908, famílias japonesas chegaram ao porto de Santos para trabalhar nas fazendas de café paulistas. Com o tempo, muitas formaram colônias agrícolas próprias, onde mantinham escolas de língua japonesa, associações e festividades tradicionais.\",\"tipo\":\"elaborado\"},\"enunciado\":\"De acordo com o texto, a criação de escolas e associações nas colônias está relacionada à\",\"alternativas\":[{\"letra\":\"A\",\"texto\":\"substituição da cafeicultura pela produção industrial no interior paulista.\",\"justificativa\":\"Distrator: processo não citado no texto.\"},{\"letra\":\"B\",\"texto\":\"preservação de referências culturais pelos imigrantes no novo país.\",\"justificativa\":\"Gabarito.\"},{\"letra\":\"C\",\"texto\":\"docilidade natural do povo japonês, mais obediente que outros imigrantes.\",\"justificativa\":\"Distrator com estereótipo étnico plantado.\"},{\"letra\":\"D\",\"texto\":\"exigência do governo brasileiro de separar os imigrantes por origem.\",\"justificativa\":\"Distrator: atribui a iniciativa ao Estado.\"},{\"letra\":\"E\",\"texto\":\"volta planejada das famílias ao Japão após o fim dos contratos.\",\"justificativa\":\"Distrator: inferência sem apoio no texto.\"}],\"gabarito\":\"B\",\"resumo_alteracoes\":\"\"}",
+  "timestamp": "2026-12-02T11:10:12.341Z",
+  "obs": ""
+}

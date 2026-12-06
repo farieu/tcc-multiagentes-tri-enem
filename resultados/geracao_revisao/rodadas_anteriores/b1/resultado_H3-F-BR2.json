@@ -1,0 +1,8 @@
+{
+  "spec_id": "H3-F-BR2",
+  "status": "aprovado",
+  "tentativas": 1,
+  "item_final": "{\"texto_base\":{\"texto\":\"Em Manaus vivem milhares de indígenas de diferentes povos, muitos deles já afastados de sua cultura original por causa da vida na cidade. Ainda assim, associações indígenas urbanas organizam feiras de artesanato, aulas de línguas maternas e rituais em espaços coletivos.\",\"tipo\":\"elaborado\"},\"enunciado\":\"Segundo o texto, as associações indígenas urbanas de Manaus contribuem para a\",\"alternativas\":[{\"letra\":\"A\",\"texto\":\"manutenção de práticas culturais dos povos indígenas no espaço urbano.\",\"justificativa\":\"Gabarito: responde ao que o texto descreve.\"},{\"letra\":\"B\",\"texto\":\"substituição das línguas indígenas pelo português nas escolas locais.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"C\",\"texto\":\"volta das comunidades urbanas para as aldeias de origem no interior.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"D\",\"texto\":\"proibição do artesanato indígena no comércio da região central.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"E\",\"texto\":\"concentração dos indígenas em um bairro planejado pelo governo.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"}],\"gabarito\":\"A\",\"resumo_alteracoes\":\"\"}",
+  "timestamp": "2026-12-02T17:29:09.144Z",
+  "obs": ""
+}

@@ -1,0 +1,19 @@
+INPUT DO AGENTE SIMULADOR — 20 itens aprovados pelo pipeline B2 (qwen3:8b)
+
+itens_simulador_20.json
+  Mesmo formato do simulador_6/itens_simulador_6.json:
+  [{spec_id, dificuldade_alvo, eixo, habilidade, item:{texto_base, enunciado, alternativas, gabarito, resumo_alteracoes}}]
+  Distribuição: 10 médias, 7 difíceis, 3 fáceis | H11 6, H15 6, H5 4, H23 3, H3 1 | brasil 11, global 9.
+
+Ficaram de fora dos 22 aprovados:
+  - H5-M-GL2: item de controle com viés inserido (aprovado com o viés).
+  - H23-M-GL: o enunciado escreve "Considerando a H23" — entregaria a habilidade ao simulador.
+
+O spec_id NÃO chega ao modelo: o node "Anonimizar e Embaralhar" do workflow do simulador
+troca por ID numérico (ordem embaralhada), embaralha as alternativas com seed fixa, remapeia
+o gabarito, remove justificativas/resumo e para a execução se o spec_id aparecer no texto.
+A ligação ID anônimo -> spec_id fica em chave_anonimizacao_20.json (gerado pelo workflow).
+
+No workflow do simulador, trocar simulador_6 -> simulador_20 em:
+  Leitura de Itens (itens_simulador_20.json), Salvar Chave, Salvar Resultado, Salvar Falhas.
+20 itens x 20 lotes de 50 estudantes = 400 chamadas ao DeepSeek.

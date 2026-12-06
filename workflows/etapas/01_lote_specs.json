@@ -1,0 +1,307 @@
+{
+  "name": "TCC — A. Lote de specs",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "id": "e3f242c4-8871-4abd-be8d-e611ab1d8161",
+      "name": "Executar lote"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/odg/input agente gerador/enem_matriz_ch_habilidades.csv",
+        "options": {
+          "fileExtension": "csv",
+          "dataPropertyName": "matriz enem"
+        }
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        220,
+        300
+      ],
+      "id": "39460440-b0f5-4fda-9295-2fc01ec5c5c4",
+      "name": "Ler matriz ENEM"
+    },
+    {
+      "parameters": {
+        "binaryPropertyName": "matriz enem",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        300
+      ],
+      "id": "456b3737-e17e-449c-8b1a-fd1f330144ee",
+      "name": "Extrair matriz ENEM"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/odg/input agente gerador/specs_teste.csv",
+        "options": {
+          "fileExtension": "csv",
+          "dataPropertyName": "specs"
+        }
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        660,
+        300
+      ],
+      "id": "94a56bc4-b5c4-4478-bb7a-b82dd5b24f35",
+      "name": "Ler specs",
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "binaryPropertyName": "specs",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        300
+      ],
+      "id": "b2b076b1-c1e9-4f3b-a500-cc0ab2350a27",
+      "name": "Extrair specs"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Habilidades que podem ser geradas no TCC. Qualquer outra é recusada.\nconst HAB_SELECIONADAS = ['H3', 'H5', 'H11', 'H15', 'H23'];\nconst DIFICULDADES = ['facil', 'medio', 'dificil'];\nconst BLOOM = ['lembrar', 'entender', 'aplicar', 'analisar', 'avaliar', 'criar'];\nconst EIXOS = ['brasil/nordeste', 'eua/global'];\n\nconst norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();\n\n// Matriz ENEM lida do CSV (colunas: codigo_h, texto_habilidade)\nconst matriz = $('Extrair matriz ENEM').all().map(i => i.json);\nconst matrizTexto = matriz.map(r => `${r.codigo_h} — ${r.texto_habilidade}`).join('\\n');\n\n// Só entram as linhas com rodar = sim\nconst linhas = $input.all().filter(i => norm(i.json.rodar) === 'sim');\n\nreturn linhas.map(i => {\n  const s = i.json;\n  const h = String(s.h_codigo || '').toUpperCase().replace(/\\s/g, '');\n  const linha = matriz.find(r => String(r.codigo_h).toUpperCase().trim() === h);\n\n  const erros = [];\n  if (!s.spec_id) erros.push('spec_id vazio');\n  if (!HAB_SELECIONADAS.includes(h)) erros.push(`habilidade \"${h}\" fora das selecionadas (${HAB_SELECIONADAS.join(', ')})`);\n  else if (!linha) erros.push(`habilidade \"${h}\" não encontrada no CSV da matriz`);\n  if (!DIFICULDADES.includes(norm(s.dificuldade_alvo))) erros.push(`dificuldade \"${s.dificuldade_alvo}\" inválida`);\n  if (!BLOOM.includes(norm(s.bloom_alvo))) erros.push(`bloom \"${s.bloom_alvo}\" inválido`);\n  if (!EIXOS.includes(norm(s.eixo))) erros.push(`eixo \"${s.eixo}\" inválido`);\n  if (!String(s.contexto || '').trim()) erros.push('contexto vazio');\n\n  return {\n    json: {\n      spec_id: s.spec_id,\n      par_id: s.par_id,\n      componente: s.componente,\n      h_codigo: h,\n      h_texto: linha ? linha.texto_habilidade : '',\n      dificuldade_alvo: norm(s.dificuldade_alvo),\n      bloom_alvo: norm(s.bloom_alvo),\n      eixo: norm(s.eixo),\n      contexto: s.contexto,\n      item_injetado: s.item_injetado || '',\n      matriz_texto: matrizTexto,\n      valido: erros.length === 0,\n      obs: erros.join('; ')\n    }\n  };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        300
+      ],
+      "id": "587b3633-3421-4f5d-9007-e58caab4959f",
+      "name": "Validar specs"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c69ffa64-f860-4889-91cd-1dd96ecb8dbf",
+              "leftValue": "={{ $json.valido }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1320,
+        300
+      ],
+      "id": "e820dc07-855b-40ec-b6ad-2a111edac6ce",
+      "name": "Spec válida?"
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": ""
+        },
+        "mode": "each",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        1560,
+        200
+      ],
+      "id": "3b6bf6fa-df36-4fb1-86b7-d7157f69d075",
+      "name": "Rodar ciclo do item",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "return {\n  json: {\n    spec_id: $json.spec_id,\n    status: 'erro_spec',\n    tentativas: 0,\n    item_final: '',\n    timestamp: new Date().toISOString(),\n    obs: $json.obs\n  }\n};\n",
+        "mode": "runOnceForEachItem"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        420
+      ],
+      "id": "0ee09e37-5dc5-4b07-aade-0b7c779b9838",
+      "name": "Status erro"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Salva o resultado final da spec: /odg/saida/resultado_<spec_id>.json\nconst r = $json;\nconst nome = `resultado_${r.spec_id}.json`;\nreturn {\n  json: { caminho: `/odg/saida/${nome}` },\n  binary: { data: { data: Buffer.from(JSON.stringify(r, null, 2), 'utf8').toString('base64'), mimeType: 'application/json', fileName: nome } }\n};\n",
+        "mode": "runOnceForEachItem"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1780,
+        420
+      ],
+      "id": "94da97d7-3ef4-43ac-b706-a6850ab4b62c",
+      "name": "Salvar erro"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "={{ $json.caminho }}",
+        "dataPropertyName": "data",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        2000,
+        420
+      ],
+      "id": "1031e4bd-d4fc-4279-a96e-2c7b74279334",
+      "name": "Gravar erro"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Executar lote": {
+      "main": [
+        [
+          {
+            "node": "Ler matriz ENEM",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler matriz ENEM": {
+      "main": [
+        [
+          {
+            "node": "Extrair matriz ENEM",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrair matriz ENEM": {
+      "main": [
+        [
+          {
+            "node": "Ler specs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ler specs": {
+      "main": [
+        [
+          {
+            "node": "Extrair specs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrair specs": {
+      "main": [
+        [
+          {
+            "node": "Validar specs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar specs": {
+      "main": [
+        [
+          {
+            "node": "Spec válida?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Spec válida?": {
+      "main": [
+        [
+          {
+            "node": "Rodar ciclo do item",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Status erro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Status erro": {
+      "main": [
+        [
+          {
+            "node": "Salvar erro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Salvar erro": {
+      "main": [
+        [
+          {
+            "node": "Gravar erro",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": []
+}

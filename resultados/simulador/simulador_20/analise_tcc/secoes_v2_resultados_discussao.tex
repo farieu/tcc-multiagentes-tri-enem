@@ -1,0 +1,39 @@
+% =====================================================================
+% RESULTADOS — Simulação dos itens gerados
+% =====================================================================
+
+\section{Simulação dos Itens Gerados}
+\label{sec:res-sim-gerados}
+
+Dos $20$ itens aprovados pelos agentes revisores, três tinham dificuldade-alvo fácil, dez média e sete difícil, com $11$ itens no eixo Brasil e nove no global. As $400$ chamadas ao agente simulador retornaram respostas para os $50$ estudantes de cada lote, sem falhas no analisador de saída. A Tabela~\ref{tab:gerados-faixas} apresenta as taxas de acerto simuladas de cada item por faixa de habilidade nos três limiares, com as médias por nível, por eixo e do conjunto.
+
+\input{tabelas/tab_gerados_faixas}
+
+A taxa simulada aumentou da faixa baixa para a média e da média para a alta em $19$ dos $20$ itens nos limiares $\theta = \pm 0{,}5$ e $\theta = \pm 1{,}0$, e em $18$ no limiar $\theta = \pm 1{,}5$. Os itens fora dessa ordenação foram os dois itens difíceis da habilidade H23. No item do eixo global, a taxa da faixa baixa superou a da média nos três limiares; no do eixo Brasil, isso ocorreu apenas no limiar $\theta = \pm 1{,}5$, em que a faixa baixa reúne $64$ estudantes.
+
+No limiar $\theta = \pm 0{,}5$, as médias por nível ficaram ordenadas do fácil para o difícil nas três faixas, com $0{,}557$, $0{,}280$ e $0{,}226$ na faixa baixa, $0{,}840$, $0{,}551$ e $0{,}349$ na média e $0{,}960$, $0{,}792$ e $0{,}636$ na alta. Na faixa baixa, as taxas dos sete itens difíceis variaram de $0{,}186$ a $0{,}275$, próximas do acerto casual de $0{,}20$ fixado no prompt, enquanto as dos três itens fáceis variaram de $0{,}458$ a $0{,}627$. A ordenação entre níveis manteve-se nos limiares $\theta = \pm 1{,}0$ e $\theta = \pm 1{,}5$, exceto na faixa baixa deste último, na qual a média dos itens médios ($0{,}186$) ficou abaixo da dos difíceis ($0{,}214$).
+
+Item a item, a ordenação por dificuldade-alvo foi reproduzida em parte. No limiar $\theta = \pm 0{,}5$, $37$ dos $363$ pares de itens de níveis distintos, comparados dentro de cada faixa, apresentaram taxa simulada maior para o item de maior dificuldade-alvo. Nos limiares $\theta = \pm 1{,}0$ e $\theta = \pm 1{,}5$, esse número passou para $48$ e $72$.
+
+Com o aumento do limiar, a média dos $20$ itens na faixa alta passou de $0{,}763$ para $0{,}833$ e $0{,}886$, e a da faixa baixa, de $0{,}303$ para $0{,}264$ e $0{,}223$. Os dois itens difíceis da H23 apresentaram as menores taxas na faixa alta no limiar $\theta = \pm 0{,}5$ ($0{,}508$ e $0{,}495$) e as menores diferenças entre as faixas alta e baixa entre os $20$ itens ($0{,}233$ e $0{,}221$).
+
+As médias dos eixos Brasil e global diferiram em no máximo $0{,}015$ em todas as faixas e limiares, com $0{,}302$, $0{,}519$ e $0{,}761$ no eixo Brasil e $0{,}304$, $0{,}529$ e $0{,}766$ no global, no limiar $\theta = \pm 0{,}5$.
+
+% =====================================================================
+% DISCUSSÃO — QP03
+% =====================================================================
+
+\section{Comportamento do Agente Simulador nos Itens Gerados (QP03)}
+\label{sec:disc-qp03}
+
+A QP03 investigou se o comportamento do agente simulador diante dos itens gerados acompanha as faixas de habilidade e os níveis de dificuldade-alvo. A taxa simulada aumentou com a habilidade em quase todos os itens e limiares, e as médias por nível ordenaram-se do fácil para o difícil, padrão compatível com o descrito pelo ML3P. Esse resultado não constitui evidência de propriedade psicométrica dos itens. A referência de dificuldade foi a dificuldade-alvo definida na especificação do agente gerador, e não um parâmetro calibrado com respondentes reais, e o caderno não incluiu itens-âncora. O que os dados mostram é a correspondência entre a dificuldade pretendida na geração e as taxas de acerto atribuídas pelo agente simulador, ambas produzidas por modelos de linguagem.
+
+Na validação com itens do ENEM (QP01), a taxa simulada superou a probabilidade prevista pela CCI em $43$ das $45$ combinações de item e faixa no critério de corte amplo, e o item de maior dificuldade obteve $0{,}454$ na faixa baixa, contra $0{,}172$ previstos. Nos itens gerados, a faixa baixa dos itens difíceis permaneceu entre $0{,}186$ e $0{,}275$, próxima do acerto casual. A proporção de pares ordenados de forma inversa também foi menor, de $10{,}2\%$ contra $25{,}1\%$ no critério de corte amplo. Esses resultados levantam a hipótese de que o agente simulador diferencia os níveis de dificuldade com mais regularidade em itens gerados por LLM do que em itens elaborados por humanos, mesmo sem acesso ao gabarito ou à dificuldade-alvo. Duas diferenças entre os experimentos impedem confirmar essa hipótese. Na QP01, a referência foi o $b$ oficial, contínuo, e todos os pares de itens entraram na contagem; nos itens gerados, a referência teve três níveis, e apenas pares de níveis distintos foram comparados. Além disso, os conjuntos de itens diferem em conteúdo e em distribuição de dificuldade.
+
+Duas explicações, não testadas neste trabalho, são compatíveis com essa diferença. A primeira é a linguagem dos itens: o texto produzido pelo agente gerador pode seguir padrões de estrutura e vocabulário característicos de modelos de linguagem, o que pode tornar a dificuldade pretendida mais legível para outro modelo. Como o agente gerador empregou o Gemini e o agente simulador, o DeepSeek, essa explicação depende de padrões compartilhados entre modelos distintos, e não de um mesmo modelo avaliando o próprio texto. A segunda é a ausência dos itens gerados nos dados de treinamento do agente simulador, o que eliminaria o efeito de itens do ENEM já conhecidos pelo modelo sobre as respostas simuladas. Testar as duas explicações exigiria, por exemplo, simular itens humanos inéditos e itens gerados por diferentes modelos no mesmo experimento.
+
+Os dois itens difíceis da H23 apresentaram taxas próximas de $0{,}50$ na faixa alta, a menor diferença entre faixas e inversão entre as faixas baixa e média. Nesses itens, a taxa simulada baixa não permite concluir que o item seja difícil para estudantes, e o comportamento atípico indica a necessidade de revisão humana antes de qualquer uso. Nessa etapa, o agente simulador serve para sinalizar itens a revisar, e não para certificar a dificuldade.
+
+As taxas dos eixos Brasil e global foram praticamente iguais em todas as faixas, de modo que a simulação não indicou diferença de comportamento associada ao contexto do item. Como os itens de cada eixo diferem também no texto-base e nas alternativas, a ausência de diferença não descarta vieses que a QP02 analisou no nível do conteúdo.
+
+Os resultados estão sujeitos a quatro limitações. A amostra é pequena e desbalanceada, com três itens fáceis, o que restringe a caracterização desse nível. Cada item foi simulado uma única vez, e, na QP01, a variação entre execuções de um mesmo item foi de $0{,}026$ no MAE, o que torna incertas as diferenças pequenas entre itens. No limiar $\theta = \pm 1{,}5$, as faixas extremas reúnem $64$ e $56$ estudantes, o que torna instáveis as taxas por item nessas faixas. Por fim, os resultados referem-se a um único modelo simulador e a cinco habilidades de Ciências Humanas, sem generalização para outros modelos ou áreas.

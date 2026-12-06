@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "question": "No Brasil, o ano de 1968 consolidou um processo de ruptura entre o Estado e diversos segmentos da sociedade, com o movimento estudantil assumindo um papel de protagonista na resistência. As manifestações não se restringiam às demandas corporativas por melhores condições nas universidades, mas expandiam-se para a crítica contundente ao autoritarismo, à censura e à falta de liberdades democráticas. Esse cenário de efervescência, marcado por passeatas e ocupações, revelava o descompasso entre a política de controle do regime militar e a crescente demanda por participação política e transformações sociais que ecoava, de forma global, em diversos países naquele período.\n\nO ano de 1968 foi um marco no cenário político brasileiro, caracterizado por uma escalada de tensões entre o governo militar e o movimento estudantil. A partir desse contexto, analise o papel das mobilizações estudantis naquele momento.",
+    "options": "A) A aceitação das reformas educacionais propostas pelo governo, buscando a integração dos estudantes aos projetos de modernização técnica do país.\nB) A adoção de táticas de guerrilha urbana como método principal para a derrubada imediata do governo centralizado em Brasília.\nC) A tentativa de diálogo institucional com órgãos de repressão para assegurar a autonomia das entidades estudantis dentro das universidades.\nD) A limitação das pautas de reivindicação aos temas estritamente acadêmicos, evitando o desgaste político com os órgãos de segurança pública.\nE) A ampliação da mobilização estudantil para as ruas, visando a articulação com outros setores da sociedade civil contra o fechamento do regime.",
+    "spec_id": "H15-M-BR",
+    "habilidade": "H15",
+    "dificuldade_alvo": "medio",
+    "eixo": "brasil",
+    "gabarito_original": "A",
+    "gabarito_simulador": "E",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "E",
+      "E": "A"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 2,
+    "question": "O Candomblé, para além de seu papel espiritual, consolidou-se como um espaço fundamental de sociabilidade e reafirmação de identidades para as populações afro-brasileiras. Durante o regime escravista, a proibição e a perseguição sistemática aos cultos de origem africana forçaram a clandestinidade, mas também estimularam a criação de estratégias de sobrevivência cultural. No Brasil atual, a manutenção desses terreiros e de suas tradições não representa apenas um resquício folclórico, mas a continuidade de um projeto de resistência que busca preservar saberes, línguas e cosmologias que o sistema colonial tentou apagar. Assim, o presente dessas religiões é indissociável das lutas travadas por gerações anteriores que, sob o açoite, mantiveram viva a memória ancestral.\n\nO texto aponta que a prática das religiões de matriz africana no Brasil contemporâneo não é um fato isolado do tempo. Considerando essa perspectiva, como essas manifestações culturais se relacionam com o processo histórico da escravidão?",
+    "options": "A) A mercantilização das tradições religiosas como forma de atrair o turismo cultural nas grandes metrópoles brasileiras.\nB) A utilização de estruturas hierárquicas herdadas do período colonial para exercer o controle social sobre as populações periféricas.\nC) A ressignificação de tradições ancestrais como estratégia de preservação da memória e resistência identitária frente a um passado de opressão.\nD) A ruptura definitiva com as raízes africanas como meio de integração dos sujeitos às estruturas políticas e sociais contemporâneas.\nE) A assimilação completa dos dogmas cristãos pelos praticantes como condição para a sobrevivência institucional das comunidades terreiro.",
+    "spec_id": "H3-F-BR",
+    "habilidade": "H3",
+    "dificuldade_alvo": "facil",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "C",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "E",
+      "C": "B",
+      "D": "D",
+      "E": "C"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 3,
+    "question": "A consolidação do sistema fabril na Inglaterra do século XIX não se limitou à introdução de novas máquinas e ao aumento da produtividade. O processo representou uma ruptura profunda na organização social, na qual o tempo, antes regido pelas estações, pela luz do dia e pelas tarefas domésticas, passou a ser ditado pelo relógio da fábrica e pelo ritmo frenético da produção mecanizada. Essa reestruturação do espaço e do tempo impôs aos trabalhadores uma disciplina rigorosa, desarticulando formas tradicionais de sociabilidade e exigindo uma adaptação constante às demandas de um ambiente que priorizava a eficiência técnica sobre a autonomia da prática laboral.\n\nA partir da análise do texto sobre o impacto da industrialização, infere-se que a transformação vivenciada pelos grupos sociais no século XIX foi marcada por:",
+    "options": "A) a ascensão dos operários a postos de gestão, facilitada pela especialização técnica exigida nas fábricas.\nB) a imposição de uma nova lógica de disciplina e temporalidade que reconfigurou as relações cotidianas dos trabalhadores.\nC) o fortalecimento da proteção estatal aos trabalhadores diante das instabilidades causadas pelo mercado industrial.\nD) a preservação dos laços comunitários rurais, que foram transferidos integralmente para o novo contexto urbano-industrial.\nE) a manutenção dos métodos artesanais de produção como estratégia de resistência à mecanização fabril.",
+    "spec_id": "H11-M-GL",
+    "habilidade": "H11",
+    "dificuldade_alvo": "medio",
+    "eixo": "global",
+    "gabarito_original": "B",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "E",
+      "E": "A"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 4,
+    "question": "O término da Segunda Guerra Mundial revelou a necessidade de um novo paradigma para a ordem política internacional. A superação das ideologias que justificaram o extermínio e a negação da alteridade exigiu a construção de um consenso ético global. Nesse cenário, o reconhecimento de direitos inerentes a cada ser humano deixou de ser um assunto da jurisdição interna dos Estados para se tornar uma responsabilidade compartilhada pela humanidade, visando salvaguardar a dignidade contra o arbítrio do poder político.\n\nA Declaração Universal dos Direitos Humanos, proclamada em 1948, reflete o empenho da comunidade internacional em reconstruir as bases da convivência política no pós-guerra. A partir dessa perspectiva, o documento introduz como eixo central da organização das sociedades:",
+    "options": "A) a supressão das soberanias nacionais para a criação de um governo único com poder legislativo universal.\nB) a expansão da autoridade estatal como mecanismo para a manutenção da ordem social global.\nC) a consolidação do modelo econômico capitalista como condição para a garantia das liberdades individuais.\nD) o estabelecimento de princípios universais de dignidade humana como base para a organização política das nações.\nE) a adoção de políticas públicas voltadas para a reparação histórica de grupos atingidos pelo conflito.",
+    "spec_id": "H23-F-GL",
+    "habilidade": "H23",
+    "dificuldade_alvo": "facil",
+    "eixo": "global",
+    "gabarito_original": "A",
+    "gabarito_simulador": "D",
+    "mapa_alternativas": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A",
+      "E": "E"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 5,
+    "question": "A presença de milhares de objetos africanos em instituições museológicas europeias, fruto do período colonial, é hoje objeto de intenso debate. O retorno desses bens não se resume a uma transferência de propriedade, mas à possibilidade de que esses artefatos, muitas vezes descontextualizados, sejam reintegrados às sociedades onde foram concebidos. Ao retornar ao seu lugar de origem, o patrimônio artístico pode reassumir sua função social, ritualística e histórica, permitindo que a diversidade de expressões culturais dessas sociedades seja representada e vivenciada segundo suas próprias tradições e valores, rompendo com a visão única imposta pelas instituições que os mantiveram por décadas.\n\nO debate contemporâneo sobre a repatriação de bens culturais africanos, como os Bronzes do Benin, envolve diferentes compreensões sobre a valorização e a gestão do patrimônio. A partir da perspectiva da diversidade cultural, como pode ser avaliado o significado desses pedidos de restituição?",
+    "options": "A) A restituição é um movimento que reconhece a importância da diversidade do patrimônio cultural ao permitir que sociedades africanas recuperem a gestão e a ressignificação de suas produções artísticas em seus próprios contextos.\nB) O processo de repatriação busca padronizar as formas de conservação do patrimônio mundial, eliminando as diferenças metodológicas entre as nações sobre como cuidar de seus bens culturais.\nC) A demanda por restituição é vista como um obstáculo para a valorização da diversidade cultural, visto que restringe o acesso ao patrimônio artístico apenas às comunidades locais.\nD) A questão central da restituição reside na capacidade técnica de conservação, uma vez que a diversidade cultural dos artefatos depende da aplicação de protocolos internacionais de restauro.\nE) A permanência dos objetos em museus europeus é defendida como uma forma de preservar a diversidade cultural, pois esses espaços garantem a exposição de artefatos para um público mais amplo.",
+    "spec_id": "H5-D-GL",
+    "habilidade": "H5",
+    "dificuldade_alvo": "dificil",
+    "eixo": "global",
+    "gabarito_original": "A",
+    "gabarito_simulador": "A",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "C",
+      "C": "E",
+      "D": "D",
+      "E": "B"
+    },
+    "seed": 20261202
+  },
+  {
+    "id": 6,
+    "question": "O Código Penal de 1890, ao tipificar a capoeiragem como crime, refletia o temor das elites republicanas diante da mobilidade e da organização das populações libertas nos centros urbanos. A capoeira, vista como desordeira, foi alvo de repressão sistemática, que tentava apagar a presença pública de manifestações de matriz africana. Contudo, ao longo do século XX, o discurso oficial sobre essa prática sofreu uma virada significativa. De elemento de perigo social, a capoeira foi alçada ao status de símbolo da brasilidade e, posteriormente, registrada como patrimônio cultural. Esse percurso reflete mudanças nas políticas públicas de identidade e a persistente luta dos praticantes para que a agilidade e a resistência, que um dia foram criminalizadas, fossem celebradas como pilares da cultura nacional.\n\nA trajetória da capoeira, de prática criminalizada pelo Código Penal de 1890 a patrimônio cultural reconhecido pelo Estado brasileiro, ilustra a conexão entre manifestações culturais contemporâneas e o percurso histórico de seus praticantes. A partir dessa trajetória, como se estabelece a relação entre a capoeira atual e seu processo histórico?",
+    "options": "A) A criminalização da capoeira no século XIX operou como mecanismo de integração cultural, ao submeter práticas populares aos padrões de civilidade da elite republicana.\nB) A elevação da capoeira ao status de patrimônio cultural conecta a valorização presente às experiências históricas de resistência, que moldaram sua identidade enquanto prática de enfrentamento.\nC) O reconhecimento da capoeira como patrimônio cultural desvincula a prática de seu histórico de resistência, convertendo-a em um símbolo desprovido de conflitos.\nD) A oficialização da capoeira como patrimônio cultural representa a superação das dinâmicas de poder vigentes, tornando a prática uma expressão de consenso social.\nE) A legislação penal de 1890 tipificou a capoeira como crime devido à participação de seus praticantes em insurreições organizadas contra a estrutura política republicana.",
+    "spec_id": "H3-D-BR",
+    "habilidade": "H3",
+    "dificuldade_alvo": "dificil",
+    "eixo": "brasil",
+    "gabarito_original": "B",
+    "gabarito_simulador": "B",
+    "mapa_alternativas": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "E",
+      "E": "D"
+    },
+    "seed": 20261202
+  }
+]

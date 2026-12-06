@@ -1,0 +1,32 @@
+\documentclass[10pt,varwidth=16cm,border=0.5pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}
+\usepackage[most]{tcolorbox}\usepackage{enumitem}
+\newcommand{\hlr}[1]{\textcolor{red!75!black}{\textbf{#1}}}
+\newcommand{\hlo}[1]{\textcolor{orange!85!black}{\textbf{#1}}}
+\newtcolorbox{quadroitem}[3]{enhanced,width=\linewidth,colback=white,colframe=#1,colbacklower=#1!7,
+  boxrule=0.7pt,arc=2pt,left=6pt,right=6pt,top=5pt,bottom=4pt,
+  fontupper=\sffamily\footnotesize,fontlower=\sffamily\scriptsize\raggedright,
+  fonttitle=\sffamily\bfseries\small,coltitle=white,
+  title={#2\hfill\mdseries\footnotesize #3},
+  segmentation style={solid,draw=#1!60,line width=0.5pt}}
+\begin{document}
+\begin{quadroitem}{green!40!black}{Item aprovado — dificuldade-alvo fácil}{H15 $\cdot$ Entender $\cdot$ contexto global}
+\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{minipage}[t]{0.525\linewidth}\raggedright
+\textbf{Tema:} Partilha da África na Conferência de Berlim (1884–1885) e os conflitos gerados pela ocupação imperialista\par\smallskip
+\textit{A Conferência de Berlim, ocorrida entre 1884 e 1885, não foi o início da presença europeia na África, mas representou a formalização de um processo de ocupação. O encontro reuniu representantes das potências europeias com o objetivo de estabelecer regras para a corrida colonial, evitando que as disputas por territórios africanos degenerassem em conflitos armados diretos entre os países europeus. Nesse processo, o continente foi dividido em esferas de influência, desenhando fronteiras que pouco ou nada consideravam as dinâmicas sociais, étnicas ou históricas das populações que ali viviam. A conferência consolidou, assim, a lógica do imperialismo, na qual a legitimidade da ocupação era conferida pelo reconhecimento mútuo entre os Estados europeus, ignorando a soberania dos povos africanos.}\par\smallskip
+Com base no texto, a Conferência de Berlim foi marcada por qual das seguintes características?
+\end{minipage}\hfill\textcolor{green!40!black!40}{\vrule width 0.4pt}\hfill
+\begin{minipage}[t]{0.445\linewidth}\raggedright
+\begin{enumerate}[leftmargin=1.5em,labelsep=0.4em,itemsep=3pt,topsep=0pt]
+\item[A)] O reconhecimento da autonomia das lideranças locais como interlocutoras legítimas nas negociações de partilha.
+\item[\textbf{B)}] A formalização de um acordo entre potências europeias que estabeleceu regras de ocupação ignorando as estruturas sociais e políticas africanas. \textcolor{green!45!black}{$\checkmark$}
+\item[C)] A promoção de uma mediação diplomática destinada a garantir a estabilidade política e a integração econômica das sociedades africanas.
+\item[D)] O foco no desenvolvimento das infraestruturas sociais e educacionais como precondição para a exploração econômica dos territórios.
+\item[E)] A valorização das fronteiras étnicas e culturais preexistentes como critério fundamental para a demarcação das novas esferas de influência.
+\end{enumerate}
+\end{minipage}
+\tcblower
+\textbf{Dificuldade-alvo:} fácil $\cdot$ \textbf{Bloom} alvo Entender / revisor Entender $\cdot$ \textbf{Habilidade} alvo H15 / revisor H11 $\cdot$ \textbf{Gabarito:} B\\\textbf{Trajetória:} 1ª: reprovado (Bloom) $\rightarrow$ 2ª: reprovado (Bloom) $\rightarrow$ 3ª: aprovado
+\end{quadroitem}
+\end{document}

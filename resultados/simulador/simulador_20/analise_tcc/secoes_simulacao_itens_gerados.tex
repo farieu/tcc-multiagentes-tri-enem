@@ -1,0 +1,86 @@
+% =====================================================================
+% (A) METODOLOGIA — trecho para a seção de aplicação do agente simulador
+%     aos itens gerados (Etapa III). Ajustar o \label à numeração do texto.
+% =====================================================================
+
+\subsection{Aplicação do Agente Simulador aos Itens Gerados}
+\label{sec:met-sim-gerados}
+
+Os $20$ itens aprovados pelos três agentes revisores foram submetidos ao agente simulador com o mesmo prompt, o mesmo modelo e os mesmos $20$ lotes de $50$ estudantes empregados na validação em Ciências Humanas, o que totalizou $400$ chamadas. Antes do envio, o identificador da especificação, que contém a habilidade e a dificuldade-alvo, foi substituído por um número sequencial em ordem aleatória, as alternativas foram embaralhadas com semente fixa e o gabarito foi remapeado. A execução era interrompida caso o identificador original aparecesse no texto do item.
+
+Como os itens gerados não dispõem de parâmetros calibrados, a análise restringiu-se ao comportamento das respostas simuladas, sem cálculo de aderência à CCI. Para cada item, foram calculadas a taxa de acerto simulada ($P_{sim}$) nas faixas de habilidade baixa, média e alta, nos mesmos limiares $\theta = \pm 0{,}5$, $\pm 1{,}0$ e $\pm 1{,}5$ da validação, e a diferença $D = P_{sim}^{alta} - P_{sim}^{baixa}$ como indicador da separação entre faixas. Também foram calculados a correlação ponto-bisserial ($r_{pb}$) entre o acerto e $\theta$ e a média do parâmetro de dificuldade retornado pelo agente simulador nos $20$ lotes ($\hat{b}$). A correspondência entre a dificuldade-alvo da especificação, codificada como fácil $= 1$, médio $= 2$ e difícil $= 3$, e o comportamento simulado foi avaliada pela correlação de Spearman ($\rho$), pelo teste de Kruskal-Wallis e pela contagem, dentro de cada faixa de habilidade, dos pares de itens de níveis distintos em que o item de maior dificuldade-alvo obteve taxa simulada superior. Os pares de especificações com mesma habilidade e dificuldade-alvo foram comparados entre os eixos Brasil e global de forma descritiva.
+
+% =====================================================================
+% (B) RESULTADOS
+% =====================================================================
+
+\section{Simulação dos Itens Gerados}
+\label{sec:res-sim-gerados}
+
+Dos $20$ itens aprovados, três tinham dificuldade-alvo fácil, dez média e sete difícil, com $11$ itens no eixo Brasil e nove no global. As $400$ chamadas retornaram respostas para os $50$ estudantes de cada lote, sem falhas no analisador de saída, e os valores de $\theta$ retornados coincidiram com os dos lotes enviados. A Tabela~\ref{tab:sim20-itens} apresenta as taxas de acerto simuladas de cada item no limiar $\theta = \pm 0{,}5$, e a Figura~\ref{fig:sim20-faixas} representa as mesmas taxas por dificuldade-alvo.
+
+% --- Tabela por item (±0,5): colar aqui o conteúdo de tab_itens_05.tex ---
+\input{tabelas/tab_itens_05}
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=\linewidth]{figuras/fig_faixas_itens_gerados.pdf}
+\caption{Taxas de acerto simuladas dos itens gerados por faixa de habilidade e dificuldade-alvo, no limiar $\theta = \pm 0{,}5$}
+\label{fig:sim20-faixas}
+\fonte{Elaborada pelo autor (2026).}
+\end{figure}
+
+No limiar $\theta = \pm 0{,}5$, a taxa simulada aumentou da faixa baixa para a média e da média para a alta em $19$ dos $20$ itens. A exceção foi o item difícil da habilidade H23 no eixo global, com taxa de $0{,}275$ na faixa baixa e $0{,}239$ na média. Na média dos $20$ itens, as taxas foram de $0{,}303$, $0{,}524$ e $0{,}763$ nas faixas baixa, média e alta. As médias por nível ficaram ordenadas do fácil para o difícil nas três faixas, com $0{,}557$, $0{,}280$ e $0{,}226$ na faixa baixa e $0{,}960$, $0{,}792$ e $0{,}636$ na alta. Na faixa baixa, as taxas dos sete itens difíceis variaram de $0{,}186$ a $0{,}275$, próximas do acerto casual de $0{,}20$ fixado no prompt, enquanto as dos três itens fáceis variaram de $0{,}458$ a $0{,}627$.
+
+Considerando os $1.000$ estudantes, a taxa de acerto média foi de $0{,}794$ nos itens fáceis, $0{,}546$ nos médios e $0{,}402$ nos difíceis. A correlação de Spearman entre a dificuldade-alvo e a taxa simulada foi de $\rho = -0{,}772$ ($p < 0{,}001$), e o teste de Kruskal-Wallis indicou diferença entre os três níveis ($H = 11{,}63$; $p = 0{,}003$). Os intervalos dos níveis fácil e médio não se sobrepuseram, mas quatro itens médios obtiveram taxa inferior à do item difícil com maior acerto ($0{,}486$). Na comparação par a par dentro de cada faixa, o item de maior dificuldade-alvo obteve taxa superior em $37$ dos $363$ pares de itens de níveis distintos ($10{,}2\%$), com cinco empates.
+
+A diferença $D$ entre as faixas alta e baixa variou de $0{,}221$ a $0{,}642$, e a correlação ponto-bisserial, de $0{,}186$ a $0{,}529$. Os dois itens difíceis da H23 apresentaram os menores valores das duas medidas ($D$ de $0{,}233$ e $0{,}221$; $r_{pb}$ de $0{,}186$ e $0{,}210$) e taxas próximas de $0{,}50$ na faixa alta, inferiores às dos demais itens difíceis, que variaram de $0{,}556$ a $0{,}820$.
+
+A Tabela~\ref{tab:sim20-niveis} reúne as taxas médias por nível nos três limiares, e as taxas por item nos limiares $\theta = \pm 1{,}0$ e $\theta = \pm 1{,}5$ constam no Apêndice~[LABEL DO APÊNDICE].
+
+% --- Tabela por nível × limiar: colar aqui o conteúdo de tab_niveis.tex ---
+\input{tabelas/tab_niveis}
+
+Com o aumento do limiar, a diferença média entre as faixas extremas passou de $0{,}460$ para $0{,}569$ e $0{,}663$, com as mesmas respostas agregadas em faixas extremas menores. A ordenação das médias do nível fácil para o difícil manteve-se em todas as faixas, exceto na faixa baixa do limiar $\theta = \pm 1{,}5$, composta por $64$ estudantes, na qual a taxa dos itens médios ($0{,}186$) ficou abaixo da dos difíceis ($0{,}214$). A monotonicidade entre faixas foi observada em $19$ itens nos limiares $\pm 0{,}5$ e $\pm 1{,}0$ e em $18$ no limiar $\pm 1{,}5$, e os itens não monotônicos foram os dois itens difíceis da H23. O número de pares com taxa superior para o item de maior dificuldade-alvo passou de $37$ para $48$ e $72$ dos $363$ pares.
+
+A Figura~\ref{fig:sim20-b} relaciona a taxa simulada de cada item ao parâmetro $\hat{b}$ retornado pelo agente simulador. A média de $\hat{b}$ foi de $-1{,}48$ nos itens fáceis, $0{,}39$ nos médios e $1{,}43$ nos difíceis, com correlação de Spearman de $\rho = 0{,}743$ ($p < 0{,}001$) com a dificuldade-alvo. A correlação entre $\hat{b}$ e a taxa simulada foi de $\rho = -0{,}992$. Cinco dos dez itens médios receberam $\hat{b}$ superior ao do item difícil de menor estimativa ($0{,}71$), e o desvio padrão de $\hat{b}$ entre os lotes variou de $0{,}24$ a $0{,}86$.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.75\linewidth]{figuras/fig_b_agente_vs_acerto.pdf}
+\caption{Taxa de acerto simulada e parâmetro de dificuldade retornado pelo agente simulador para os itens gerados}
+\label{fig:sim20-b}
+\fonte{Elaborada pelo autor (2026).}
+\end{figure}
+
+O nível da Taxonomia de Bloom retornado pelo agente simulador coincidiu com o nível-alvo da especificação em todos os $60$ registros de itens fáceis (compreender), em $99$ dos $200$ registros de itens médios (analisar) e em $72$ dos $140$ de itens difíceis (avaliar).
+
+Em uma análise complementar das características textuais, a extensão conjunta do texto-base e do enunciado apresentou correlação de Spearman de $\rho = 0{,}674$ ($p = 0{,}001$) com $\hat{b}$. O gabarito foi a alternativa mais extensa em $11$ dos $20$ itens, entre eles os dois itens difíceis da H23.
+
+A Tabela~\ref{tab:sim20-pares} compara os itens dos eixos Brasil e global com mesma habilidade e dificuldade-alvo.
+
+% --- Tabela de pares: colar aqui o conteúdo de tab_pares.tex ---
+\input{tabelas/tab_pares}
+
+A taxa média foi de $0{,}530$ nos itens do eixo Brasil e de $0{,}536$ nos do eixo global. Nos oito confrontos da Tabela~\ref{tab:sim20-pares}, a diferença entre o item do eixo Brasil e o do eixo global variou de $-0{,}192$ a $0{,}200$, com cinco diferenças positivas e três negativas.
+
+% =====================================================================
+% (C) DISCUSSÃO
+% =====================================================================
+
+\section{Comportamento Simulado dos Itens Gerados (QP03)}
+\label{sec:disc-qp03}
+
+A QP03 investigou o comportamento do agente simulador diante dos itens aprovados pela arquitetura. No agregado, as respostas simuladas reproduziram o padrão descrito pelo ML3P: a taxa de acerto aumentou com a habilidade em quase todos os itens e limiares, e as médias por nível ordenaram-se do fácil para o difícil. A dificuldade-alvo definida na especificação do agente gerador correspondeu, portanto, à dificuldade atribuída pelo agente simulador, tanto na taxa simulada quanto no $\hat{b}$. Essa correspondência não equivale a uma propriedade psicométrica dos itens. Sem calibração com respondentes reais e sem itens-âncora no mesmo caderno, os resultados indicam coerência entre dois modelos de linguagem, o que gerou o item e o que simulou as respostas, e não a dificuldade que os itens teriam para estudantes.
+
+A correlação de $-0{,}992$ entre $\hat{b}$ e a taxa simulada indica que as respostas simuladas variaram quase inteiramente em função da dificuldade estimada pelo próprio agente simulador. A ordenação dos itens reflete, assim, a estimativa de dificuldade do agente simulador. Na validação com itens do ENEM (QP01), essa estimativa ficou abaixo do $b$ oficial em todos os itens, com diferença média de $1{,}104$ e correlação de $0{,}621$. Os valores de $\hat{b}$ dos itens gerados devem, por isso, ser lidos como posição relativa entre os itens, e não como valores na escala do INEP.
+
+A hipótese de que o agente simulador diferencia melhor itens gerados por LLM do que itens elaborados por humanos encontra indícios compatíveis nos dados, mas não pode ser confirmada pelo delineamento. Na QP01, com o critério de corte amplo, a taxa simulada superou a probabilidade prevista pela CCI em $43$ das $45$ combinações de item e faixa, e o item de maior dificuldade obteve $0{,}454$ na faixa baixa, contra $0{,}172$ previstos. Nos itens gerados, a faixa baixa dos itens difíceis permaneceu entre $0{,}186$ e $0{,}275$, próxima do acerto casual fixado no prompt. A proporção de pares ordenados de forma inversa também foi menor ($10{,}2\%$ contra $25{,}1\%$ no critério de corte amplo). Duas diferenças entre os experimentos impedem atribuir esse resultado à origem dos itens. Na QP01, a referência foi o $b$ oficial, contínuo, e todos os pares de itens foram comparados; nos itens gerados, a referência foi a dificuldade-alvo, com três níveis, e apenas pares de níveis distintos entraram na contagem. Uma explicação possível para o menor acerto na faixa baixa é a ausência dos itens gerados nos dados de treinamento do modelo, o que eliminaria o efeito de itens já conhecidos pelo modelo. Essa explicação permanece como hipótese, pois o experimento não manipulou a exposição prévia dos itens.
+
+Os dois itens difíceis da H23 concentraram os sinais de comportamento atípico: os maiores $\hat{b}$, os menores $D$ e $r_{pb}$, a ausência de monotonicidade entre faixas e taxas próximas de $0{,}50$ na faixa alta. Na leitura desses itens, o gabarito é a alternativa mais extensa e retoma termos do texto-base, características que, em itens elaborados para estudantes, costumam facilitar a identificação da resposta correta [CITAR: guia de elaboração de itens sobre pistas no gabarito, ex.: Guia do INEP]. A associação entre a extensão do texto e $\hat{b}$ sugere que a dificuldade atribuída pelo agente simulador acompanha características superficiais do item, como a extensão do texto, hipótese que o experimento não testou. Nesses dois itens, a taxa simulada baixa não permite concluir que o item seja difícil para estudantes e indica a necessidade de revisão humana. Nessa etapa, o agente simulador serve para sinalizar itens a revisar, e não para certificar a dificuldade.
+
+O gabarito como alternativa mais extensa em $11$ dos $20$ itens, acima dos quatro esperados se a posição de maior extensão fosse aleatória entre as cinco alternativas, indica uma característica de redação que os agentes revisores não verificaram. A inclusão de uma regra de equilíbrio de extensão entre alternativas no prompt do agente gerador ou no critério do revisor de habilidade é um ajuste direto para versões futuras da arquitetura.
+
+A comparação entre os eixos Brasil e global não mostrou direção consistente: as médias diferiram em $0{,}006$, e as diferenças nos pares tiveram sinais opostos. Como os itens de cada par diferem no contexto, no texto-base e nas alternativas, as diferenças refletem o conteúdo de cada item, e o número de pares não sustenta inferência sobre viés regional do agente simulador.
+
+Os resultados estão sujeitos a cinco limitações. A amostra é pequena e desbalanceada, com três itens fáceis, o que restringe a caracterização desse nível. Cada item foi simulado uma única vez, e, na QP01, a variação do MAE entre execuções de um mesmo item foi de $0{,}026$, de modo que diferenças pequenas entre itens podem decorrer da variabilidade entre execuções. A dificuldade-alvo e $\hat{b}$ derivam de modelos de linguagem, sem referência externa, e a concordância entre eles pode refletir critérios compartilhados pelos dois modelos. No limiar $\theta = \pm 1{,}5$, as faixas extremas reúnem $64$ e $56$ estudantes, o que torna instáveis as taxas por item nessas faixas. Por fim, os resultados referem-se a um único modelo simulador e a cinco habilidades de Ciências Humanas, sem generalização para outros modelos ou áreas.

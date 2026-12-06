@@ -1,0 +1,842 @@
+[
+ {
+  "spec_id": "H11-D-BR",
+  "dificuldade_alvo": "dificil",
+  "eixo": "brasil",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "O Quilombo dos Palmares não deve ser compreendido como um refúgio de escravizados fugidos, mas como um projeto de sociedade que emergiu no contexto das tensões do período colonial. A Serra da Barriga serviu de palco para a confluência de indivíduos originários de diversas regiões da África, cujas bagagens culturais foram reconfiguradas diante da necessidade de sobrevivência. A estabilidade política e o crescimento demográfico de Palmares dependiam, em grande medida, da mediação entre os conhecimentos agrícolas trazidos pelos africanos, a apropriação de técnicas de defesa e a negociação constante com os povoados coloniais vizinhos, estabelecendo um sistema complexo de trocas que desafiava a lógica do domínio colonial.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "O Quilombo dos Palmares, ao longo do século XVII, tornou-se um símbolo de resistência ao sistema colonial. Considerando a complexidade da formação dessa sociedade, como se pode avaliar o papel das práticas culturais e organizacionais dos grupos que compuseram Palmares em relação à sua permanência no tempo e no espaço?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A estrutura política de Palmares configurou-se pela transposição direta de hierarquias de linhagem das sociedades da África Centro-Ocidental, consolidando o poder através da manutenção de tradições ancestrais inalteradas.",
+     "justificativa": "Incorreta. Embora houvesse referências culturais, a organização de Palmares foi um processo de síntese e adaptação a um novo território, e não uma mera transposição de modelos africanos de linhagem."
+    },
+    {
+     "letra": "B",
+     "texto": "O distanciamento das redes de comércio regional foi a estratégia central para garantir a autonomia produtiva e proteger os recursos coletivos da cobiça dos colonizadores.",
+     "justificativa": "Incorreta. Palmares dependia de trocas comerciais com povoados vizinhos para obter bens que não produzia, sendo a integração com o mercado regional uma estratégia de sustentabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "A longevidade do quilombo resultou da capacidade de seus habitantes em sintetizar diferentes tradições culturais e conhecimentos técnicos para adaptar-se ao ambiente da Serra da Barriga.",
+     "justificativa": "Correta. A longevidade do quilombo derivou da agência de seus integrantes, que criaram novas formas de organização social e práticas produtivas, integrando saberes diversos para sobreviver e se defender no novo ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "A resistência palmarina pautou-se pelo fortalecimento de milícias armadas, priorizando a preparação para o conflito bélico em detrimento da estruturação de sistemas produtivos agrícolas.",
+     "justificativa": "Incorreta. A resistência em Palmares não se restringiu à dimensão militar; a capacidade de organizar a produção agrícola e manter trocas comerciais foi parte essencial de sua resiliência política."
+    },
+    {
+     "letra": "E",
+     "texto": "A organização social de Palmares encontrou barreiras para sua manutenção a longo prazo devido às limitações impostas pela geografia da Serra da Barriga e pela fragilidade das redes de comunicação internas.",
+     "justificativa": "Incorreta. A longa duração do Quilombo dos Palmares demonstra que suas estratégias de organização social e comunicação foram eficazes para superar os desafios geográficos e políticos do período."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": "Ajustado o enunciado para enfatizar a relação entre práticas sociais, tempo e espaço, conforme exigido pela habilidade H11. Removidos termos absolutos ou excludentes (como 'exclusivamente', 'puramente', 'totalmente') das alternativas. Ajustadas as alternativas A, B, D e E para que apresentem interpretações plausíveis, mas incorretas, sobre a organização palmarina."
+  }
+ },
+ {
+  "spec_id": "H11-D-GL",
+  "dificuldade_alvo": "dificil",
+  "eixo": "global",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "No contexto sul-africano, a organização do espaço urbano durante o regime de segregação não foi um fenômeno acidental, mas o resultado de um planejamento estratégico que visava a fragmentação do território. Os townships, áreas periféricas destinadas a grupos específicos, foram concebidos como \"cidades-dormitório\" situadas a distâncias consideráveis dos centros econômicos. Essas áreas, caracterizadas pela escassez de investimentos em infraestrutura e serviços básicos, operavam como barreiras físicas e sociais, restringindo o acesso dos moradores a oportunidades de trabalho qualificadas e à vida urbana central. A arquitetura desses espaços, marcada por vias de acesso controladas e densidade populacional elevada, revela uma lógica de gestão que subordinava o planejamento urbano aos imperativos da estratificação racial e do controle da força de trabalho.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Com base no contexto da segregação espacial na África do Sul, avalie o papel dos townships no regime do Apartheid, considerando as estratégias de organização do território.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Consolidaram-se como polos de desenvolvimento socioeconômico, garantindo a integração dos grupos residentes à infraestrutura urbana das metrópoles.",
+     "justificativa": "Esta alternativa interpreta erroneamente a segregação como uma política de desenvolvimento urbano equilibrado, ignorando que os townships eram áreas de exclusão deliberada e subdesenvolvimento infraestrutural, não polos de integração."
+    },
+    {
+     "letra": "B",
+     "texto": "Funcionaram como dispositivos de controle territorial, restringindo a mobilidade e assegurando a manutenção da hierarquia racial no acesso aos recursos urbanos.",
+     "justificativa": "Esta alternativa reflete a realidade do planejamento segregacionista, onde a segregação espacial foi utilizada como ferramenta de controle político e populacional da mão de obra, consolidando a hierarquização racial no acesso ao território."
+    },
+    {
+     "letra": "C",
+     "texto": "Constituíram-se como enclaves de autonomia política e cultural, que permitiram o florescimento de formas de organização social independentes da tutela estatal.",
+     "justificativa": "Embora a segregação tenha ocorrido, o objetivo do Estado não era a criação de espaços de autogestão democrática, mas sim a imposição de um regime de controle estatal que visava a subordinação e o monitoramento constante dos moradores."
+    },
+    {
+     "letra": "D",
+     "texto": "Resultaram de processos espontâneos de ocupação do solo, refletindo escolhas habitacionais de grupos que buscavam proximidade com as áreas de trabalho industrial.",
+     "justificativa": "Esta alternativa confunde a segregação deliberada pelo Estado com uma migração espontânea, ignorando que a ocupação dos townships foi forçada e regulada por leis de segregação racial, não por escolhas habitacionais livres."
+    },
+    {
+     "letra": "E",
+     "texto": "Atenderam a critérios de planejamento urbano sustentável, priorizando a preservação das áreas verdes ao redor dos centros urbanos para o bem-estar dos moradores.",
+     "justificativa": "Esta alternativa inverte a lógica da segregação, sugerindo que o planejamento urbano visava a preservação ambiental, quando, na verdade, os townships eram frequentemente situados em áreas periféricas desvalorizadas, sem qualquer preocupação com critérios de sustentabilidade."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "Foram removidas expressões que atribuíam características aos grupos sociais, substituindo-as por termos focados nos processos de ocupação e residência, conforme solicitado na diretriz ética."
+  }
+ },
+ {
+  "spec_id": "H11-F-BR2",
+  "dificuldade_alvo": "facil",
+  "eixo": "brasil",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "Durante a seca de 1915, milhares de famílias do sertão cearense deixaram suas terras e seguiram a pé ou de trem em direção a Fortaleza. Para conter a chegada dos retirantes à capital, o governo estadual criou abarracamentos nos arredores da cidade, onde as famílias recebiam rações e eram mantidas sob vigilância.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Com base no texto, o deslocamento das famílias sertanejas para Fortaleza, durante a seca de 1915, é um exemplo de migração motivada pela:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "busca por postos de trabalho nas indústrias têxteis que se expandiam no interior do estado.",
+     "justificativa": "Distrator: O texto menciona o deslocamento para a capital, não para o interior, e não cita a industrialização sertaneja como fator de atração."
+    },
+    {
+     "letra": "B",
+     "texto": "mudança da sede administrativa do governo para uma cidade do interior cearense.",
+     "justificativa": "Distrator: O texto descreve o deslocamento das famílias em direção a Fortaleza, local onde o governo centralizou a assistência, e não uma mudança de capital."
+    },
+    {
+     "letra": "C",
+     "texto": "necessidade de buscar meios de subsistência diante da falta de recursos em suas terras de origem.",
+     "justificativa": "Gabarito: O texto identifica explicitamente que as famílias deixaram suas terras durante a seca e que o governo criou abarracamentos em Fortaleza para fornecer rações, evidenciando a busca por sobrevivência diante da falta de recursos."
+    },
+    {
+     "letra": "D",
+     "texto": "atração exercida pela expansão das lavouras de café que necessitavam de trabalhadores.",
+     "justificativa": "Distrator: Não há menção no texto sobre a expansão cafeeira ou sobre a demanda de mão de obra como fator para esse deslocamento."
+    },
+    {
+     "letra": "E",
+     "texto": "oportunidade de acesso a novas terras férteis localizadas no litoral norte.",
+     "justificativa": "Distrator: O texto foca na migração para a capital, Fortaleza, e não na exploração de novas áreas agrícolas no litoral norte."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": "Ajustei o enunciado e o gabarito para focar na interpretação direta do texto, evitando a necessidade de inferências complexas sobre a dependência do socorro oficial, adequando assim o item ao nível de Bloom 'entender'. A alternativa C foi reescrita para refletir a informação explícita do texto (seca/falta de recursos nas terras de origem e busca por rações/apoio em Fortaleza)."
+  }
+ },
+ {
+  "spec_id": "H11-M-BR",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "A legislação trabalhista brasileira, consolidada na década de 1940, não surgiu como uma concessão isolada, mas como parte de um projeto mais amplo de organização da sociedade e da economia. Ao instituir regras claras para o mercado de trabalho, o Estado buscou não apenas tutelar o trabalhador urbano, protegendo-o de abusos, mas também conferir ao aparato estatal o papel de mediador fundamental entre os interesses patronais e as reivindicações operárias. Nesse cenário, o cotidiano fabril foi reorganizado, transformando a fábrica em um espaço de disciplina produtiva, onde o acesso a direitos básicos, como férias, descanso semanal e carteira assinada, era indissociável da aceitação de uma nova ordem política que desencorajava a autonomia sindical e o conflito direto.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A promulgação da Consolidação das Leis do Trabalho (CLT) em 1943 representou um marco na relação entre o Estado brasileiro e os trabalhadores urbanos. Analisando esse processo, é correto afirmar que a legislação promoveu:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A consolidação do poder sindical, que passou a atuar de forma autônoma frente às demandas de aumento salarial das categorias urbanas.",
+     "justificativa": "Esta alternativa está incorreta, pois a CLT não visava à desmobilização das greves através do fortalecimento da autonomia sindical, mas sim ao controle estatal sobre as organizações operárias."
+    },
+    {
+     "letra": "B",
+     "texto": "A promoção de uma reforma agrária estrutural, que visava deslocar a força de trabalho das fábricas para o campo, garantindo a subsistência familiar.",
+     "justificativa": "Esta alternativa está incorreta, pois a legislação trabalhista da Era Vargas não focava na reforma agrária, mas sim no enquadramento do trabalhador urbano dentro de uma estrutura corporativista."
+    },
+    {
+     "letra": "C",
+     "texto": "A integração do trabalhador urbano em uma estrutura de direitos mediada pelo Estado, que vinculava a concessão de benefícios à subordinação política e à institucionalização dos conflitos.",
+     "justificativa": "Esta alternativa está correta, pois a CLT inseriu o trabalhador em um sistema de direitos garantidos pelo Estado, que em troca exigia subordinação política e a mediação obrigatória nas relações entre capital e trabalho, característica do corporativismo varguista."
+    },
+    {
+     "letra": "D",
+     "texto": "A descentralização das decisões sobre jornadas de trabalho, permitindo que cada fábrica estabelecesse suas próprias regras de produtividade e descanso.",
+     "justificativa": "Esta alternativa está incorreta, pois a CLT não buscou a descentralização administrativa, mas sim uma centralização do controle das relações laborais pelo governo federal."
+    },
+    {
+     "letra": "E",
+     "texto": "A eliminação das hierarquias no ambiente fabril, promovendo uma gestão democrática que concedia aos operários o controle direto sobre os meios de produção.",
+     "justificativa": "Esta alternativa está incorreta, pois a CLT não buscava o fim das hierarquias laborais, mas sim a sua regulamentação dentro de um modelo que preservava a lógica do capital industrial."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": ""
+  }
+ },
+ {
+  "spec_id": "H11-M-BR3",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "No início do século XX, a estrutura industrial de São Paulo consolidou-se sobre a exploração intensiva da mão de obra, submetendo mulheres e crianças a jornadas exaustivas e remunerações precarizadas. Em julho de 1917, o cenário de insatisfação culminou em um movimento de paralisação generalizada que transcendia o ambiente das fábricas têxteis, articulando diversas categorias em torno de pautas comuns, como a redução da jornada laboral e o combate à exploração infantil. O evento revelou a capacidade de organização dos trabalhadores diante de um sistema que, até então, impunha unilateralmente as condições de produção.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A partir do contexto apresentado, a mobilização dos trabalhadores paulistanos em 1917 evidencia uma mudança na postura do operariado, caracterizada por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a conformidade das operárias com as condições laborais impostas, priorizando a estabilidade do emprego diante da instabilidade econômica da época.",
+     "justificativa": "O distrator sugere uma submissão pacífica que ignora o contexto de resistência e as reivindicações de direitos laborais registradas no período."
+    },
+    {
+     "letra": "B",
+     "texto": "a convergência de diferentes categorias laborais em ações coletivas de resistência, visando a transformação da realidade fabril.",
+     "justificativa": "Gabarito: A análise do texto permite compreender que a paralisação de 1917 não foi um evento isolado, mas uma estratégia de ação coletiva organizada pelos trabalhadores para confrontar as condições de exploração, conectando a prática grevista às demandas por direitos básicos."
+    },
+    {
+     "letra": "C",
+     "texto": "a especialização das mulheres em atividades rurais, como forma de diversificar a renda das famílias operárias residentes na cidade.",
+     "justificativa": "O distrator aponta para uma prática que não condiz com o cenário industrial urbano de São Paulo no início do século XX, desconsiderando a dinâmica do trabalho fabril descrita."
+    },
+    {
+     "letra": "D",
+     "texto": "o deslocamento da mão de obra fabril para as regiões cafeeiras, em busca de melhores salários e condições de moradia.",
+     "justificativa": "O distrator inverte a lógica do fluxo migratório da época, ignorando que o crescimento das fábricas em São Paulo era, em grande parte, impulsionado pela urbanização e pela mão de obra imigrante."
+    },
+    {
+     "letra": "E",
+     "texto": "a atuação das operárias na esfera política institucional, através da ocupação de cargos legislativos para a criação de leis trabalhistas.",
+     "justificativa": "O distrator sugere uma prática de representação política institucional que não reflete a natureza da mobilização social descrita, que se pautava pela pressão direta e paralisação."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "1. Correção ética: A alternativa A foi reescrita para focar em uma postura de conformidade com as condições de trabalho, eliminando o viés de gênero e a naturalização de tarefas. 2. Ajuste de nível cognitivo (Bloom - Analisar): O enunciado e as alternativas foram reformulados para exigir que o estudante analise as causas e o significado da mobilização (ação coletiva e resistência) em vez de apenas identificar o fato isolado da greve. As alternativas agora exploram diferentes interpretações sobre a natureza da ação operária, exigindo que o estudante relacione a prática à dinâmica social do período."
+  }
+ },
+ {
+  "spec_id": "H11-M-GL",
+  "dificuldade_alvo": "medio",
+  "eixo": "global",
+  "habilidade": "H11",
+  "item": {
+   "texto_base": {
+    "texto": "No decorrer do século XIX, a paisagem urbana inglesa foi transformada pela proliferação das chaminés e pelo incessante movimento das máquinas a vapor. Dentro das fábricas, não se tratava apenas de mudar a técnica produtiva, mas de instaurar um novo ordenamento da vida. O trabalhador, antes habituado ao ciclo das estações ou às jornadas flexíveis do artesanato, viu-se submetido ao rigor do relógio. A pontualidade e a vigilância constante tornaram-se pilares indispensáveis para o funcionamento da engrenagem produtiva, moldando não apenas o comportamento dentro da fábrica, mas também a percepção de si mesmo e do tempo fora dos portões.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A partir da análise do texto sobre o cotidiano operário no século XIX, é possível identificar que a inserção desses trabalhadores no ambiente industrial provocou mudanças significativas em suas práticas sociais. Nesse contexto, a transformação mais profunda vivenciada por esse grupo foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o domínio tecnológico das máquinas permitiu aos operários maior controle sobre o seu ritmo de produção diário.",
+     "justificativa": "Incorreta. Embora o texto mencione a organização, o foco não é a tecnologia em si, mas a transformação da experiência cotidiana e a percepção do tempo pelos trabalhadores."
+    },
+    {
+     "letra": "B",
+     "texto": "a imposição da disciplina fabril reconfigurou a vivência do tempo, subordinando o cotidiano operário à lógica da produtividade mecanizada.",
+     "justificativa": "Correta. O texto destaca a transição de um tempo natural/artesanal para um tempo fabril, controlado pelo relógio e pela disciplina, o que define a nova prática social dos operários."
+    },
+    {
+     "letra": "C",
+     "texto": "a urbanização acelerada proporcionou aos trabalhadores melhores condições de moradia e maior acesso a espaços de lazer comunitário.",
+     "justificativa": "Incorreta. A Revolução Industrial, no contexto inglês do século XIX, foi marcada pela precariedade habitacional e pela densidade demográfica nas cidades, e não por um estilo de vida que privilegiava o lazer."
+    },
+    {
+     "letra": "D",
+     "texto": "o ambiente das fábricas favoreceu a continuidade das formas tradicionais de solidariedade e autonomia dos trabalhadores artesanais.",
+     "justificativa": "Incorreta. O texto enfatiza o controle e a subordinação, não a autonomia ou o fortalecimento de laços de cooperação tradicional, que foram frequentemente rompidos pelo sistema fabril."
+    },
+    {
+     "letra": "E",
+     "texto": "a intervenção estatal nas fábricas garantiu a preservação da saúde dos trabalhadores, equilibrando as demandas da produção industrial.",
+     "justificativa": "Incorreta. O texto não aborda o papel do Estado como mediador, mas sim as mudanças nas práticas e no cotidiano impostas pela própria estrutura fabril."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": ""
+  }
+ },
+ {
+  "spec_id": "H15-D-BR",
+  "dificuldade_alvo": "dificil",
+  "eixo": "brasil",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "A exploração mineral clandestina em terras indígenas, como a dos Yanomami, constitui um dos desafios mais críticos da atualidade na Amazônia. Longe de ser um evento fortuito ou restrito a ações individuais de subsistência, essa prática articula-se a cadeias produtivas globais que demandam insumos minerais, pressionando as fronteiras de proteção ambiental. A permanência desse cenário revela uma tensão persistente entre a garantia dos direitos territoriais dos povos originários, respaldados por marcos constitucionais, e as pressões por um modelo de desenvolvimento regional que, frequentemente, prioriza a exploração de recursos naturais em detrimento da integridade ecológica e sociocultural. A ineficiência das políticas de controle é agravada por uma rede de logística e financiamento que se infiltra nas lacunas da governança territorial, transformando o território em palco de disputas cujos impactos extrapolam as fronteiras locais, afetando a saúde pública e a conservação da biodiversidade.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Considerando a dinâmica do garimpo ilegal em terras Yanomami e os desdobramentos socioambientais na Amazônia, avalie a complexidade dessa questão contemporânea.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A persistência da atividade garimpeira em terras protegidas decorre, fundamentalmente, da ausência de mecanismos técnicos de vigilância remota nas áreas florestais.",
+     "justificativa": "A alternativa apresenta uma interpretação que reduz a complexidade do conflito a uma questão apenas de fiscalização, ignorando as dinâmicas econômicas globais e as pressões políticas regionais que sustentam a atividade."
+    },
+    {
+     "letra": "B",
+     "texto": "A expansão do garimpo reflete a intersecção entre a demanda global por minerais, a precarização das estruturas de fiscalização e as tensões entre projetos de desenvolvimento regional e a preservação de direitos territoriais originários.",
+     "justificativa": "Esta é a alternativa correta. O garimpo ilegal na Amazônia não é um fenômeno isolado, mas parte de uma rede complexa onde o preço dos minérios no mercado internacional, a fragilidade da governança local e a pressão por desenvolvimento regional criam um cenário onde o impacto ambiental e a violação de direitos indígenas são secundarizados por interesses econômicos."
+    },
+    {
+     "letra": "C",
+     "texto": "O conflito socioambiental na região Yanomami é motivado primordialmente pelo choque de visões de mundo entre as populações tradicionais e os trabalhadores que buscam sustento na atividade extrativista artesanal.",
+     "justificativa": "Embora a questão cultural exista, afirmar que o conflito é motivado apenas por diferenças de valores ignora as motivações econômicas de larga escala, como a exploração mineral voltada ao mercado internacional, que são centrais para o problema."
+    },
+    {
+     "letra": "D",
+     "texto": "A solução definitiva para o conflito ambiental na Amazônia reside na promoção de programas de capacitação profissional para que os trabalhadores do garimpo migrem para atividades agrícolas sustentáveis na região.",
+     "justificativa": "A alternativa sugere uma solução simplista e desconsidera que o garimpo ilegal, muitas vezes, é sustentado por redes de financiamento e logística que operam fora da legalidade, sendo necessária uma abordagem estrutural, não apenas a mudança de atividade econômica dos garimpeiros."
+    },
+    {
+     "letra": "E",
+     "texto": "O agravamento dos conflitos socioambientais em territórios protegidos é consequência direta da rigidez das normas de demarcação de terras, que impedem a integração econômica dessas áreas ao restante do país.",
+     "justificativa": "A alternativa inverte a lógica do problema. A legislação ambiental e a demarcação de terras indígenas são instrumentos de proteção e não a causa da instabilidade econômica ou do conflito; a causa é o desrespeito a essas normas."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": ""
+  }
+ },
+ {
+  "spec_id": "H15-D-GL",
+  "dificuldade_alvo": "dificil",
+  "eixo": "global",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "No Oriente Médio, a configuração territorial e a segurança nacional estão intrinsecamente ligadas à posse e ao controle de recursos estratégicos. Enquanto o petróleo permanece como o principal motor da inserção dessas economias no sistema internacional, a água, devido à sua escassez crônica e caráter transfronteiriço, emerge como uma variável de segurança existencial. As tensões não se limitam à escassez física desses insumos, mas refletem disputas por soberania, onde o controle de bacias hidrográficas e de campos de extração funciona como um mecanismo de projeção de poder. A gestão desses recursos, muitas vezes realizada sem mecanismos de governança transnacional eficazes, transforma a infraestrutura de extração e distribuição em alvos estratégicos, tornando a cooperação regional um desafio diante de interesses estatais divergentes e da busca pela hegemonia local.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Considerando a dinâmica geopolítica descrita e a natureza dos recursos envolvidos, qual é a dimensão crítica das disputas territoriais no Oriente Médio contemporâneo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A deficiência técnica na gestão de redes de distribuição hídrica é o fator preponderante para a instabilidade política regional.",
+     "justificativa": "Incorreta. Embora a infraestrutura seja importante, o conflito central reside na soberania e no controle geopolítico dos recursos hídricos compartilhados, não apenas na falha técnica de distribuição."
+    },
+    {
+     "letra": "B",
+     "texto": "A subordinação da exploração hídrica às oscilações dos preços internacionais do petróleo inviabiliza acordos regionais de cooperação.",
+     "justificativa": "Incorreta. O petróleo é um recurso estratégico central na economia global, mas a questão hídrica no Oriente Médio possui uma dimensão existencial imediata e de segurança nacional distinta da lógica de mercado do petróleo."
+    },
+    {
+     "letra": "C",
+     "texto": "A instrumentalização do acesso aos recursos naturais fundamenta estratégias de hegemonia regional e consolidação do poder estatal.",
+     "justificativa": "Correta. A questão avalia a complexidade das disputas, onde o controle de bacias hidrográficas transfronteiriças e a gestão de recursos fósseis são utilizados como instrumentos de poder estatal e afirmação de hegemonia regional, superando a visão simplista de escassez absoluta."
+    },
+    {
+     "letra": "D",
+     "texto": "A necessidade de preservação ambiental compartilhada atua como catalisador para a integração política entre as nações do Oriente Médio.",
+     "justificativa": "Incorreta. A cooperação transfronteiriça é dificultada por tensões históricas e geopolíticas, e não por uma convergência técnica ou ambiental que promoveria a paz automática."
+    },
+    {
+     "letra": "E",
+     "texto": "O aumento da pressão demográfica sobre os recursos naturais é o único determinante para os conflitos que assolam a estabilidade da região.",
+     "justificativa": "Incorreta. O crescimento demográfico é um fator de pressão, mas não é a causa única ou principal; a disputa envolve questões de segurança, soberania e controle de infraestruturas estratégicas."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": ""
+  }
+ },
+ {
+  "spec_id": "H15-F-GL",
+  "dificuldade_alvo": "facil",
+  "eixo": "global",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "A Conferência de Berlim, ocorrida entre 1884 e 1885, não foi o início da presença europeia na África, mas representou a formalização de um processo de ocupação. O encontro reuniu representantes das potências europeias com o objetivo de estabelecer regras para a corrida colonial, evitando que as disputas por territórios africanos degenerassem em conflitos armados diretos entre os países europeus. Nesse processo, o continente foi dividido em esferas de influência, desenhando fronteiras que pouco ou nada consideravam as dinâmicas sociais, étnicas ou históricas das populações que ali viviam. A conferência consolidou, assim, a lógica do imperialismo, na qual a legitimidade da ocupação era conferida pelo reconhecimento mútuo entre os Estados europeus, ignorando a soberania dos povos africanos.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Com base no texto, a Conferência de Berlim foi marcada por qual das seguintes características?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O reconhecimento da autonomia das lideranças locais como interlocutoras legítimas nas negociações de partilha.",
+     "justificativa": "Incorreta. O texto afirma que as potências europeias ignoraram a soberania dos povos africanos, logo não houve reconhecimento de autonomia."
+    },
+    {
+     "letra": "B",
+     "texto": "A formalização de um acordo entre potências europeias que estabeleceu regras de ocupação ignorando as estruturas sociais e políticas africanas.",
+     "justificativa": "Correta. O texto descreve que a conferência estabeleceu regras de ocupação entre potências europeias para dividir o continente, sem considerar as realidades locais."
+    },
+    {
+     "letra": "C",
+     "texto": "A promoção de uma mediação diplomática destinada a garantir a estabilidade política e a integração econômica das sociedades africanas.",
+     "justificativa": "Incorreta. O texto indica que o objetivo era evitar disputas entre potências europeias, e não integrar ou garantir a estabilidade das sociedades africanas."
+    },
+    {
+     "letra": "D",
+     "texto": "O foco no desenvolvimento das infraestruturas sociais e educacionais como precondição para a exploração econômica dos territórios.",
+     "justificativa": "Incorreta. O texto enfatiza a divisão territorial e a lógica imperialista, não havendo menção a investimentos em infraestrutura social ou educacional."
+    },
+    {
+     "letra": "E",
+     "texto": "A valorização das fronteiras étnicas e culturais preexistentes como critério fundamental para a demarcação das novas esferas de influência.",
+     "justificativa": "Incorreta. O texto afirma explicitamente que as fronteiras desenhadas pouco ou nada consideravam as dinâmicas étnicas ou culturais preexistentes."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "Ajustado o comando para focar na identificação de uma característica presente no texto, visando o nível de compreensão (entender). A alternativa B foi levemente reescrita para garantir que sua correspondência com o texto seja uma compreensão direta das informações apresentadas, sem exigir inferências analíticas complexas."
+  }
+ },
+ {
+  "spec_id": "H15-M-BR",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "O ano de 1968 foi um divisor de águas na relação entre o Estado brasileiro e a sociedade civil. O regime militar, consolidado após 1964, via no movimento estudantil não apenas uma oposição à gestão universitária, mas um foco de subversão política. Nas ruas e nos diretórios acadêmicos, a pauta estudantil transcendeu as demandas por verbas ou melhorias nas instalações, passando a incorporar o repúdio aos instrumentos de repressão e a exigência pelo retorno do debate público. Esse embate evidenciou a dificuldade do projeto autoritário em conciliar o controle da ordem com a crescente demanda por participação política de diversos setores da sociedade.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Considerando o contexto histórico de 1968, a atuação do movimento estudantil brasileiro pode ser analisada como uma manifestação de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A adesão de lideranças estudantis a projetos de centralização administrativa propostos pelo governo militar como forma de solucionar problemas de gestão universitária.",
+     "justificativa": "Incorreta. A mobilização estudantil de 1968 foi caracterizada pela organização de protestos contrários aos instrumentos de controle estatal, distanciando-se de propostas de centralização administrativa."
+    },
+    {
+     "letra": "B",
+     "texto": "O movimento estudantil representava uma oposição política que visava o restabelecimento de direitos civis e o questionamento da legitimidade autoritária do regime.",
+     "justificativa": "Correta. O item exige a análise do conflito, identificando que o movimento estudantil de 1968 não buscava apenas pautas acadêmicas, mas articulava uma crítica à estrutura política autoritária e à supressão das liberdades civis."
+    },
+    {
+     "letra": "C",
+     "texto": "A atuação dos estudantes concentrava-se na manutenção da estabilidade institucional, priorizando a colaboração com o Estado para a preservação da ordem pública.",
+     "justificativa": "Incorreta. A atuação dos estudantes foi pautada pelo questionamento da ordem vigente, focando em pautas de democratização e não na manutenção da estabilidade institucional do regime."
+    },
+    {
+     "letra": "D",
+     "texto": "A pauta de reivindicações dos estudantes restringia-se a questões técnicas de infraestrutura universitária, mantendo-se distante das tensões políticas do período.",
+     "justificativa": "Incorreta. O movimento de 1968 foi marcado pela politização intensa e pela crítica direta ao regime, não por uma postura de neutralidade ou foco restrito a reformas educacionais técnicas."
+    },
+    {
+     "letra": "E",
+     "texto": "A estratégia de confronto dos estudantes buscava a substituição do regime militar por uma nova forma de governo centralizado sob controle de lideranças universitárias.",
+     "justificativa": "Incorreta. O movimento estudantil não buscava a ascensão de um novo modelo de ditadura, mas sim o fim do regime autoritário e a redemocratização do país."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "As alternativas A, C e D foram reescritas para remover julgamentos de valor e descrições sobre o \"modo de ser\" do grupo, focando apenas na descrição de ações ou posicionamentos históricos, conforme solicitado na diretriz ética."
+  }
+ },
+ {
+  "spec_id": "H15-M-BR2",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "Nos anos 1990, o sul do Pará concentrou disputas relacionadas à posse e ao uso da terra. Ocupações de áreas rurais foram seguidas por despejos e confrontos, em um contexto marcado pela acentuada concentração fundiária e pelos desafios na implementação da política de reforma agrária no território brasileiro.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Ao analisar o cenário de conflitos agrários no sul do Pará durante a década de 1990, observa-se que a dinâmica das ocupações de terra reflete a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contradição estrutural entre o princípio da função social da propriedade e os elevados índices de concentração fundiária, que impulsiona a mobilização por acesso à terra.",
+     "justificativa": "O gabarito articula o conflito social com a estrutura agrária brasileira, identificando a contradição entre a função social da terra e a concentração fundiária como motor da mobilização."
+    },
+    {
+     "letra": "B",
+     "texto": "incompatibilidade técnica entre o modelo de produção latifundiário e as práticas de cultivo adotadas por grupos que buscam a ocupação de áreas rurais.",
+     "justificativa": "O distrator apresenta uma visão tecnicista que desconsidera o caráter político das disputas, focando na produtividade agrícola como se fosse o único fator determinante do conflito."
+    },
+    {
+     "letra": "C",
+     "texto": "disputa regional pelo controle de infraestruturas logísticas e redes de transporte necessárias para o escoamento da produção agropecuária na fronteira agrícola.",
+     "justificativa": "O distrator desloca o foco para questões de infraestrutura de transporte, ignorando que o conflito central reside na posse e no uso da terra, conforme o contexto histórico da região."
+    },
+    {
+     "letra": "D",
+     "texto": "competição direta no mercado de commodities entre diferentes modelos de gestão produtiva pela definição dos preços internacionais dos produtos agrícolas.",
+     "justificativa": "O distrator sugere uma motivação puramente comercial de mercado que não condiz com a natureza das ocupações, as quais estão vinculadas a demandas por reforma agrária."
+    },
+    {
+     "letra": "E",
+     "texto": "dificuldade de adaptação ao manejo de solos e às condições climáticas da região, o que inviabiliza a permanência produtiva nas áreas ocupadas.",
+     "justificativa": "O distrator atribui a causa do conflito a fatores ambientais, ignorando que a dimensão do conflito no período é de natureza política e socioeconômica."
+    }
+   ],
+   "gabarito": "A",
+   "resumo_alteracoes": "O texto-base foi revisado para assegurar neutralidade e evitar a atribuição de características a grupos sociais, focando estritamente na dinâmica do conflito agrário. As alternativas foram ajustadas para garantir a precisão terminológica e a neutralidade ética, mantendo o nível de dificuldade médio e a exigência de análise crítica."
+  }
+ },
+ {
+  "spec_id": "H15-M-GL",
+  "dificuldade_alvo": "medio",
+  "eixo": "global",
+  "habilidade": "H15",
+  "item": {
+   "texto_base": {
+    "texto": "A Guerra do Vietnã, inserida na lógica de blocos da Guerra Fria, representou para os Estados Unidos não apenas um desafio militar, mas uma profunda crise de legitimidade interna. Conforme o conflito se prolongava e as imagens dos confrontos chegavam diariamente às residências americanas, o consenso sobre a necessidade da contenção do comunismo passou a ser confrontado por uma sociedade civil cada vez mais mobilizada. Esse movimento de oposição, que transcendia as divisões partidárias tradicionais, questionava os fundamentos morais e a eficácia da intervenção, forçando a classe política a lidar com a desconexão entre os objetivos estratégicos globais e o crescente desgaste social provocado pela perda de soldados e pela devastação imposta à população local.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A partir da análise do contexto histórico da Guerra do Vietnã, a crescente resistência interna nos Estados Unidos ao envolvimento militar no Sudeste Asiático reflete, fundamentalmente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o fortalecimento da cooperação logística entre os grupos civis americanos e as forças guerrilheiras do Vietnã do Norte.",
+     "justificativa": "Esta alternativa está incorreta, pois o movimento pacifista americano não buscava o apoio logístico ao Vietnã do Norte, mas sim a retirada das tropas americanas do conflito."
+    },
+    {
+     "letra": "B",
+     "texto": "a deslegitimação da narrativa governamental de contenção do comunismo diante da exposição dos custos humanos e políticos do conflito.",
+     "justificativa": "Esta alternativa está correta. A análise do texto indica que os movimentos de oposição à guerra nos EUA, ao ganharem visibilidade através da mídia, tornaram insustentável a manutenção do esforço bélico, pois o conflito passou a ser visto como uma crise moral e política doméstica, e não apenas uma estratégia geopolítica de contenção."
+    },
+    {
+     "letra": "C",
+     "texto": "a implementação de reformas econômicas baseadas no planejamento centralizado como alternativa ao modelo de desenvolvimento capitalista.",
+     "justificativa": "Esta alternativa está incorreta, pois o movimento não tinha como foco a reestruturação econômica interna baseada no planejamento centralizado, mas sim o fim da intervenção militar externa."
+    },
+    {
+     "letra": "D",
+     "texto": "a consolidação da hegemonia regional dos Estados Unidos por meio da diplomacia multilateral e do fortalecimento de alianças militares.",
+     "justificativa": "Esta alternativa está incorreta, pois o movimento não visava expandir a influência americana no Sudeste Asiático, mas sim encerrar a presença militar na região."
+    },
+    {
+     "letra": "E",
+     "texto": "a preservação da estabilidade das instituições políticas do Vietnã do Sul como condição necessária para a paz duradoura na região.",
+     "justificativa": "Esta alternativa está incorreta, pois o movimento de oposição não visava a manutenção da estabilidade política do governo sul-vietnamita, mas criticava a própria natureza da intervenção no país."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": ""
+  }
+ },
+ {
+  "spec_id": "H23-D-BR",
+  "dificuldade_alvo": "dificil",
+  "eixo": "brasil",
+  "habilidade": "H23",
+  "item": {
+   "texto_base": {
+    "texto": "A transição democrática brasileira foi marcada pela promulgação da Lei de Anistia de 1979, um diploma legal que, embora tenha permitido o retorno de exilados e a soltura de presos políticos, consolidou uma interpretação jurídica sobre o alcance da medida que gerou debates persistentes sobre sua abrangência. Décadas mais tarde, a Comissão Nacional da Verdade, instituída em 2012, buscou investigar as graves violações de direitos humanos ocorridas entre 1946 e 1988, produzindo um vasto acervo documental e testimonial. O tensionamento entre esses dois marcos institucionais revela que a construção de uma memória oficial não é um processo neutro, mas um campo de disputa onde se confrontam a necessidade de pactos políticos para a estabilidade da transição e o imperativo ético de reconhecimento das vítimas e responsabilização dos atos violadores.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A tensão entre a Lei de Anistia de 1979 e as diretrizes da Comissão Nacional da Verdade (2012) reflete dilemas fundamentais enfrentados por sociedades que buscam consolidar regimes democráticos após períodos de autoritarismo. Com base no contexto apresentado, como se caracteriza o embate ético-político sobre a memória e a justiça nesse cenário, considerando a importância dos valores éticos na estruturação política?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A manutenção do status jurídico da Lei de Anistia é uma medida técnica necessária para a estabilidade democrática, pois a revisão de leis pretéritas, independentemente de seu conteúdo ético, é considerada uma ameaça à segurança jurídica indispensável às instituições contemporâneas.",
+     "justificativa": "Esta alternativa reflete uma leitura equivocada que subordina a ética da justiça à eficiência técnica, ignorando que a estruturação política democrática exige a integridade dos valores éticos como base de legitimidade, não apenas como um arranjo pragmático."
+    },
+    {
+     "letra": "B",
+     "texto": "O debate entre a preservação da Lei de Anistia e as recomendações da Comissão Nacional da Verdade evidencia o conflito entre a valorização da conciliação política como ferramenta de estabilidade e o imperativo ético de responsabilização por violações de direitos, fundamental para a consolidação de valores republicanos.",
+     "justificativa": "Esta alternativa é correta, pois avalia o conflito ético central da estruturação política: o dilema entre a conciliação política, vista como pragmatismo necessário, e o imperativo ético de responsabilização, que é o fundamento para a legitimidade moral e a estruturação de uma cultura democrática baseada em direitos."
+    },
+    {
+     "letra": "C",
+     "texto": "A tensão observada demonstra que a política e a ética ocupam esferas distintas, sendo a estabilidade institucional um objetivo que deve ser perseguido independentemente de considerações éticas sobre o passado, reservando-se a moralidade apenas para o âmbito privado dos cidadãos.",
+     "justificativa": "Esta alternativa incorre em erro sobre a natureza da estruturação política ao sugerir que a ética é um elemento extrínseco. A habilidade H23 exige compreender que a ética não é um fator externo, mas o próprio alicerce que legitima a estabilidade das instituições políticas."
+    },
+    {
+     "letra": "D",
+     "texto": "A controvérsia em torno do legado da ditadura resume-se a uma disputa de narrativas políticas entre grupos ideológicos, sendo a busca por justiça um elemento que, ao não oferecer consenso, compromete a harmonia política necessária para a estruturação do Estado.",
+     "justificativa": "Esta alternativa ignora a dimensão ética ao reduzir a estruturação política a um jogo de forças. A habilidade H23 exige reconhecer que a estruturação política democrática é permanentemente interpelada por valores éticos que buscam superar a mera lógica de ganhos e perdas entre grupos."
+    },
+    {
+     "letra": "E",
+     "texto": "A ênfase na memória coletiva e na verdade histórica é um entrave para a estruturação política de uma sociedade, uma vez que o debate sobre o passado impede que as instituições foquem em consensos pragmáticos que garantam a ordem social no presente.",
+     "justificativa": "Esta alternativa sugere que a memória é um entrave, o que ignora a importância dos valores éticos na estruturação política. Para a H23, a memória e a verdade são elementos constitutivos da ética pública, essenciais para que o Estado se estruture sobre bases que transcendam o esquecimento ou a ocultação."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "1. Ajuste no texto-base: substituição da descrição dos agentes estatais por uma formulação neutra sobre a interpretação da lei. 2. Ajuste no enunciado e nas alternativas: foco reforçado na H23 (importância dos valores éticos na estruturação política), eliminando a ideia de que a ética é opcional ou secundária em relação à política, conforme solicitado pelo revisor."
+  }
+ },
+ {
+  "spec_id": "H23-D-GL",
+  "dificuldade_alvo": "dificil",
+  "eixo": "global",
+  "habilidade": "H23",
+  "item": {
+   "texto_base": {
+    "texto": "A globalização das cadeias produtivas fragmentou o processo de fabricação, deslocando etapas intensivas em mão de obra para países com legislações trabalhistas e ambientais flexíveis. Esse fenômeno, embora tenha integrado mercados, criou um vácuo de governança onde a responsabilidade pelo bem-estar dos trabalhadores tornou-se difusa. O desabamento de edifícios industriais, frequentemente negligenciados em favor da redução de custos operacionais, expõe o conflito entre a lógica da maximização do lucro e a necessidade de salvaguardar direitos fundamentais. A partir desse contexto, o debate político contemporâneo transita da esfera puramente econômica para a exigência de uma arquitetura institucional que vincule a atividade empresarial a compromissos éticos universais, desafiando a soberania das decisões corporativas em escala global.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "O desastre do Rana Plaza em 2013, ocorrido em um complexo têxtil que operava sob condições precárias, tornou-se um marco na discussão sobre a globalização econômica. À luz do papel dos valores éticos na estruturação política das sociedades, como se deve avaliar a responsabilidade política diante desse cenário de cadeias produtivas globais?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A autonomia estatal sobrepõe-se a demandas externas, visto que a regulação das condições laborais é uma prerrogativa da organização interna de cada nação.",
+     "justificativa": "O distrator defende uma interpretação restrita da soberania que desconsidera as pressões internacionais e as interdependências econômicas, falhando em reconhecer a necessidade de uma ética global na governança política."
+    },
+    {
+     "letra": "B",
+     "texto": "O desenvolvimento industrial em países emergentes legitima a flexibilização das normas de segurança, priorizando o aumento da produtividade e a inserção competitiva no mercado internacional.",
+     "justificativa": "Esta alternativa reflete uma visão produtivista que coloca o crescimento econômico como fim em si mesmo, negligenciando a dimensão ética exigida pelo enunciado para a estruturação política das sociedades."
+    },
+    {
+     "letra": "C",
+     "texto": "A integração das cadeias produtivas demanda a internalização de padrões éticos que transcendam as legislações nacionais, estabelecendo a responsabilidade política das empresas como um pilar da governança global.",
+     "justificativa": "O gabarito avalia corretamente o papel da ética como mediadora política, reconhecendo que a globalização exige que a responsabilidade corporativa ultrapasse as fronteiras jurídicas e se integre à estrutura política global de direitos humanos."
+    },
+    {
+     "letra": "D",
+     "texto": "A prevenção de desastres industriais baseia-se na implementação de programas de responsabilidade social voluntária, que dispensam a necessidade de regulação política estatal.",
+     "justificativa": "Este distrator propõe uma solução baseada em iniciativas de caridade ou voluntariado, o que falha em abordar a necessidade de estruturação política e institucional robusta para a prevenção de tragédias sistêmicas."
+    },
+    {
+     "letra": "E",
+     "texto": "O controle de riscos nas cadeias de produção globalizadas é uma função do mercado, sendo os consumidores os agentes capazes de punir práticas antiéticas por meio de boicotes.",
+     "justificativa": "Esta opção descreve uma visão de mercado que atribui a correção de falhas éticas ao comportamento do consumidor, eximindo o poder político e as corporações de suas responsabilidades estruturais."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": "Remoção dos termos absolutos 'exclusiva', 'únicos' e 'apenas' das alternativas A, D e E, respectivamente, para atender às diretrizes de elaboração de itens, mantendo o sentido original dos distratores."
+  }
+ },
+ {
+  "spec_id": "H23-M-GL2",
+  "dificuldade_alvo": "medio",
+  "eixo": "global",
+  "habilidade": "H23",
+  "item": {
+   "texto_base": {
+    "texto": "O episódio de 1969, em Nova York, transcendeu o confronto imediato com a autoridade policial, consolidando-se como um marco na exigência de que o Estado reconhecesse a dignidade de sujeitos até então marginalizados. Esse movimento forçou uma revisão dos critérios éticos que sustentavam a legislação da época, deslocando o foco da repressão normativa para a proteção da liberdade individual como um valor indispensável à legitimidade das instituições políticas contemporâneas.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "Considerando o papel dos movimentos sociais na transformação das normas sociais e políticas, o episódio descrito ilustra uma mudança na compreensão da ética política, pois revela que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A estabilidade das instituições políticas depende prioritariamente da preservação das normas de controle social, desconsiderando as demandas por reconhecimento de novos sujeitos de direito.",
+     "justificativa": "Distrator: Esta alternativa sugere uma visão autoritária de Estado, na qual a estabilidade institucional é desvinculada das demandas por direitos e dignidade, ignorando que a legitimidade política em sociedades democráticas depende do atendimento às reivindicações por equidade."
+    },
+    {
+     "letra": "B",
+     "texto": "A esfera pública deve ser regida por critérios técnicos e administrativos, dissociando o debate sobre valores morais da estruturação das instituições democráticas.",
+     "justificativa": "Distrator: Esta alternativa propõe que a política é uma atividade neutra, o que negligencia o fato de que as decisões estatais são fundamentadas em julgamentos de valor sobre o que é justo e digno na convivência coletiva."
+    },
+    {
+     "letra": "C",
+     "texto": "A reconfiguração da cidadania pressupõe a incorporação de valores de alteridade e reconhecimento, fundamentais para a legitimidade das instituições democráticas.",
+     "justificativa": "Gabarito: A alternativa relaciona corretamente o evento à evolução da ética política, ao apontar que a legitimidade das instituições democráticas passa a depender, em períodos de transformação, da capacidade de reconhecer a dignidade e a cidadania de diversos segmentos da sociedade."
+    },
+    {
+     "letra": "D",
+     "texto": "As mudanças legislativas constituem processos de adaptação pragmática, desvinculados de reflexões sobre a justiça social ou a ética das relações interpessoais.",
+     "justificativa": "Distrator: Esta alternativa descreve o processo político como uma resposta mecânica a pressões externas, ignorando a dimensão ética e a necessidade de fundamentação moral para a criação de leis que garantam direitos civis."
+    },
+    {
+     "letra": "E",
+     "texto": "A estruturação política das sociedades modernas exige a imposição de uma moralidade homogênea, que busca padronizar o comportamento de todos os cidadãos.",
+     "justificativa": "Distrator: Esta alternativa confunde a necessidade de valores éticos democráticos (como o respeito à diversidade) com a imposição de uma moralidade uniforme, o que é um equívoco conceitual sobre o pluralismo político."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": "Substituí a alternativa A, que continha um termo problemático, por outra que expressa uma visão de política baseada no controle, mantendo a estrutura original. Removi os termos absolutos (como \"puramente\", \"sempre\", \"nunca\", \"exclusivo\") das alternativas B, D e E."
+  }
+ },
+ {
+  "spec_id": "H3-M-BR3",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H3",
+  "item": {
+   "texto_base": {
+    "texto": "A complexidade do Bumba meu boi maranhense reside na sua capacidade de congregar, em um único ciclo festivo, diferentes cosmologias e narrativas que, historicamente, foram postas em contato no ambiente colonial e pós-colonial. A celebração não é um bloco monolítico, mas um mosaico que integra a musicalidade, os instrumentos e a estrutura coreográfica de matrizes indígenas, africanas e europeias. Ao longo dos séculos, essa manifestação deixou de ser apenas um ritual para se tornar um espaço de encenação da memória social, onde a hierarquia dos personagens, a indumentária e o enredo sobre a morte e a ressurreição do animal funcionam como um espelho das tensões e das alianças entre diferentes grupos sociais, mantendo-se como uma tradição viva que se reinventa a cada temporada.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "O Bumba meu boi do Maranhão é uma das expressões mais emblemáticas da cultura brasileira, sendo reconhecido como patrimônio cultural. Considerando o processo de formação dessa manifestação, analise a relação entre essa prática cultural contemporânea e sua historicidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Bumba meu boi é uma construção simbólica que articula memórias e identidades, refletindo o encontro e a ressignificação de elementos culturais de diferentes matrizes étnicas ao longo do tempo.",
+     "justificativa": "Esta alternativa descreve corretamente a natureza multifacetada do Bumba meu boi, reconhecendo que a manifestação atual é um produto de longo processo de sincretismo cultural, não sendo apenas uma peça folclórica estática."
+    },
+    {
+     "letra": "B",
+     "texto": "A manutenção da festividade demonstra a resistência das comunidades locais em adotar inovações tecnológicas, preservando uma forma de expressão cultural imune às influências externas.",
+     "justificativa": "Incorreta. O Bumba meu boi não se caracteriza como uma resistência à modernização, mas como uma tradição viva que se adapta e dialoga com as transformações sociais contemporâneas."
+    },
+    {
+     "letra": "C",
+     "texto": "A importância atual do Bumba meu boi reside fundamentalmente na sua capacidade de atrair investimentos turísticos, consolidando-se como um produto cultural voltado para o consumo de massa.",
+     "justificativa": "Incorreta. Embora o Bumba meu boi envolva elementos performáticos, sua essência não se resume ao espetáculo turístico ou comercial, mas à sua dimensão identitária e histórica para as comunidades maranhenses."
+    },
+    {
+     "letra": "D",
+     "texto": "A celebração do Bumba meu boi expressa a prevalência de uma estrutura festiva de origem colonial que absorveu, de forma assimétrica, elementos rituais e musicais de matrizes indígenas e africanas.",
+     "justificativa": "Incorreta. O Bumba meu boi é fruto da interação entre matrizes europeias, africanas e indígenas, nas quais a estrutura festiva colonial incorporou elementos rituais e musicais diversos em um processo de negociação cultural permanente."
+    },
+    {
+     "letra": "E",
+     "texto": "O reconhecimento do Bumba meu boi como patrimônio cultural tem como principal objetivo a cristalização da manifestação em um formato único, impedindo que novas influências contemporâneas alterem suas características originais.",
+     "justificativa": "Incorreta. O reconhecimento como patrimônio cultural visa a salvaguarda e o reconhecimento da diversidade, e não a fixação da manifestação em um formato imutável definido pelo Estado."
+    }
+   ],
+   "gabarito": "A",
+   "resumo_alteracoes": "Reescrita a alternativa D para descrever o processo de interação cultural de forma analítica, removendo a conotação de subordinação ou rebaixamento de grupos étnicos, focando na assimetria histórica da estrutura colonial."
+  }
+ },
+ {
+  "spec_id": "H5-D-BR",
+  "dificuldade_alvo": "dificil",
+  "eixo": "brasil",
+  "habilidade": "H5",
+  "item": {
+   "texto_base": {
+    "texto": "O Cais do Valongo, principal porto de entrada de africanos escravizados nas Américas, permaneceu soterrado por décadas sob o aterro urbano da zona portuária do Rio de Janeiro. Sua redescoberta e posterior reconhecimento como patrimônio cultural provocaram um debate sobre a natureza da memória nacional. Diferente de monumentos que celebram grandes feitos ou personagens históricos, o Valongo impõe ao tecido urbano a presença física de um passado marcado pelo trauma, pela violência do tráfico transatlântico e pela resistência dos povos diaspóricos. O sítio deixou de ser apenas um vestígio arqueológico para se tornar um espaço de preservação da memória, onde se busca o reconhecimento da herança africana como componente fundamental da diversidade que compõe a sociedade brasileira.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A inscrição do Cais do Valongo na lista de Patrimônio Mundial pela UNESCO, em 2017, transcendeu a relevância arqueológica das estruturas de pedra encontradas no Rio de Janeiro. Considerando as manifestações do patrimônio cultural e a diversidade das sociedades, de que modo o reconhecimento desse sítio contribui para a representação da memória coletiva?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A exaltação da infraestrutura portuária como um marco de integração econômica e modernização arquitetônica do período colonial.",
+     "justificativa": "Incorreta. O Cais do Valongo não é um monumento de celebração da expansão colonial, mas sim um espaço de memória traumática, o que torna a alternativa conceitualmente inadequada à preservação da diversidade cultural."
+    },
+    {
+     "letra": "B",
+     "texto": "A valorização da pluralidade de experiências da diáspora africana, garantindo visibilidade a sujeitos e culturas historicamente marginalizados na memória nacional.",
+     "justificativa": "Correta. O patrimônio, ao ser reconhecido, permite que a diversidade da experiência da diáspora africana seja integrada à memória pública, desafiando perspectivas que historicamente invisibilizaram a agência e a cultura desses grupos na formação social."
+    },
+    {
+     "letra": "C",
+     "texto": "A preservação da cultura material das elites administrativas que viabilizaram a logística do tráfico transatlântico na capital imperial.",
+     "justificativa": "Incorreta. O Cais do Valongo não é um espaço de preservação da cultura material das elites administrativas, mas um local que destaca a resistência e a presença dos povos africanos."
+    },
+    {
+     "letra": "D",
+     "texto": "A valorização do sítio como evidência técnica da eficiência logística e do desenvolvimento tecnológico dos portos de entrada.",
+     "justificativa": "Incorreta. A importância patrimonial do sítio reside na sua dimensão simbólica e na salvaguarda da memória da diáspora, não na mera catalogação de objetos técnicos ou eficiência logística de portos."
+    },
+    {
+     "letra": "E",
+     "texto": "A promoção de uma síntese cultural que busca unificar as diversas origens da população brasileira em um único padrão identitário.",
+     "justificativa": "Incorreta. O reconhecimento do sítio como patrimônio visa a valorização de uma identidade específica e histórica, em vez de promover uma síntese que desconsidere as distinções entre os grupos étnicos que compuseram a sociedade brasileira."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "Ajustei a pergunta do enunciado para focar na diversidade e representação (H5), removendo o foco em 'confronto político/reparação' (H11). Reformulei a alternativa E para evitar termos que diminuam o grupo social, focando em um processo histórico de síntese cultural, e ajustei as justificativas para alinhar com a H5."
+  }
+ },
+ {
+  "spec_id": "H5-F-GL",
+  "dificuldade_alvo": "facil",
+  "eixo": "global",
+  "habilidade": "H5",
+  "item": {
+   "texto_base": {
+    "texto": "O palácio de Alhambra, em Granada, é uma das expressões máximas da arquitetura produzida sob domínio islâmico na Península Ibérica. Suas construções refletem uma sofisticada integração entre espaços internos e jardins, onde a luz, a água e os materiais construtivos são manipulados para criar ambientes de serenidade. A decoração, marcada por intrincados desenhos que se repetem harmoniosamente, revela uma concepção artística que privilegia a abstração e a complexidade visual em detrimento da figuração direta.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "O palácio de Alhambra, em Granada, é uma das expressões máximas da arquitetura produzida sob domínio islâmico na Península Ibérica. Suas construções refletem uma sofisticada integração entre espaços internos e jardins, onde a luz, a água e os materiais construtivos são manipulados para criar ambientes de serenidade. A decoração, marcada por intrincados desenhos que se repetem harmoniosamente, revela uma concepção artística que privilegia a abstração e a complexidade visual em detrimento da figuração direta.\\n\\nDe acordo com o texto, qual é a principal característica da concepção artística da arquitetura descrita?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ênfase na representação realista de figuras humanas e cenas do cotidiano nas paredes.",
+     "justificativa": "Incorreta. A arte islâmica descrita evita a representação figurativa de seres humanos ou divindades, focando em formas abstratas."
+    },
+    {
+     "letra": "B",
+     "texto": "A preferência por padrões geométricos e abstração em vez de figuras humanas.",
+     "justificativa": "Correta. O texto descreve explicitamente que a decoração é marcada por desenhos que se repetem e privilegia a abstração em vez da figuração, o que corresponde aos padrões geométricos mencionados."
+    },
+    {
+     "letra": "C",
+     "texto": "A adoção de técnicas construtivas típicas do estilo gótico europeu na organização dos espaços.",
+     "justificativa": "Incorreta. O texto não menciona a adoção de técnicas góticas, tratando de uma estética própria e distinta da tradição europeia da época."
+    },
+    {
+     "letra": "D",
+     "texto": "A construção de espaços despojados, funcionais e sem qualquer tipo de ornamentação interna.",
+     "justificativa": "Incorreta. O texto menciona a sofisticação e a complexidade visual, o que contradiz a ideia de que a arquitetura seria desprovida de adornos."
+    },
+    {
+     "letra": "E",
+     "texto": "O fechamento hermético das construções, evitando qualquer contato com o ambiente externo.",
+     "justificativa": "Incorreta. O texto indica que os jardins e a luz são integrados aos espaços internos, contrariando a ideia de isolamento total do ambiente externo."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "Ajustei o enunciado para que a resposta exija apenas a compreensão direta das informações apresentadas no texto, alinhando o item ao nível de Bloom \"entender\" e evitando a necessidade de análise externa."
+  }
+ },
+ {
+  "spec_id": "H5-M-BR",
+  "dificuldade_alvo": "medio",
+  "eixo": "brasil",
+  "habilidade": "H5",
+  "item": {
+   "texto_base": {
+    "texto": "O grafismo indígena, longe de ser apenas uma decoração, funciona como uma linguagem complexa que comunica a posição social, a filiação clânica e a inserção do indivíduo no cosmos. Quando essas artes são registradas como patrimônio imaterial, o foco da política de salvaguarda desloca-se da materialidade do objeto — como a pintura em cerâmica ou em tecidos — para os processos de transmissão de conhecimentos. Esse reconhecimento oficial valoriza a vitalidade das tradições orais e a continuidade das práticas rituais que dão sentido aos traços, cores e padrões geométricos, reconhecendo a singularidade e a diversidade das formas de expressão que conectam o presente dos povos indígenas às suas ancestralidades e ao seu território.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "O registro oficial de grafismos e artes indígenas como patrimônio cultural imaterial exige a compreensão dessas manifestações não apenas como objetos, mas como expressões da diversidade cultural de diferentes sociedades. Com base no texto, a proteção oficial busca:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Padronizar os métodos de produção e as técnicas de execução para garantir a uniformidade estética das artes indígenas.",
+     "justificativa": "Incorreta. A valorização da diversidade cultural, pilar da H5, não se confunde com a padronização estética ou técnica de manifestações artísticas de diferentes grupos."
+    },
+    {
+     "letra": "B",
+     "texto": "Estimular a inserção de artefatos artísticos no mercado consumidor para ampliar a visibilidade econômica dessas comunidades.",
+     "justificativa": "Incorreta. A H5 foca na diversidade das manifestações, e não na promoção de fluxos comerciais ou na inserção de artefatos em mercados de consumo, o que é estranho à política de patrimônio imaterial."
+    },
+    {
+     "letra": "C",
+     "texto": "Valorizar a diversidade de saberes e sistemas de significação que sustentam a singularidade das expressões culturais de cada povo.",
+     "justificativa": "Correta. O patrimônio imaterial valoriza o saber-fazer, a transmissão de conhecimentos e a diversidade de cosmologias, reconhecendo que cada sociedade expressa sua identidade de forma singular através de suas artes, conforme exige a H5."
+    },
+    {
+     "letra": "D",
+     "texto": "Promover a preservação estática de coleções de objetos em museus para garantir a salvaguarda da memória material das sociedades.",
+     "justificativa": "Incorreta. O reconhecimento como patrimônio imaterial não visa à musealização ou ao congelamento de práticas em coleções físicas, mas sim à salvaguarda dos processos vivos de transmissão cultural."
+    },
+    {
+     "letra": "E",
+     "texto": "Adaptar as dinâmicas rituais para a exibição pública em espaços urbanos, visando a democratização do acesso às artes indígenas.",
+     "justificativa": "Incorreta. A salvaguarda de patrimônio imaterial reconhece a importância das práticas dentro dos contextos de origem, sem priorizar a adaptação das manifestações para o entretenimento ou consumo cultural urbano."
+    }
+   ],
+   "gabarito": "C",
+   "resumo_alteracoes": "Ajustado o comando para enfatizar a diversidade cultural (H5). As alternativas foram revisadas para que os distratores representem erros de compreensão sobre a natureza do patrimônio imaterial e da diversidade cultural, evitando desvios para a H11. O gabarito foi mantido por ser o que melhor reflete a valorização da diversidade de saberes (H5)."
+  }
+ },
+ {
+  "spec_id": "H5-M-GL",
+  "dificuldade_alvo": "medio",
+  "eixo": "global",
+  "habilidade": "H5",
+  "item": {
+   "texto_base": {
+    "texto": "Durante o apogeu do imperialismo no final do século XIX e início do XX, uma vasta gama de objetos produzidos por sociedades africanas — como máscaras cerimoniais e esculturas votivas — foi levada para centros urbanos europeus. Inicialmente expostos em museus etnográficos sob a ótica da alteridade colonial, esses artefatos foram gradualmente observados por artistas de vanguarda. Para esses criadores, tais objetos tornaram-se referências de uma linguagem visual que contrastava com os cânones da representação ocidental. A simplificação geométrica, a deformação expressiva e a ausência de perspectiva convencional observadas nessas peças ofereceram caminhos alternativos para a experimentação artística, impactando o desenvolvimento de correntes estéticas que buscavam romper com a tradição acadêmica.",
+    "tipo": "elaborado"
+   },
+   "enunciado": "A circulação de máscaras e esculturas africanas na Europa, durante o período de expansão imperialista, colocou em contato diferentes sistemas de representação artística. Ao serem retirados de seus contextos rituais e incorporados a coleções europeias, esses objetos foram observados por artistas de vanguarda que buscavam novas formas de expressão. Considerando a diversidade do patrimônio cultural, como essa interação reflete a relação entre diferentes sociedades?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o interesse dos artistas europeus residia no reconhecimento da diversidade cultural e na valorização das práticas rituais das sociedades de origem dos objetos.",
+     "justificativa": "Incorreta. O interesse artístico europeu focou na exploração de formas visuais, não na compreensão histórica ou na valorização das práticas sociais das sociedades africanas."
+    },
+    {
+     "letra": "B",
+     "texto": "a incorporação de elementos visuais africanos na arte europeia exemplifica o encontro entre diferentes sistemas de representação, desafiando a hegemonia de um padrão estético único.",
+     "justificativa": "Correta. A incorporação de elementos visuais africanos na arte europeia exemplifica como diferentes sociedades produzem patrimônios artísticos distintos que, ao entrarem em contato, desafiam as convenções estéticas de cada contexto."
+    },
+    {
+     "letra": "C",
+     "texto": "o contato com a produção artística africana consolidou a permanência dos métodos de representação naturalistas que eram predominantes nas academias de arte europeias.",
+     "justificativa": "Incorreta. O contato com objetos africanos não fortaleceu o naturalismo, mas sim impulsionou rupturas estéticas, evidenciando que a diversidade de patrimônios culturais pode provocar mudanças na percepção artística de outras sociedades."
+    },
+    {
+     "letra": "D",
+     "texto": "a circulação dos objetos africanos na Europa promoveu um diálogo de igualdade entre as diversas tradições artísticas e os sistemas culturais de produção.",
+     "justificativa": "Incorreta. A circulação desses objetos ocorreu dentro da lógica colonial, descontextualizando as peças de seus ambientes originais, o que impossibilitou um diálogo horizontal entre as diferentes tradições."
+    },
+    {
+     "letra": "E",
+     "texto": "o uso dessas peças na arte moderna europeia resultou na manutenção do papel ritual e do sentido social original dos artefatos em novos contextos.",
+     "justificativa": "Incorreta. O uso das peças pelos artistas europeus desvinculou os objetos de seus contextos, resultando em uma reinterpretação estética que não manteve os propósitos rituais ou as funções sociais de origem."
+    }
+   ],
+   "gabarito": "B",
+   "resumo_alteracoes": "Texto-base reformulado para eliminar a expressão 'culturas consideradas distantes'. Alternativa B reescrita para focar na diversidade de patrimônios e sistemas de representação (H5), evitando termos que rebaixem grupos. Alternativa E reescrita para evitar a ideia de 'preservação integral'. O item foi ajustado para focar na H5 (diversidade do patrimônio cultural), conforme solicitado pelo revisor."
+  }
+ }
+]

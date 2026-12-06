@@ -1,0 +1,8 @@
+\newcommand{\hlr}[1]{\textcolor{red!75!black}{\textbf{#1}}}
+\newcommand{\hlo}[1]{\textcolor{orange!85!black}{\textbf{#1}}}
+\newtcolorbox{quadroitem}[3]{enhanced,width=\linewidth,colback=white,colframe=#1,colbacklower=#1!7,
+  boxrule=0.7pt,arc=2pt,left=6pt,right=6pt,top=5pt,bottom=4pt,
+  fontupper=\sffamily\footnotesize,fontlower=\sffamily\scriptsize\raggedright,
+  fonttitle=\sffamily\bfseries\small,coltitle=white,
+  title={#2\hfill\mdseries\footnotesize #3},
+  segmentation style={solid,draw=#1!60,line width=0.5pt}}

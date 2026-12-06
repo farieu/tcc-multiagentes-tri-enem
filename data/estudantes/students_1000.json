@@ -1,0 +1,4004 @@
+{
+  "estudantes": [
+    {
+      "id_estudante": "1",
+      "habilidade": -1.3503
+    },
+    {
+      "id_estudante": "2",
+      "habilidade": -0.7349
+    },
+    {
+      "id_estudante": "3",
+      "habilidade": -0.2242
+    },
+    {
+      "id_estudante": "4",
+      "habilidade": -0.4922
+    },
+    {
+      "id_estudante": "5",
+      "habilidade": 0.1656
+    },
+    {
+      "id_estudante": "6",
+      "habilidade": 0.1129
+    },
+    {
+      "id_estudante": "7",
+      "habilidade": 0.8642
+    },
+    {
+      "id_estudante": "8",
+      "habilidade": 1.3853
+    },
+    {
+      "id_estudante": "9",
+      "habilidade": 0.0553
+    },
+    {
+      "id_estudante": "10",
+      "habilidade": -0.1894
+    },
+    {
+      "id_estudante": "11",
+      "habilidade": -1.4541
+    },
+    {
+      "id_estudante": "12",
+      "habilidade": 1.2672
+    },
+    {
+      "id_estudante": "13",
+      "habilidade": -0.2
+    },
+    {
+      "id_estudante": "14",
+      "habilidade": 0.2069
+    },
+    {
+      "id_estudante": "15",
+      "habilidade": -0.7894
+    },
+    {
+      "id_estudante": "16",
+      "habilidade": -0.1317
+    },
+    {
+      "id_estudante": "17",
+      "habilidade": -0.0804
+    },
+    {
+      "id_estudante": "18",
+      "habilidade": -1.2718
+    },
+    {
+      "id_estudante": "19",
+      "habilidade": 1.4476
+    },
+    {
+      "id_estudante": "20",
+      "habilidade": -0.9867
+    },
+    {
+      "id_estudante": "21",
+      "habilidade": 1.1435
+    },
+    {
+      "id_estudante": "22",
+      "habilidade": -1.613
+    },
+    {
+      "id_estudante": "23",
+      "habilidade": 2.3636
+    },
+    {
+      "id_estudante": "24",
+      "habilidade": -1.2469
+    },
+    {
+      "id_estudante": "25",
+      "habilidade": -0.2475
+    },
+    {
+      "id_estudante": "26",
+      "habilidade": -1.4539
+    },
+    {
+      "id_estudante": "27",
+      "habilidade": -2.0437
+    },
+    {
+      "id_estudante": "28",
+      "habilidade": 0.585
+    },
+    {
+      "id_estudante": "29",
+      "habilidade": -1.7201
+    },
+    {
+      "id_estudante": "30",
+      "habilidade": -2.0548
+    },
+    {
+      "id_estudante": "31",
+      "habilidade": -1.3782
+    },
+    {
+      "id_estudante": "32",
+      "habilidade": -0.5784
+    },
+    {
+      "id_estudante": "33",
+      "habilidade": -0.1781
+    },
+    {
+      "id_estudante": "34",
+      "habilidade": -2.033
+    },
+    {
+      "id_estudante": "35",
+      "habilidade": -0.096
+    },
+    {
+      "id_estudante": "36",
+      "habilidade": 0.4375
+    },
+    {
+      "id_estudante": "37",
+      "habilidade": 0.447
+    },
+    {
+      "id_estudante": "38",
+      "habilidade": 0.828
+    },
+    {
+      "id_estudante": "39",
+      "habilidade": -1.3732
+    },
+    {
+      "id_estudante": "40",
+      "habilidade": 1.247
+    },
+    {
+      "id_estudante": "41",
+      "habilidade": 0.7924
+    },
+    {
+      "id_estudante": "42",
+      "habilidade": 0.4223
+    },
+    {
+      "id_estudante": "43",
+      "habilidade": 1.0439
+    },
+    {
+      "id_estudante": "44",
+      "habilidade": 0.1112
+    },
+    {
+      "id_estudante": "45",
+      "habilidade": -0.8478
+    },
+    {
+      "id_estudante": "46",
+      "habilidade": 0.0969
+    },
+    {
+      "id_estudante": "47",
+      "habilidade": 0.0182
+    },
+    {
+      "id_estudante": "48",
+      "habilidade": -0.5889
+    },
+    {
+      "id_estudante": "49",
+      "habilidade": 0.4345
+    },
+    {
+      "id_estudante": "50",
+      "habilidade": 0.615
+    },
+    {
+      "id_estudante": "51",
+      "habilidade": 0.5021
+    },
+    {
+      "id_estudante": "52",
+      "habilidade": 0.2507
+    },
+    {
+      "id_estudante": "53",
+      "habilidade": -0.8522
+    },
+    {
+      "id_estudante": "54",
+      "habilidade": 0.4092
+    },
+    {
+      "id_estudante": "55",
+      "habilidade": -0.4983
+    },
+    {
+      "id_estudante": "56",
+      "habilidade": -0.3326
+    },
+    {
+      "id_estudante": "57",
+      "habilidade": -0.567
+    },
+    {
+      "id_estudante": "58",
+      "habilidade": 1.4464
+    },
+    {
+      "id_estudante": "59",
+      "habilidade": 0.7547
+    },
+    {
+      "id_estudante": "60",
+      "habilidade": 0.361
+    },
+    {
+      "id_estudante": "61",
+      "habilidade": -0.5632
+    },
+    {
+      "id_estudante": "62",
+      "habilidade": 0.4242
+    },
+    {
+      "id_estudante": "63",
+      "habilidade": -1.1005
+    },
+    {
+      "id_estudante": "64",
+      "habilidade": -0.0133
+    },
+    {
+      "id_estudante": "65",
+      "habilidade": 0.3755
+    },
+    {
+      "id_estudante": "66",
+      "habilidade": 1.529
+    },
+    {
+      "id_estudante": "67",
+      "habilidade": 2.668
+    },
+    {
+      "id_estudante": "68",
+      "habilidade": 0.8704
+    },
+    {
+      "id_estudante": "69",
+      "habilidade": -0.1115
+    },
+    {
+      "id_estudante": "70",
+      "habilidade": 0.4972
+    },
+    {
+      "id_estudante": "71",
+      "habilidade": 0.5446
+    },
+    {
+      "id_estudante": "72",
+      "habilidade": -0.3095
+    },
+    {
+      "id_estudante": "73",
+      "habilidade": 0.2051
+    },
+    {
+      "id_estudante": "74",
+      "habilidade": 0.3259
+    },
+    {
+      "id_estudante": "75",
+      "habilidade": -1.218
+    },
+    {
+      "id_estudante": "76",
+      "habilidade": 0.4167
+    },
+    {
+      "id_estudante": "77",
+      "habilidade": 0.198
+    },
+    {
+      "id_estudante": "78",
+      "habilidade": -0.4926
+    },
+    {
+      "id_estudante": "79",
+      "habilidade": -0.2754
+    },
+    {
+      "id_estudante": "80",
+      "habilidade": -0.2189
+    },
+    {
+      "id_estudante": "81",
+      "habilidade": 1.4551
+    },
+    {
+      "id_estudante": "82",
+      "habilidade": -0.4983
+    },
+    {
+      "id_estudante": "83",
+      "habilidade": 0.4637
+    },
+    {
+      "id_estudante": "84",
+      "habilidade": -0.643
+    },
+    {
+      "id_estudante": "85",
+      "habilidade": -1.1539
+    },
+    {
+      "id_estudante": "86",
+      "habilidade": -0.8502
+    },
+    {
+      "id_estudante": "87",
+      "habilidade": 1.0474
+    },
+    {
+      "id_estudante": "88",
+      "habilidade": -0.5054
+    },
+    {
+      "id_estudante": "89",
+      "habilidade": 0.1264
+    },
+    {
+      "id_estudante": "90",
+      "habilidade": 1.7302
+    },
+    {
+      "id_estudante": "91",
+      "habilidade": 1.1994
+    },
+    {
+      "id_estudante": "92",
+      "habilidade": -0.1209
+    },
+    {
+      "id_estudante": "93",
+      "habilidade": -0.9532
+    },
+    {
+      "id_estudante": "94",
+      "habilidade": -0.5336
+    },
+    {
+      "id_estudante": "95",
+      "habilidade": 0.099
+    },
+    {
+      "id_estudante": "96",
+      "habilidade": 0.7077
+    },
+    {
+      "id_estudante": "97",
+      "habilidade": 1.2174
+    },
+    {
+      "id_estudante": "98",
+      "habilidade": 0.1703
+    },
+    {
+      "id_estudante": "99",
+      "habilidade": -0.0639
+    },
+    {
+      "id_estudante": "100",
+      "habilidade": 0.7166
+    },
+    {
+      "id_estudante": "101",
+      "habilidade": 0.8992
+    },
+    {
+      "id_estudante": "102",
+      "habilidade": -1.0404
+    },
+    {
+      "id_estudante": "103",
+      "habilidade": 0.4493
+    },
+    {
+      "id_estudante": "104",
+      "habilidade": 0.2021
+    },
+    {
+      "id_estudante": "105",
+      "habilidade": -0.3321
+    },
+    {
+      "id_estudante": "106",
+      "habilidade": -1.0894
+    },
+    {
+      "id_estudante": "107",
+      "habilidade": 1.0691
+    },
+    {
+      "id_estudante": "108",
+      "habilidade": -0.5876
+    },
+    {
+      "id_estudante": "109",
+      "habilidade": -0.187
+    },
+    {
+      "id_estudante": "110",
+      "habilidade": 0.6231
+    },
+    {
+      "id_estudante": "111",
+      "habilidade": 2.3397
+    },
+    {
+      "id_estudante": "112",
+      "habilidade": 1.7212
+    },
+    {
+      "id_estudante": "113",
+      "habilidade": -0.3666
+    },
+    {
+      "id_estudante": "114",
+      "habilidade": -0.06
+    },
+    {
+      "id_estudante": "115",
+      "habilidade": 0.3182
+    },
+    {
+      "id_estudante": "116",
+      "habilidade": -0.7847
+    },
+    {
+      "id_estudante": "117",
+      "habilidade": 1.3924
+    },
+    {
+      "id_estudante": "118",
+      "habilidade": 0.5608
+    },
+    {
+      "id_estudante": "119",
+      "habilidade": 0.2189
+    },
+    {
+      "id_estudante": "120",
+      "habilidade": 0.0088
+    },
+    {
+      "id_estudante": "121",
+      "habilidade": -0.0213
+    },
+    {
+      "id_estudante": "122",
+      "habilidade": 0.5822
+    },
+    {
+      "id_estudante": "123",
+      "habilidade": 0.4365
+    },
+    {
+      "id_estudante": "124",
+      "habilidade": -2.4085
+    },
+    {
+      "id_estudante": "125",
+      "habilidade": -0.0894
+    },
+    {
+      "id_estudante": "126",
+      "habilidade": -1.6252
+    },
+    {
+      "id_estudante": "127",
+      "habilidade": 0.0953
+    },
+    {
+      "id_estudante": "128",
+      "habilidade": -1.4169
+    },
+    {
+      "id_estudante": "129",
+      "habilidade": -0.2787
+    },
+    {
+      "id_estudante": "130",
+      "habilidade": 0.7852
+    },
+    {
+      "id_estudante": "131",
+      "habilidade": -0.3791
+    },
+    {
+      "id_estudante": "132",
+      "habilidade": -0.3
+    },
+    {
+      "id_estudante": "133",
+      "habilidade": 0.4016
+    },
+    {
+      "id_estudante": "134",
+      "habilidade": -0.1484
+    },
+    {
+      "id_estudante": "135",
+      "habilidade": 0.0953
+    },
+    {
+      "id_estudante": "136",
+      "habilidade": -1.2643
+    },
+    {
+      "id_estudante": "137",
+      "habilidade": 0.5063
+    },
+    {
+      "id_estudante": "138",
+      "habilidade": -0.62
+    },
+    {
+      "id_estudante": "139",
+      "habilidade": -0.963
+    },
+    {
+      "id_estudante": "140",
+      "habilidade": 0.2251
+    },
+    {
+      "id_estudante": "141",
+      "habilidade": -0.1861
+    },
+    {
+      "id_estudante": "142",
+      "habilidade": -0.1184
+    },
+    {
+      "id_estudante": "143",
+      "habilidade": -0.0704
+    },
+    {
+      "id_estudante": "144",
+      "habilidade": -0.3884
+    },
+    {
+      "id_estudante": "145",
+      "habilidade": -0.8321
+    },
+    {
+      "id_estudante": "146",
+      "habilidade": 0.7209
+    },
+    {
+      "id_estudante": "147",
+      "habilidade": -1.2227
+    },
+    {
+      "id_estudante": "148",
+      "habilidade": 0.9858
+    },
+    {
+      "id_estudante": "149",
+      "habilidade": -0.5558
+    },
+    {
+      "id_estudante": "150",
+      "habilidade": 1.5988
+    },
+    {
+      "id_estudante": "151",
+      "habilidade": -0.0402
+    },
+    {
+      "id_estudante": "152",
+      "habilidade": -0.3865
+    },
+    {
+      "id_estudante": "153",
+      "habilidade": -0.3536
+    },
+    {
+      "id_estudante": "154",
+      "habilidade": 1.0797
+    },
+    {
+      "id_estudante": "155",
+      "habilidade": 1.2064
+    },
+    {
+      "id_estudante": "156",
+      "habilidade": 1.079
+    },
+    {
+      "id_estudante": "157",
+      "habilidade": 0.8266
+    },
+    {
+      "id_estudante": "158",
+      "habilidade": -0.0858
+    },
+    {
+      "id_estudante": "159",
+      "habilidade": 0.5556
+    },
+    {
+      "id_estudante": "160",
+      "habilidade": -0.9013
+    },
+    {
+      "id_estudante": "161",
+      "habilidade": 0.6001
+    },
+    {
+      "id_estudante": "162",
+      "habilidade": -0.0807
+    },
+    {
+      "id_estudante": "163",
+      "habilidade": 1.9432
+    },
+    {
+      "id_estudante": "164",
+      "habilidade": 0.6177
+    },
+    {
+      "id_estudante": "165",
+      "habilidade": 1.4386
+    },
+    {
+      "id_estudante": "166",
+      "habilidade": -1.6721
+    },
+    {
+      "id_estudante": "167",
+      "habilidade": 0.4925
+    },
+    {
+      "id_estudante": "168",
+      "habilidade": 0.1587
+    },
+    {
+      "id_estudante": "169",
+      "habilidade": 0.7249
+    },
+    {
+      "id_estudante": "170",
+      "habilidade": -0.1149
+    },
+    {
+      "id_estudante": "171",
+      "habilidade": -1.102
+    },
+    {
+      "id_estudante": "172",
+      "habilidade": -0.6412
+    },
+    {
+      "id_estudante": "173",
+      "habilidade": -0.3696
+    },
+    {
+      "id_estudante": "174",
+      "habilidade": -1.3933
+    },
+    {
+      "id_estudante": "175",
+      "habilidade": -2.8613
+    },
+    {
+      "id_estudante": "176",
+      "habilidade": 0.1407
+    },
+    {
+      "id_estudante": "177",
+      "habilidade": 0.6413
+    },
+    {
+      "id_estudante": "178",
+      "habilidade": 0.9327
+    },
+    {
+      "id_estudante": "179",
+      "habilidade": -0.5198
+    },
+    {
+      "id_estudante": "180",
+      "habilidade": -1.1728
+    },
+    {
+      "id_estudante": "181",
+      "habilidade": -0.7404
+    },
+    {
+      "id_estudante": "182",
+      "habilidade": 1.3832
+    },
+    {
+      "id_estudante": "183",
+      "habilidade": 0.3307
+    },
+    {
+      "id_estudante": "184",
+      "habilidade": -1.7269
+    },
+    {
+      "id_estudante": "185",
+      "habilidade": -0.7489
+    },
+    {
+      "id_estudante": "186",
+      "habilidade": -1.8555
+    },
+    {
+      "id_estudante": "187",
+      "habilidade": 1.3608
+    },
+    {
+      "id_estudante": "188",
+      "habilidade": -0.9406
+    },
+    {
+      "id_estudante": "189",
+      "habilidade": -0.9773
+    },
+    {
+      "id_estudante": "190",
+      "habilidade": 1.0449
+    },
+    {
+      "id_estudante": "191",
+      "habilidade": 2.3071
+    },
+    {
+      "id_estudante": "192",
+      "habilidade": -1.5705
+    },
+    {
+      "id_estudante": "193",
+      "habilidade": -0.6479
+    },
+    {
+      "id_estudante": "194",
+      "habilidade": -0.3726
+    },
+    {
+      "id_estudante": "195",
+      "habilidade": 0.2849
+    },
+    {
+      "id_estudante": "196",
+      "habilidade": -0.3014
+    },
+    {
+      "id_estudante": "197",
+      "habilidade": -0.0508
+    },
+    {
+      "id_estudante": "198",
+      "habilidade": -0.176
+    },
+    {
+      "id_estudante": "199",
+      "habilidade": -0.3431
+    },
+    {
+      "id_estudante": "200",
+      "habilidade": -0.164
+    },
+    {
+      "id_estudante": "201",
+      "habilidade": -0.705
+    },
+    {
+      "id_estudante": "202",
+      "habilidade": -1.7841
+    },
+    {
+      "id_estudante": "203",
+      "habilidade": -0.9709
+    },
+    {
+      "id_estudante": "204",
+      "habilidade": -0.4815
+    },
+    {
+      "id_estudante": "205",
+      "habilidade": -1.3577
+    },
+    {
+      "id_estudante": "206",
+      "habilidade": 0.2351
+    },
+    {
+      "id_estudante": "207",
+      "habilidade": 0.9049
+    },
+    {
+      "id_estudante": "208",
+      "habilidade": -0.0383
+    },
+    {
+      "id_estudante": "209",
+      "habilidade": 0.0137
+    },
+    {
+      "id_estudante": "210",
+      "habilidade": 1.0497
+    },
+    {
+      "id_estudante": "211",
+      "habilidade": 0.6805
+    },
+    {
+      "id_estudante": "212",
+      "habilidade": 1.7209
+    },
+    {
+      "id_estudante": "213",
+      "habilidade": 0.3169
+    },
+    {
+      "id_estudante": "214",
+      "habilidade": -0.8675
+    },
+    {
+      "id_estudante": "215",
+      "habilidade": -2.0116
+    },
+    {
+      "id_estudante": "216",
+      "habilidade": -0.391
+    },
+    {
+      "id_estudante": "217",
+      "habilidade": 1.2811
+    },
+    {
+      "id_estudante": "218",
+      "habilidade": -0.1312
+    },
+    {
+      "id_estudante": "219",
+      "habilidade": -0.8084
+    },
+    {
+      "id_estudante": "220",
+      "habilidade": 0.7534
+    },
+    {
+      "id_estudante": "221",
+      "habilidade": 0.1168
+    },
+    {
+      "id_estudante": "222",
+      "habilidade": -2.426
+    },
+    {
+      "id_estudante": "223",
+      "habilidade": 0.1261
+    },
+    {
+      "id_estudante": "224",
+      "habilidade": -0.2912
+    },
+    {
+      "id_estudante": "225",
+      "habilidade": -0.4288
+    },
+    {
+      "id_estudante": "226",
+      "habilidade": -0.2027
+    },
+    {
+      "id_estudante": "227",
+      "habilidade": 0.926
+    },
+    {
+      "id_estudante": "228",
+      "habilidade": 0.9957
+    },
+    {
+      "id_estudante": "229",
+      "habilidade": -0.0239
+    },
+    {
+      "id_estudante": "230",
+      "habilidade": 0.9264
+    },
+    {
+      "id_estudante": "231",
+      "habilidade": -1.4273
+    },
+    {
+      "id_estudante": "232",
+      "habilidade": 0.5599
+    },
+    {
+      "id_estudante": "233",
+      "habilidade": 0.3687
+    },
+    {
+      "id_estudante": "234",
+      "habilidade": -0.13
+    },
+    {
+      "id_estudante": "235",
+      "habilidade": -0.3498
+    },
+    {
+      "id_estudante": "236",
+      "habilidade": 2.0363
+    },
+    {
+      "id_estudante": "237",
+      "habilidade": 0.654
+    },
+    {
+      "id_estudante": "238",
+      "habilidade": -0.5813
+    },
+    {
+      "id_estudante": "239",
+      "habilidade": -0.4001
+    },
+    {
+      "id_estudante": "240",
+      "habilidade": -1.2022
+    },
+    {
+      "id_estudante": "241",
+      "habilidade": -0.3105
+    },
+    {
+      "id_estudante": "242",
+      "habilidade": -0.2771
+    },
+    {
+      "id_estudante": "243",
+      "habilidade": -0.1316
+    },
+    {
+      "id_estudante": "244",
+      "habilidade": 0.4806
+    },
+    {
+      "id_estudante": "245",
+      "habilidade": 0.1305
+    },
+    {
+      "id_estudante": "246",
+      "habilidade": 1.2822
+    },
+    {
+      "id_estudante": "247",
+      "habilidade": -0.2648
+    },
+    {
+      "id_estudante": "248",
+      "habilidade": 0.8031
+    },
+    {
+      "id_estudante": "249",
+      "habilidade": 0.2985
+    },
+    {
+      "id_estudante": "250",
+      "habilidade": -1.4371
+    },
+    {
+      "id_estudante": "251",
+      "habilidade": 0.8748
+    },
+    {
+      "id_estudante": "252",
+      "habilidade": -2.0888
+    },
+    {
+      "id_estudante": "253",
+      "habilidade": -0.3103
+    },
+    {
+      "id_estudante": "254",
+      "habilidade": -0.7777
+    },
+    {
+      "id_estudante": "255",
+      "habilidade": 0.7362
+    },
+    {
+      "id_estudante": "256",
+      "habilidade": -2.2199
+    },
+    {
+      "id_estudante": "257",
+      "habilidade": -0.9001
+    },
+    {
+      "id_estudante": "258",
+      "habilidade": 0.1948
+    },
+    {
+      "id_estudante": "259",
+      "habilidade": 0.6247
+    },
+    {
+      "id_estudante": "260",
+      "habilidade": 0.3729
+    },
+    {
+      "id_estudante": "261",
+      "habilidade": -0.3898
+    },
+    {
+      "id_estudante": "262",
+      "habilidade": -0.1736
+    },
+    {
+      "id_estudante": "263",
+      "habilidade": 0.4463
+    },
+    {
+      "id_estudante": "264",
+      "habilidade": -1.5938
+    },
+    {
+      "id_estudante": "265",
+      "habilidade": -0.0935
+    },
+    {
+      "id_estudante": "266",
+      "habilidade": 0.571
+    },
+    {
+      "id_estudante": "267",
+      "habilidade": 1.6194
+    },
+    {
+      "id_estudante": "268",
+      "habilidade": 0.8235
+    },
+    {
+      "id_estudante": "269",
+      "habilidade": -0.1642
+    },
+    {
+      "id_estudante": "270",
+      "habilidade": -0.6548
+    },
+    {
+      "id_estudante": "271",
+      "habilidade": 0.8428
+    },
+    {
+      "id_estudante": "272",
+      "habilidade": -0.0544
+    },
+    {
+      "id_estudante": "273",
+      "habilidade": -1.2146
+    },
+    {
+      "id_estudante": "274",
+      "habilidade": -0.1681
+    },
+    {
+      "id_estudante": "275",
+      "habilidade": 0.3214
+    },
+    {
+      "id_estudante": "276",
+      "habilidade": -0.1
+    },
+    {
+      "id_estudante": "277",
+      "habilidade": 0.4773
+    },
+    {
+      "id_estudante": "278",
+      "habilidade": -1.3392
+    },
+    {
+      "id_estudante": "279",
+      "habilidade": -2.7675
+    },
+    {
+      "id_estudante": "280",
+      "habilidade": 0.3391
+    },
+    {
+      "id_estudante": "281",
+      "habilidade": -0.2785
+    },
+    {
+      "id_estudante": "282",
+      "habilidade": 0.0015
+    },
+    {
+      "id_estudante": "283",
+      "habilidade": -0.6254
+    },
+    {
+      "id_estudante": "284",
+      "habilidade": -1.2541
+    },
+    {
+      "id_estudante": "285",
+      "habilidade": -1.9554
+    },
+    {
+      "id_estudante": "286",
+      "habilidade": -0.2155
+    },
+    {
+      "id_estudante": "287",
+      "habilidade": 1.4165
+    },
+    {
+      "id_estudante": "288",
+      "habilidade": 1.0915
+    },
+    {
+      "id_estudante": "289",
+      "habilidade": -0.2959
+    },
+    {
+      "id_estudante": "290",
+      "habilidade": 1.3686
+    },
+    {
+      "id_estudante": "291",
+      "habilidade": 0.5532
+    },
+    {
+      "id_estudante": "292",
+      "habilidade": 2.0967
+    },
+    {
+      "id_estudante": "293",
+      "habilidade": 1.1358
+    },
+    {
+      "id_estudante": "294",
+      "habilidade": 0.4806
+    },
+    {
+      "id_estudante": "295",
+      "habilidade": 0.5956
+    },
+    {
+      "id_estudante": "296",
+      "habilidade": -0.137
+    },
+    {
+      "id_estudante": "297",
+      "habilidade": -0.9778
+    },
+    {
+      "id_estudante": "298",
+      "habilidade": -0.3358
+    },
+    {
+      "id_estudante": "299",
+      "habilidade": 0.7979
+    },
+    {
+      "id_estudante": "300",
+      "habilidade": 0.4601
+    },
+    {
+      "id_estudante": "301",
+      "habilidade": 0.7858
+    },
+    {
+      "id_estudante": "302",
+      "habilidade": 1.4979
+    },
+    {
+      "id_estudante": "303",
+      "habilidade": 1.7728
+    },
+    {
+      "id_estudante": "304",
+      "habilidade": -1.0765
+    },
+    {
+      "id_estudante": "305",
+      "habilidade": -0.5895
+    },
+    {
+      "id_estudante": "306",
+      "habilidade": 0.3308
+    },
+    {
+      "id_estudante": "307",
+      "habilidade": -0.4538
+    },
+    {
+      "id_estudante": "308",
+      "habilidade": 0.081
+    },
+    {
+      "id_estudante": "309",
+      "habilidade": 1.5976
+    },
+    {
+      "id_estudante": "310",
+      "habilidade": 1.142
+    },
+    {
+      "id_estudante": "311",
+      "habilidade": 0.1718
+    },
+    {
+      "id_estudante": "312",
+      "habilidade": 0.4411
+    },
+    {
+      "id_estudante": "313",
+      "habilidade": -0.3654
+    },
+    {
+      "id_estudante": "314",
+      "habilidade": 0.9841
+    },
+    {
+      "id_estudante": "315",
+      "habilidade": 1.7637
+    },
+    {
+      "id_estudante": "316",
+      "habilidade": -0.5403
+    },
+    {
+      "id_estudante": "317",
+      "habilidade": -1.6127
+    },
+    {
+      "id_estudante": "318",
+      "habilidade": 0.7396
+    },
+    {
+      "id_estudante": "319",
+      "habilidade": -0.2651
+    },
+    {
+      "id_estudante": "320",
+      "habilidade": 0.0844
+    },
+    {
+      "id_estudante": "321",
+      "habilidade": 0.0238
+    },
+    {
+      "id_estudante": "322",
+      "habilidade": 0.7527
+    },
+    {
+      "id_estudante": "323",
+      "habilidade": 0.3012
+    },
+    {
+      "id_estudante": "324",
+      "habilidade": -1.3809
+    },
+    {
+      "id_estudante": "325",
+      "habilidade": -0.1813
+    },
+    {
+      "id_estudante": "326",
+      "habilidade": -0.2139
+    },
+    {
+      "id_estudante": "327",
+      "habilidade": -1.6717
+    },
+    {
+      "id_estudante": "328",
+      "habilidade": -0.68
+    },
+    {
+      "id_estudante": "329",
+      "habilidade": -0.1246
+    },
+    {
+      "id_estudante": "330",
+      "habilidade": -0.4078
+    },
+    {
+      "id_estudante": "331",
+      "habilidade": -0.1919
+    },
+    {
+      "id_estudante": "332",
+      "habilidade": 1.0883
+    },
+    {
+      "id_estudante": "333",
+      "habilidade": 0.4247
+    },
+    {
+      "id_estudante": "334",
+      "habilidade": -0.1152
+    },
+    {
+      "id_estudante": "335",
+      "habilidade": 1.0985
+    },
+    {
+      "id_estudante": "336",
+      "habilidade": 0.2456
+    },
+    {
+      "id_estudante": "337",
+      "habilidade": 0.2761
+    },
+    {
+      "id_estudante": "338",
+      "habilidade": -1.2499
+    },
+    {
+      "id_estudante": "339",
+      "habilidade": -0.4943
+    },
+    {
+      "id_estudante": "340",
+      "habilidade": -0.8168
+    },
+    {
+      "id_estudante": "341",
+      "habilidade": -0.7949
+    },
+    {
+      "id_estudante": "342",
+      "habilidade": 0.4692
+    },
+    {
+      "id_estudante": "343",
+      "habilidade": -0.9365
+    },
+    {
+      "id_estudante": "344",
+      "habilidade": 0.6604
+    },
+    {
+      "id_estudante": "345",
+      "habilidade": 1.6392
+    },
+    {
+      "id_estudante": "346",
+      "habilidade": -0.2336
+    },
+    {
+      "id_estudante": "347",
+      "habilidade": 1.077
+    },
+    {
+      "id_estudante": "348",
+      "habilidade": 1.0273
+    },
+    {
+      "id_estudante": "349",
+      "habilidade": -0.8423
+    },
+    {
+      "id_estudante": "350",
+      "habilidade": 1.2937
+    },
+    {
+      "id_estudante": "351",
+      "habilidade": -1.2562
+    },
+    {
+      "id_estudante": "352",
+      "habilidade": 0.8019
+    },
+    {
+      "id_estudante": "353",
+      "habilidade": 0.371
+    },
+    {
+      "id_estudante": "354",
+      "habilidade": 1.0045
+    },
+    {
+      "id_estudante": "355",
+      "habilidade": 0.75
+    },
+    {
+      "id_estudante": "356",
+      "habilidade": -1.0701
+    },
+    {
+      "id_estudante": "357",
+      "habilidade": 0.6502
+    },
+    {
+      "id_estudante": "358",
+      "habilidade": -0.8143
+    },
+    {
+      "id_estudante": "359",
+      "habilidade": 0.0252
+    },
+    {
+      "id_estudante": "360",
+      "habilidade": 0.1634
+    },
+    {
+      "id_estudante": "361",
+      "habilidade": -2.1845
+    },
+    {
+      "id_estudante": "362",
+      "habilidade": 1.1624
+    },
+    {
+      "id_estudante": "363",
+      "habilidade": -0.241
+    },
+    {
+      "id_estudante": "364",
+      "habilidade": -0.4441
+    },
+    {
+      "id_estudante": "365",
+      "habilidade": -1.3429
+    },
+    {
+      "id_estudante": "366",
+      "habilidade": 1.049
+    },
+    {
+      "id_estudante": "367",
+      "habilidade": 0.0301
+    },
+    {
+      "id_estudante": "368",
+      "habilidade": -0.2633
+    },
+    {
+      "id_estudante": "369",
+      "habilidade": 2.1134
+    },
+    {
+      "id_estudante": "370",
+      "habilidade": 1.4807
+    },
+    {
+      "id_estudante": "371",
+      "habilidade": 0.4374
+    },
+    {
+      "id_estudante": "372",
+      "habilidade": -0.7449
+    },
+    {
+      "id_estudante": "373",
+      "habilidade": -0.2781
+    },
+    {
+      "id_estudante": "374",
+      "habilidade": 1.561
+    },
+    {
+      "id_estudante": "375",
+      "habilidade": 1.4718
+    },
+    {
+      "id_estudante": "376",
+      "habilidade": -1.0048
+    },
+    {
+      "id_estudante": "377",
+      "habilidade": -0.3268
+    },
+    {
+      "id_estudante": "378",
+      "habilidade": -0.6386
+    },
+    {
+      "id_estudante": "379",
+      "habilidade": -0.4904
+    },
+    {
+      "id_estudante": "380",
+      "habilidade": -0.0505
+    },
+    {
+      "id_estudante": "381",
+      "habilidade": -1.1701
+    },
+    {
+      "id_estudante": "382",
+      "habilidade": 1.5279
+    },
+    {
+      "id_estudante": "383",
+      "habilidade": 0.7756
+    },
+    {
+      "id_estudante": "384",
+      "habilidade": -1.4429
+    },
+    {
+      "id_estudante": "385",
+      "habilidade": -1.7057
+    },
+    {
+      "id_estudante": "386",
+      "habilidade": 1.3057
+    },
+    {
+      "id_estudante": "387",
+      "habilidade": -0.3837
+    },
+    {
+      "id_estudante": "388",
+      "habilidade": -0.9929
+    },
+    {
+      "id_estudante": "389",
+      "habilidade": -0.5138
+    },
+    {
+      "id_estudante": "390",
+      "habilidade": 1.0757
+    },
+    {
+      "id_estudante": "391",
+      "habilidade": -0.6916
+    },
+    {
+      "id_estudante": "392",
+      "habilidade": -0.6921
+    },
+    {
+      "id_estudante": "393",
+      "habilidade": -1.1677
+    },
+    {
+      "id_estudante": "394",
+      "habilidade": 0.8687
+    },
+    {
+      "id_estudante": "395",
+      "habilidade": 0.672
+    },
+    {
+      "id_estudante": "396",
+      "habilidade": -0.5431
+    },
+    {
+      "id_estudante": "397",
+      "habilidade": 0.7432
+    },
+    {
+      "id_estudante": "398",
+      "habilidade": 1.1236
+    },
+    {
+      "id_estudante": "399",
+      "habilidade": 0.7099
+    },
+    {
+      "id_estudante": "400",
+      "habilidade": 0.9738
+    },
+    {
+      "id_estudante": "401",
+      "habilidade": 1.2794
+    },
+    {
+      "id_estudante": "402",
+      "habilidade": 1.2243
+    },
+    {
+      "id_estudante": "403",
+      "habilidade": 1.424
+    },
+    {
+      "id_estudante": "404",
+      "habilidade": -1.3542
+    },
+    {
+      "id_estudante": "405",
+      "habilidade": -0.8441
+    },
+    {
+      "id_estudante": "406",
+      "habilidade": -0.2416
+    },
+    {
+      "id_estudante": "407",
+      "habilidade": -0.9517
+    },
+    {
+      "id_estudante": "408",
+      "habilidade": -0.1709
+    },
+    {
+      "id_estudante": "409",
+      "habilidade": -0.2972
+    },
+    {
+      "id_estudante": "410",
+      "habilidade": 0.3325
+    },
+    {
+      "id_estudante": "411",
+      "habilidade": 0.9325
+    },
+    {
+      "id_estudante": "412",
+      "habilidade": -0.256
+    },
+    {
+      "id_estudante": "413",
+      "habilidade": -0.6711
+    },
+    {
+      "id_estudante": "414",
+      "habilidade": -1.1157
+    },
+    {
+      "id_estudante": "415",
+      "habilidade": -0.8815
+    },
+    {
+      "id_estudante": "416",
+      "habilidade": -0.1915
+    },
+    {
+      "id_estudante": "417",
+      "habilidade": -0.3324
+    },
+    {
+      "id_estudante": "418",
+      "habilidade": -1.1536
+    },
+    {
+      "id_estudante": "419",
+      "habilidade": -0.5315
+    },
+    {
+      "id_estudante": "420",
+      "habilidade": -0.3018
+    },
+    {
+      "id_estudante": "421",
+      "habilidade": -1.1198
+    },
+    {
+      "id_estudante": "422",
+      "habilidade": -0.9319
+    },
+    {
+      "id_estudante": "423",
+      "habilidade": 0.1832
+    },
+    {
+      "id_estudante": "424",
+      "habilidade": -0.9745
+    },
+    {
+      "id_estudante": "425",
+      "habilidade": 0.3166
+    },
+    {
+      "id_estudante": "426",
+      "habilidade": -0.0264
+    },
+    {
+      "id_estudante": "427",
+      "habilidade": 1.258
+    },
+    {
+      "id_estudante": "428",
+      "habilidade": 1.9503
+    },
+    {
+      "id_estudante": "429",
+      "habilidade": 0.266
+    },
+    {
+      "id_estudante": "430",
+      "habilidade": -0.0735
+    },
+    {
+      "id_estudante": "431",
+      "habilidade": -0.0647
+    },
+    {
+      "id_estudante": "432",
+      "habilidade": -0.1255
+    },
+    {
+      "id_estudante": "433",
+      "habilidade": -1.0535
+    },
+    {
+      "id_estudante": "434",
+      "habilidade": -0.2788
+    },
+    {
+      "id_estudante": "435",
+      "habilidade": -0.0406
+    },
+    {
+      "id_estudante": "436",
+      "habilidade": 0.8469
+    },
+    {
+      "id_estudante": "437",
+      "habilidade": -0.5719
+    },
+    {
+      "id_estudante": "438",
+      "habilidade": 1.9714
+    },
+    {
+      "id_estudante": "439",
+      "habilidade": -0.6248
+    },
+    {
+      "id_estudante": "440",
+      "habilidade": 0.4337
+    },
+    {
+      "id_estudante": "441",
+      "habilidade": -0.4122
+    },
+    {
+      "id_estudante": "442",
+      "habilidade": 1.5268
+    },
+    {
+      "id_estudante": "443",
+      "habilidade": -0.7371
+    },
+    {
+      "id_estudante": "444",
+      "habilidade": 0.3383
+    },
+    {
+      "id_estudante": "445",
+      "habilidade": -0.1202
+    },
+    {
+      "id_estudante": "446",
+      "habilidade": 0.5127
+    },
+    {
+      "id_estudante": "447",
+      "habilidade": 0.8506
+    },
+    {
+      "id_estudante": "448",
+      "habilidade": 2.8238
+    },
+    {
+      "id_estudante": "449",
+      "habilidade": -1.137
+    },
+    {
+      "id_estudante": "450",
+      "habilidade": -0.9255
+    },
+    {
+      "id_estudante": "451",
+      "habilidade": 0.0717
+    },
+    {
+      "id_estudante": "452",
+      "habilidade": 0.096
+    },
+    {
+      "id_estudante": "453",
+      "habilidade": -0.9558
+    },
+    {
+      "id_estudante": "454",
+      "habilidade": 0.6906
+    },
+    {
+      "id_estudante": "455",
+      "habilidade": 0.1197
+    },
+    {
+      "id_estudante": "456",
+      "habilidade": -0.4833
+    },
+    {
+      "id_estudante": "457",
+      "habilidade": 0.832
+    },
+    {
+      "id_estudante": "458",
+      "habilidade": 0.5941
+    },
+    {
+      "id_estudante": "459",
+      "habilidade": 1.6765
+    },
+    {
+      "id_estudante": "460",
+      "habilidade": -2.0958
+    },
+    {
+      "id_estudante": "461",
+      "habilidade": 0.5183
+    },
+    {
+      "id_estudante": "462",
+      "habilidade": -0.372
+    },
+    {
+      "id_estudante": "463",
+      "habilidade": -0.8054
+    },
+    {
+      "id_estudante": "464",
+      "habilidade": -0.6817
+    },
+    {
+      "id_estudante": "465",
+      "habilidade": -0.8589
+    },
+    {
+      "id_estudante": "466",
+      "habilidade": 0.0294
+    },
+    {
+      "id_estudante": "467",
+      "habilidade": 0.5063
+    },
+    {
+      "id_estudante": "468",
+      "habilidade": -0.584
+    },
+    {
+      "id_estudante": "469",
+      "habilidade": -0.7672
+    },
+    {
+      "id_estudante": "470",
+      "habilidade": -0.306
+    },
+    {
+      "id_estudante": "471",
+      "habilidade": 0.0158
+    },
+    {
+      "id_estudante": "472",
+      "habilidade": 1.3027
+    },
+    {
+      "id_estudante": "473",
+      "habilidade": -2.0431
+    },
+    {
+      "id_estudante": "474",
+      "habilidade": -1.8999
+    },
+    {
+      "id_estudante": "475",
+      "habilidade": 0.1738
+    },
+    {
+      "id_estudante": "476",
+      "habilidade": 0.8202
+    },
+    {
+      "id_estudante": "477",
+      "habilidade": -0.2351
+    },
+    {
+      "id_estudante": "478",
+      "habilidade": -0.31
+    },
+    {
+      "id_estudante": "479",
+      "habilidade": -0.3656
+    },
+    {
+      "id_estudante": "480",
+      "habilidade": 0.1915
+    },
+    {
+      "id_estudante": "481",
+      "habilidade": 0.1648
+    },
+    {
+      "id_estudante": "482",
+      "habilidade": 1.2825
+    },
+    {
+      "id_estudante": "483",
+      "habilidade": 0.5871
+    },
+    {
+      "id_estudante": "484",
+      "habilidade": 0.0123
+    },
+    {
+      "id_estudante": "485",
+      "habilidade": -0.1767
+    },
+    {
+      "id_estudante": "486",
+      "habilidade": 0.3421
+    },
+    {
+      "id_estudante": "487",
+      "habilidade": -0.7755
+    },
+    {
+      "id_estudante": "488",
+      "habilidade": 0.0935
+    },
+    {
+      "id_estudante": "489",
+      "habilidade": -1.3884
+    },
+    {
+      "id_estudante": "490",
+      "habilidade": 1.6702
+    },
+    {
+      "id_estudante": "491",
+      "habilidade": -0.1344
+    },
+    {
+      "id_estudante": "492",
+      "habilidade": 0.3451
+    },
+    {
+      "id_estudante": "493",
+      "habilidade": 0.0235
+    },
+    {
+      "id_estudante": "494",
+      "habilidade": 0.7349
+    },
+    {
+      "id_estudante": "495",
+      "habilidade": -0.4029
+    },
+    {
+      "id_estudante": "496",
+      "habilidade": -0.2469
+    },
+    {
+      "id_estudante": "497",
+      "habilidade": -1.5431
+    },
+    {
+      "id_estudante": "498",
+      "habilidade": 1.0054
+    },
+    {
+      "id_estudante": "499",
+      "habilidade": 1.0624
+    },
+    {
+      "id_estudante": "500",
+      "habilidade": 0.3383
+    },
+    {
+      "id_estudante": "501",
+      "habilidade": -0.6999
+    },
+    {
+      "id_estudante": "502",
+      "habilidade": -0.2531
+    },
+    {
+      "id_estudante": "503",
+      "habilidade": 1.1858
+    },
+    {
+      "id_estudante": "504",
+      "habilidade": -1.8799
+    },
+    {
+      "id_estudante": "505",
+      "habilidade": -1.9439
+    },
+    {
+      "id_estudante": "506",
+      "habilidade": -2.1728
+    },
+    {
+      "id_estudante": "507",
+      "habilidade": -1.3367
+    },
+    {
+      "id_estudante": "508",
+      "habilidade": -0.887
+    },
+    {
+      "id_estudante": "509",
+      "habilidade": 0.0615
+    },
+    {
+      "id_estudante": "510",
+      "habilidade": 1.3259
+    },
+    {
+      "id_estudante": "511",
+      "habilidade": -0.5018
+    },
+    {
+      "id_estudante": "512",
+      "habilidade": -0.2187
+    },
+    {
+      "id_estudante": "513",
+      "habilidade": 0.413
+    },
+    {
+      "id_estudante": "514",
+      "habilidade": -0.3014
+    },
+    {
+      "id_estudante": "515",
+      "habilidade": -0.4478
+    },
+    {
+      "id_estudante": "516",
+      "habilidade": -0.3404
+    },
+    {
+      "id_estudante": "517",
+      "habilidade": 1.3896
+    },
+    {
+      "id_estudante": "518",
+      "habilidade": -0.2184
+    },
+    {
+      "id_estudante": "519",
+      "habilidade": -0.7737
+    },
+    {
+      "id_estudante": "520",
+      "habilidade": -0.5411
+    },
+    {
+      "id_estudante": "521",
+      "habilidade": 0.5511
+    },
+    {
+      "id_estudante": "522",
+      "habilidade": 1.2727
+    },
+    {
+      "id_estudante": "523",
+      "habilidade": -0.3033
+    },
+    {
+      "id_estudante": "524",
+      "habilidade": 0.7586
+    },
+    {
+      "id_estudante": "525",
+      "habilidade": -1.3507
+    },
+    {
+      "id_estudante": "526",
+      "habilidade": -0.576
+    },
+    {
+      "id_estudante": "527",
+      "habilidade": -1.2565
+    },
+    {
+      "id_estudante": "528",
+      "habilidade": -0.6552
+    },
+    {
+      "id_estudante": "529",
+      "habilidade": -0.0115
+    },
+    {
+      "id_estudante": "530",
+      "habilidade": 1.2736
+    },
+    {
+      "id_estudante": "531",
+      "habilidade": 0.317
+    },
+    {
+      "id_estudante": "532",
+      "habilidade": 0.421
+    },
+    {
+      "id_estudante": "533",
+      "habilidade": 0.236
+    },
+    {
+      "id_estudante": "534",
+      "habilidade": 2.0691
+    },
+    {
+      "id_estudante": "535",
+      "habilidade": -0.9606
+    },
+    {
+      "id_estudante": "536",
+      "habilidade": 0.6088
+    },
+    {
+      "id_estudante": "537",
+      "habilidade": 1.2936
+    },
+    {
+      "id_estudante": "538",
+      "habilidade": -0.8205
+    },
+    {
+      "id_estudante": "539",
+      "habilidade": -1.1453
+    },
+    {
+      "id_estudante": "540",
+      "habilidade": 1.575
+    },
+    {
+      "id_estudante": "541",
+      "habilidade": 0.43
+    },
+    {
+      "id_estudante": "542",
+      "habilidade": 0.0828
+    },
+    {
+      "id_estudante": "543",
+      "habilidade": -0.8429
+    },
+    {
+      "id_estudante": "544",
+      "habilidade": -0.5511
+    },
+    {
+      "id_estudante": "545",
+      "habilidade": 0.6376
+    },
+    {
+      "id_estudante": "546",
+      "habilidade": -0.0691
+    },
+    {
+      "id_estudante": "547",
+      "habilidade": 0.3139
+    },
+    {
+      "id_estudante": "548",
+      "habilidade": -1.3503
+    },
+    {
+      "id_estudante": "549",
+      "habilidade": 0.5012
+    },
+    {
+      "id_estudante": "550",
+      "habilidade": 1.2731
+    },
+    {
+      "id_estudante": "551",
+      "habilidade": -0.5289
+    },
+    {
+      "id_estudante": "552",
+      "habilidade": 0.3441
+    },
+    {
+      "id_estudante": "553",
+      "habilidade": -0.1704
+    },
+    {
+      "id_estudante": "554",
+      "habilidade": -0.3115
+    },
+    {
+      "id_estudante": "555",
+      "habilidade": 2.1158
+    },
+    {
+      "id_estudante": "556",
+      "habilidade": 0.4859
+    },
+    {
+      "id_estudante": "557",
+      "habilidade": 0.1036
+    },
+    {
+      "id_estudante": "558",
+      "habilidade": 0.0677
+    },
+    {
+      "id_estudante": "559",
+      "habilidade": 1.1232
+    },
+    {
+      "id_estudante": "560",
+      "habilidade": 1.708
+    },
+    {
+      "id_estudante": "561",
+      "habilidade": -0.8545
+    },
+    {
+      "id_estudante": "562",
+      "habilidade": -0.2265
+    },
+    {
+      "id_estudante": "563",
+      "habilidade": 0.671
+    },
+    {
+      "id_estudante": "564",
+      "habilidade": -0.0785
+    },
+    {
+      "id_estudante": "565",
+      "habilidade": 1.5698
+    },
+    {
+      "id_estudante": "566",
+      "habilidade": 0.7928
+    },
+    {
+      "id_estudante": "567",
+      "habilidade": -1.3503
+    },
+    {
+      "id_estudante": "568",
+      "habilidade": -0.9848
+    },
+    {
+      "id_estudante": "569",
+      "habilidade": 1.1108
+    },
+    {
+      "id_estudante": "570",
+      "habilidade": -0.8977
+    },
+    {
+      "id_estudante": "571",
+      "habilidade": -0.8629
+    },
+    {
+      "id_estudante": "572",
+      "habilidade": 0.4114
+    },
+    {
+      "id_estudante": "573",
+      "habilidade": 0.2809
+    },
+    {
+      "id_estudante": "574",
+      "habilidade": 0.0504
+    },
+    {
+      "id_estudante": "575",
+      "habilidade": 0.7853
+    },
+    {
+      "id_estudante": "576",
+      "habilidade": -0.4175
+    },
+    {
+      "id_estudante": "577",
+      "habilidade": 0.2653
+    },
+    {
+      "id_estudante": "578",
+      "habilidade": -0.4748
+    },
+    {
+      "id_estudante": "579",
+      "habilidade": 0.9278
+    },
+    {
+      "id_estudante": "580",
+      "habilidade": 2.7784
+    },
+    {
+      "id_estudante": "581",
+      "habilidade": -1.0947
+    },
+    {
+      "id_estudante": "582",
+      "habilidade": -0.023
+    },
+    {
+      "id_estudante": "583",
+      "habilidade": 0.7148
+    },
+    {
+      "id_estudante": "584",
+      "habilidade": -0.9038
+    },
+    {
+      "id_estudante": "585",
+      "habilidade": -0.259
+    },
+    {
+      "id_estudante": "586",
+      "habilidade": 0.6099
+    },
+    {
+      "id_estudante": "587",
+      "habilidade": -0.3667
+    },
+    {
+      "id_estudante": "588",
+      "habilidade": 0.2918
+    },
+    {
+      "id_estudante": "589",
+      "habilidade": 0.3117
+    },
+    {
+      "id_estudante": "590",
+      "habilidade": 1.2653
+    },
+    {
+      "id_estudante": "591",
+      "habilidade": 0.0833
+    },
+    {
+      "id_estudante": "592",
+      "habilidade": 0.1499
+    },
+    {
+      "id_estudante": "593",
+      "habilidade": 0.5279
+    },
+    {
+      "id_estudante": "594",
+      "habilidade": -0.1249
+    },
+    {
+      "id_estudante": "595",
+      "habilidade": -0.7137
+    },
+    {
+      "id_estudante": "596",
+      "habilidade": 0.4931
+    },
+    {
+      "id_estudante": "597",
+      "habilidade": 0.3707
+    },
+    {
+      "id_estudante": "598",
+      "habilidade": -2.2655
+    },
+    {
+      "id_estudante": "599",
+      "habilidade": -0.1693
+    },
+    {
+      "id_estudante": "600",
+      "habilidade": 1.1188
+    },
+    {
+      "id_estudante": "601",
+      "habilidade": -0.977
+    },
+    {
+      "id_estudante": "602",
+      "habilidade": -0.1025
+    },
+    {
+      "id_estudante": "603",
+      "habilidade": -1.2082
+    },
+    {
+      "id_estudante": "604",
+      "habilidade": -0.1295
+    },
+    {
+      "id_estudante": "605",
+      "habilidade": -0.0224
+    },
+    {
+      "id_estudante": "606",
+      "habilidade": -0.7903
+    },
+    {
+      "id_estudante": "607",
+      "habilidade": 0.0005
+    },
+    {
+      "id_estudante": "608",
+      "habilidade": 0.4095
+    },
+    {
+      "id_estudante": "609",
+      "habilidade": 1.7305
+    },
+    {
+      "id_estudante": "610",
+      "habilidade": -1.5935
+    },
+    {
+      "id_estudante": "611",
+      "habilidade": -0.9923
+    },
+    {
+      "id_estudante": "612",
+      "habilidade": 0.0633
+    },
+    {
+      "id_estudante": "613",
+      "habilidade": 0.4157
+    },
+    {
+      "id_estudante": "614",
+      "habilidade": -0.8015
+    },
+    {
+      "id_estudante": "615",
+      "habilidade": -0.7693
+    },
+    {
+      "id_estudante": "616",
+      "habilidade": -0.694
+    },
+    {
+      "id_estudante": "617",
+      "habilidade": 1.6858
+    },
+    {
+      "id_estudante": "618",
+      "habilidade": -1.2492
+    },
+    {
+      "id_estudante": "619",
+      "habilidade": -0.0922
+    },
+    {
+      "id_estudante": "620",
+      "habilidade": 0.2479
+    },
+    {
+      "id_estudante": "621",
+      "habilidade": -0.9075
+    },
+    {
+      "id_estudante": "622",
+      "habilidade": 0.1839
+    },
+    {
+      "id_estudante": "623",
+      "habilidade": -0.1196
+    },
+    {
+      "id_estudante": "624",
+      "habilidade": 0.6691
+    },
+    {
+      "id_estudante": "625",
+      "habilidade": 0.0809
+    },
+    {
+      "id_estudante": "626",
+      "habilidade": -1.1693
+    },
+    {
+      "id_estudante": "627",
+      "habilidade": -0.9697
+    },
+    {
+      "id_estudante": "628",
+      "habilidade": -0.0011
+    },
+    {
+      "id_estudante": "629",
+      "habilidade": -0.8171
+    },
+    {
+      "id_estudante": "630",
+      "habilidade": -0.1823
+    },
+    {
+      "id_estudante": "631",
+      "habilidade": 0.5208
+    },
+    {
+      "id_estudante": "632",
+      "habilidade": -0.0812
+    },
+    {
+      "id_estudante": "633",
+      "habilidade": -1.2702
+    },
+    {
+      "id_estudante": "634",
+      "habilidade": -0.3618
+    },
+    {
+      "id_estudante": "635",
+      "habilidade": 1.4517
+    },
+    {
+      "id_estudante": "636",
+      "habilidade": -2.0933
+    },
+    {
+      "id_estudante": "637",
+      "habilidade": -0.4839
+    },
+    {
+      "id_estudante": "638",
+      "habilidade": 1.3386
+    },
+    {
+      "id_estudante": "639",
+      "habilidade": 0.3332
+    },
+    {
+      "id_estudante": "640",
+      "habilidade": -1.8129
+    },
+    {
+      "id_estudante": "641",
+      "habilidade": -0.1117
+    },
+    {
+      "id_estudante": "642",
+      "habilidade": -1.7557
+    },
+    {
+      "id_estudante": "643",
+      "habilidade": -0.1441
+    },
+    {
+      "id_estudante": "644",
+      "habilidade": 0.7614
+    },
+    {
+      "id_estudante": "645",
+      "habilidade": 0.9518
+    },
+    {
+      "id_estudante": "646",
+      "habilidade": 1.9285
+    },
+    {
+      "id_estudante": "647",
+      "habilidade": 0.1181
+    },
+    {
+      "id_estudante": "648",
+      "habilidade": 0.3613
+    },
+    {
+      "id_estudante": "649",
+      "habilidade": 0.7905
+    },
+    {
+      "id_estudante": "650",
+      "habilidade": 1.4429
+    },
+    {
+      "id_estudante": "651",
+      "habilidade": -1.0184
+    },
+    {
+      "id_estudante": "652",
+      "habilidade": 1.3791
+    },
+    {
+      "id_estudante": "653",
+      "habilidade": -1.391
+    },
+    {
+      "id_estudante": "654",
+      "habilidade": -0.452
+    },
+    {
+      "id_estudante": "655",
+      "habilidade": -0.1885
+    },
+    {
+      "id_estudante": "656",
+      "habilidade": -0.3635
+    },
+    {
+      "id_estudante": "657",
+      "habilidade": -0.1922
+    },
+    {
+      "id_estudante": "658",
+      "habilidade": 0.2216
+    },
+    {
+      "id_estudante": "659",
+      "habilidade": -0.5544
+    },
+    {
+      "id_estudante": "660",
+      "habilidade": -0.2939
+    },
+    {
+      "id_estudante": "661",
+      "habilidade": 0.6884
+    },
+    {
+      "id_estudante": "662",
+      "habilidade": -0.0102
+    },
+    {
+      "id_estudante": "663",
+      "habilidade": 0.4177
+    },
+    {
+      "id_estudante": "664",
+      "habilidade": 1.145
+    },
+    {
+      "id_estudante": "665",
+      "habilidade": 0.4644
+    },
+    {
+      "id_estudante": "666",
+      "habilidade": 1.0976
+    },
+    {
+      "id_estudante": "667",
+      "habilidade": -1.576
+    },
+    {
+      "id_estudante": "668",
+      "habilidade": 1.0094
+    },
+    {
+      "id_estudante": "669",
+      "habilidade": 0.9238
+    },
+    {
+      "id_estudante": "670",
+      "habilidade": 1.3407
+    },
+    {
+      "id_estudante": "671",
+      "habilidade": 0.2352
+    },
+    {
+      "id_estudante": "672",
+      "habilidade": -2.4916
+    },
+    {
+      "id_estudante": "673",
+      "habilidade": -0.211
+    },
+    {
+      "id_estudante": "674",
+      "habilidade": 1.2453
+    },
+    {
+      "id_estudante": "675",
+      "habilidade": -0.4169
+    },
+    {
+      "id_estudante": "676",
+      "habilidade": -0.1506
+    },
+    {
+      "id_estudante": "677",
+      "habilidade": -1.5952
+    },
+    {
+      "id_estudante": "678",
+      "habilidade": -0.4371
+    },
+    {
+      "id_estudante": "679",
+      "habilidade": -0.9869
+    },
+    {
+      "id_estudante": "680",
+      "habilidade": 0.6574
+    },
+    {
+      "id_estudante": "681",
+      "habilidade": 0.2906
+    },
+    {
+      "id_estudante": "682",
+      "habilidade": 1.6034
+    },
+    {
+      "id_estudante": "683",
+      "habilidade": -1.364
+    },
+    {
+      "id_estudante": "684",
+      "habilidade": -1.1997
+    },
+    {
+      "id_estudante": "685",
+      "habilidade": 0.8723
+    },
+    {
+      "id_estudante": "686",
+      "habilidade": 1.9398
+    },
+    {
+      "id_estudante": "687",
+      "habilidade": 2.3128
+    },
+    {
+      "id_estudante": "688",
+      "habilidade": 0.1483
+    },
+    {
+      "id_estudante": "689",
+      "habilidade": 1.2954
+    },
+    {
+      "id_estudante": "690",
+      "habilidade": -0.4122
+    },
+    {
+      "id_estudante": "691",
+      "habilidade": 1.2043
+    },
+    {
+      "id_estudante": "692",
+      "habilidade": -0.1792
+    },
+    {
+      "id_estudante": "693",
+      "habilidade": -1.3127
+    },
+    {
+      "id_estudante": "694",
+      "habilidade": 2.8891
+    },
+    {
+      "id_estudante": "695",
+      "habilidade": -0.5687
+    },
+    {
+      "id_estudante": "696",
+      "habilidade": -0.6157
+    },
+    {
+      "id_estudante": "697",
+      "habilidade": -1.5425
+    },
+    {
+      "id_estudante": "698",
+      "habilidade": 0.346
+    },
+    {
+      "id_estudante": "699",
+      "habilidade": -0.9082
+    },
+    {
+      "id_estudante": "700",
+      "habilidade": -0.1685
+    },
+    {
+      "id_estudante": "701",
+      "habilidade": 1.1577
+    },
+    {
+      "id_estudante": "702",
+      "habilidade": 0.0383
+    },
+    {
+      "id_estudante": "703",
+      "habilidade": 0.4176
+    },
+    {
+      "id_estudante": "704",
+      "habilidade": -0.0431
+    },
+    {
+      "id_estudante": "705",
+      "habilidade": 1.5579
+    },
+    {
+      "id_estudante": "706",
+      "habilidade": -0.9778
+    },
+    {
+      "id_estudante": "707",
+      "habilidade": 1.673
+    },
+    {
+      "id_estudante": "708",
+      "habilidade": 0.0455
+    },
+    {
+      "id_estudante": "709",
+      "habilidade": -0.1806
+    },
+    {
+      "id_estudante": "710",
+      "habilidade": 0.7111
+    },
+    {
+      "id_estudante": "711",
+      "habilidade": -1.7781
+    },
+    {
+      "id_estudante": "712",
+      "habilidade": -0.4901
+    },
+    {
+      "id_estudante": "713",
+      "habilidade": 0.1255
+    },
+    {
+      "id_estudante": "714",
+      "habilidade": -0.1184
+    },
+    {
+      "id_estudante": "715",
+      "habilidade": 0.0585
+    },
+    {
+      "id_estudante": "716",
+      "habilidade": -1.6704
+    },
+    {
+      "id_estudante": "717",
+      "habilidade": -1.9726
+    },
+    {
+      "id_estudante": "718",
+      "habilidade": 0.1847
+    },
+    {
+      "id_estudante": "719",
+      "habilidade": 0.4998
+    },
+    {
+      "id_estudante": "720",
+      "habilidade": 0.2605
+    },
+    {
+      "id_estudante": "721",
+      "habilidade": 0.7805
+    },
+    {
+      "id_estudante": "722",
+      "habilidade": 0.4164
+    },
+    {
+      "id_estudante": "723",
+      "habilidade": -1.0735
+    },
+    {
+      "id_estudante": "724",
+      "habilidade": 0.1926
+    },
+    {
+      "id_estudante": "725",
+      "habilidade": -0.9306
+    },
+    {
+      "id_estudante": "726",
+      "habilidade": 0.9874
+    },
+    {
+      "id_estudante": "727",
+      "habilidade": 0.6363
+    },
+    {
+      "id_estudante": "728",
+      "habilidade": -1.3183
+    },
+    {
+      "id_estudante": "729",
+      "habilidade": 0.2233
+    },
+    {
+      "id_estudante": "730",
+      "habilidade": 1.5271
+    },
+    {
+      "id_estudante": "731",
+      "habilidade": 0.2059
+    },
+    {
+      "id_estudante": "732",
+      "habilidade": 0.1809
+    },
+    {
+      "id_estudante": "733",
+      "habilidade": 0.099
+    },
+    {
+      "id_estudante": "734",
+      "habilidade": -0.3551
+    },
+    {
+      "id_estudante": "735",
+      "habilidade": 0.3951
+    },
+    {
+      "id_estudante": "736",
+      "habilidade": -1.0306
+    },
+    {
+      "id_estudante": "737",
+      "habilidade": -0.689
+    },
+    {
+      "id_estudante": "738",
+      "habilidade": -1.9262
+    },
+    {
+      "id_estudante": "739",
+      "habilidade": -2.7682
+    },
+    {
+      "id_estudante": "740",
+      "habilidade": -0.8328
+    },
+    {
+      "id_estudante": "741",
+      "habilidade": -0.7819
+    },
+    {
+      "id_estudante": "742",
+      "habilidade": -1.9534
+    },
+    {
+      "id_estudante": "743",
+      "habilidade": -1.3845
+    },
+    {
+      "id_estudante": "744",
+      "habilidade": 0.1512
+    },
+    {
+      "id_estudante": "745",
+      "habilidade": -0.4263
+    },
+    {
+      "id_estudante": "746",
+      "habilidade": -0.9884
+    },
+    {
+      "id_estudante": "747",
+      "habilidade": -0.776
+    },
+    {
+      "id_estudante": "748",
+      "habilidade": 0.5044
+    },
+    {
+      "id_estudante": "749",
+      "habilidade": -0.88
+    },
+    {
+      "id_estudante": "750",
+      "habilidade": -0.2032
+    },
+    {
+      "id_estudante": "751",
+      "habilidade": -1.6764
+    },
+    {
+      "id_estudante": "752",
+      "habilidade": -0.3775
+    },
+    {
+      "id_estudante": "753",
+      "habilidade": -1.0135
+    },
+    {
+      "id_estudante": "754",
+      "habilidade": 0.3018
+    },
+    {
+      "id_estudante": "755",
+      "habilidade": 0.6711
+    },
+    {
+      "id_estudante": "756",
+      "habilidade": 0.4264
+    },
+    {
+      "id_estudante": "757",
+      "habilidade": 1.4667
+    },
+    {
+      "id_estudante": "758",
+      "habilidade": 0.4157
+    },
+    {
+      "id_estudante": "759",
+      "habilidade": 0.489
+    },
+    {
+      "id_estudante": "760",
+      "habilidade": 0.6586
+    },
+    {
+      "id_estudante": "761",
+      "habilidade": 0.3167
+    },
+    {
+      "id_estudante": "762",
+      "habilidade": -0.0247
+    },
+    {
+      "id_estudante": "763",
+      "habilidade": -2.0645
+    },
+    {
+      "id_estudante": "764",
+      "habilidade": 0.8082
+    },
+    {
+      "id_estudante": "765",
+      "habilidade": -0.9911
+    },
+    {
+      "id_estudante": "766",
+      "habilidade": -0.294
+    },
+    {
+      "id_estudante": "767",
+      "habilidade": 0.2879
+    },
+    {
+      "id_estudante": "768",
+      "habilidade": -1.2599
+    },
+    {
+      "id_estudante": "769",
+      "habilidade": -1.0594
+    },
+    {
+      "id_estudante": "770",
+      "habilidade": -0.4667
+    },
+    {
+      "id_estudante": "771",
+      "habilidade": -0.8161
+    },
+    {
+      "id_estudante": "772",
+      "habilidade": -0.4765
+    },
+    {
+      "id_estudante": "773",
+      "habilidade": -0.9732
+    },
+    {
+      "id_estudante": "774",
+      "habilidade": 1.0346
+    },
+    {
+      "id_estudante": "775",
+      "habilidade": -1.8229
+    },
+    {
+      "id_estudante": "776",
+      "habilidade": 0.3607
+    },
+    {
+      "id_estudante": "777",
+      "habilidade": 0.6464
+    },
+    {
+      "id_estudante": "778",
+      "habilidade": -0.6235
+    },
+    {
+      "id_estudante": "779",
+      "habilidade": 1.1125
+    },
+    {
+      "id_estudante": "780",
+      "habilidade": -0.8456
+    },
+    {
+      "id_estudante": "781",
+      "habilidade": -1.5412
+    },
+    {
+      "id_estudante": "782",
+      "habilidade": 0.0541
+    },
+    {
+      "id_estudante": "783",
+      "habilidade": 2.0202
+    },
+    {
+      "id_estudante": "784",
+      "habilidade": -0.6042
+    },
+    {
+      "id_estudante": "785",
+      "habilidade": 0.1314
+    },
+    {
+      "id_estudante": "786",
+      "habilidade": 0.2676
+    },
+    {
+      "id_estudante": "787",
+      "habilidade": -0.525
+    },
+    {
+      "id_estudante": "788",
+      "habilidade": -0.6224
+    },
+    {
+      "id_estudante": "789",
+      "habilidade": -0.6115
+    },
+    {
+      "id_estudante": "790",
+      "habilidade": -1.962
+    },
+    {
+      "id_estudante": "791",
+      "habilidade": 0.5526
+    },
+    {
+      "id_estudante": "792",
+      "habilidade": 1.2122
+    },
+    {
+      "id_estudante": "793",
+      "habilidade": -1.4369
+    },
+    {
+      "id_estudante": "794",
+      "habilidade": -0.339
+    },
+    {
+      "id_estudante": "795",
+      "habilidade": 0.3294
+    },
+    {
+      "id_estudante": "796",
+      "habilidade": 0.2523
+    },
+    {
+      "id_estudante": "797",
+      "habilidade": -0.2393
+    },
+    {
+      "id_estudante": "798",
+      "habilidade": 0.4593
+    },
+    {
+      "id_estudante": "799",
+      "habilidade": 0.5503
+    },
+    {
+      "id_estudante": "800",
+      "habilidade": 0.0616
+    },
+    {
+      "id_estudante": "801",
+      "habilidade": 0.02
+    },
+    {
+      "id_estudante": "802",
+      "habilidade": 1.2277
+    },
+    {
+      "id_estudante": "803",
+      "habilidade": -0.6653
+    },
+    {
+      "id_estudante": "804",
+      "habilidade": -0.1774
+    },
+    {
+      "id_estudante": "805",
+      "habilidade": -1.5505
+    },
+    {
+      "id_estudante": "806",
+      "habilidade": 0.4219
+    },
+    {
+      "id_estudante": "807",
+      "habilidade": -0.5105
+    },
+    {
+      "id_estudante": "808",
+      "habilidade": 1.3473
+    },
+    {
+      "id_estudante": "809",
+      "habilidade": -0.0165
+    },
+    {
+      "id_estudante": "810",
+      "habilidade": -0.5754
+    },
+    {
+      "id_estudante": "811",
+      "habilidade": -0.3384
+    },
+    {
+      "id_estudante": "812",
+      "habilidade": 0.5684
+    },
+    {
+      "id_estudante": "813",
+      "habilidade": -0.3903
+    },
+    {
+      "id_estudante": "814",
+      "habilidade": -0.4855
+    },
+    {
+      "id_estudante": "815",
+      "habilidade": -0.0172
+    },
+    {
+      "id_estudante": "816",
+      "habilidade": -1.3782
+    },
+    {
+      "id_estudante": "817",
+      "habilidade": -0.3634
+    },
+    {
+      "id_estudante": "818",
+      "habilidade": 1.6428
+    },
+    {
+      "id_estudante": "819",
+      "habilidade": 0.7764
+    },
+    {
+      "id_estudante": "820",
+      "habilidade": 0.9203
+    },
+    {
+      "id_estudante": "821",
+      "habilidade": 1.525
+    },
+    {
+      "id_estudante": "822",
+      "habilidade": -0.4642
+    },
+    {
+      "id_estudante": "823",
+      "habilidade": -0.877
+    },
+    {
+      "id_estudante": "824",
+      "habilidade": 0.307
+    },
+    {
+      "id_estudante": "825",
+      "habilidade": -0.1259
+    },
+    {
+      "id_estudante": "826",
+      "habilidade": 0.5219
+    },
+    {
+      "id_estudante": "827",
+      "habilidade": 1.0398
+    },
+    {
+      "id_estudante": "828",
+      "habilidade": -0.218
+    },
+    {
+      "id_estudante": "829",
+      "habilidade": 0.5871
+    },
+    {
+      "id_estudante": "830",
+      "habilidade": 0.0509
+    },
+    {
+      "id_estudante": "831",
+      "habilidade": -0.4631
+    },
+    {
+      "id_estudante": "832",
+      "habilidade": 0.696
+    },
+    {
+      "id_estudante": "833",
+      "habilidade": -0.6972
+    },
+    {
+      "id_estudante": "834",
+      "habilidade": 0.2291
+    },
+    {
+      "id_estudante": "835",
+      "habilidade": 0.27
+    },
+    {
+      "id_estudante": "836",
+      "habilidade": -1.3077
+    },
+    {
+      "id_estudante": "837",
+      "habilidade": 0.8655
+    },
+    {
+      "id_estudante": "838",
+      "habilidade": 0.2663
+    },
+    {
+      "id_estudante": "839",
+      "habilidade": -0.4469
+    },
+    {
+      "id_estudante": "840",
+      "habilidade": -1.3406
+    },
+    {
+      "id_estudante": "841",
+      "habilidade": -0.3821
+    },
+    {
+      "id_estudante": "842",
+      "habilidade": 0.8824
+    },
+    {
+      "id_estudante": "843",
+      "habilidade": 0.1636
+    },
+    {
+      "id_estudante": "844",
+      "habilidade": 0.6688
+    },
+    {
+      "id_estudante": "845",
+      "habilidade": -0.8652
+    },
+    {
+      "id_estudante": "846",
+      "habilidade": 1.5808
+    },
+    {
+      "id_estudante": "847",
+      "habilidade": -0.1879
+    },
+    {
+      "id_estudante": "848",
+      "habilidade": -0.1524
+    },
+    {
+      "id_estudante": "849",
+      "habilidade": -0.0563
+    },
+    {
+      "id_estudante": "850",
+      "habilidade": -0.7495
+    },
+    {
+      "id_estudante": "851",
+      "habilidade": -0.8152
+    },
+    {
+      "id_estudante": "852",
+      "habilidade": -0.7631
+    },
+    {
+      "id_estudante": "853",
+      "habilidade": -0.3328
+    },
+    {
+      "id_estudante": "854",
+      "habilidade": 1.0911
+    },
+    {
+      "id_estudante": "855",
+      "habilidade": -1.726
+    },
+    {
+      "id_estudante": "856",
+      "habilidade": -1.4284
+    },
+    {
+      "id_estudante": "857",
+      "habilidade": -1.5966
+    },
+    {
+      "id_estudante": "858",
+      "habilidade": -0.3022
+    },
+    {
+      "id_estudante": "859",
+      "habilidade": 0.2412
+    },
+    {
+      "id_estudante": "860",
+      "habilidade": -1.0014
+    },
+    {
+      "id_estudante": "861",
+      "habilidade": -0.3582
+    },
+    {
+      "id_estudante": "862",
+      "habilidade": 0.2468
+    },
+    {
+      "id_estudante": "863",
+      "habilidade": -0.4077
+    },
+    {
+      "id_estudante": "864",
+      "habilidade": 0.5021
+    },
+    {
+      "id_estudante": "865",
+      "habilidade": -0.5377
+    },
+    {
+      "id_estudante": "866",
+      "habilidade": -0.334
+    },
+    {
+      "id_estudante": "867",
+      "habilidade": -0.1486
+    },
+    {
+      "id_estudante": "868",
+      "habilidade": 0.2885
+    },
+    {
+      "id_estudante": "869",
+      "habilidade": 0.5523
+    },
+    {
+      "id_estudante": "870",
+      "habilidade": 0.2327
+    },
+    {
+      "id_estudante": "871",
+      "habilidade": 0.2591
+    },
+    {
+      "id_estudante": "872",
+      "habilidade": -0.4515
+    },
+    {
+      "id_estudante": "873",
+      "habilidade": -0.5971
+    },
+    {
+      "id_estudante": "874",
+      "habilidade": 1.0666
+    },
+    {
+      "id_estudante": "875",
+      "habilidade": 2.261
+    },
+    {
+      "id_estudante": "876",
+      "habilidade": 1.6369
+    },
+    {
+      "id_estudante": "877",
+      "habilidade": -0.2378
+    },
+    {
+      "id_estudante": "878",
+      "habilidade": -1.9124
+    },
+    {
+      "id_estudante": "879",
+      "habilidade": -0.1761
+    },
+    {
+      "id_estudante": "880",
+      "habilidade": 0.41
+    },
+    {
+      "id_estudante": "881",
+      "habilidade": 1.0132
+    },
+    {
+      "id_estudante": "882",
+      "habilidade": 0.049
+    },
+    {
+      "id_estudante": "883",
+      "habilidade": -0.7743
+    },
+    {
+      "id_estudante": "884",
+      "habilidade": -0.8242
+    },
+    {
+      "id_estudante": "885",
+      "habilidade": -0.4849
+    },
+    {
+      "id_estudante": "886",
+      "habilidade": 1.2977
+    },
+    {
+      "id_estudante": "887",
+      "habilidade": 0.4509
+    },
+    {
+      "id_estudante": "888",
+      "habilidade": -0.9368
+    },
+    {
+      "id_estudante": "889",
+      "habilidade": 0.0411
+    },
+    {
+      "id_estudante": "890",
+      "habilidade": -0.9838
+    },
+    {
+      "id_estudante": "891",
+      "habilidade": -0.4396
+    },
+    {
+      "id_estudante": "892",
+      "habilidade": -1.1947
+    },
+    {
+      "id_estudante": "893",
+      "habilidade": -0.2159
+    },
+    {
+      "id_estudante": "894",
+      "habilidade": 2.0795
+    },
+    {
+      "id_estudante": "895",
+      "habilidade": -0.789
+    },
+    {
+      "id_estudante": "896",
+      "habilidade": 0.8233
+    },
+    {
+      "id_estudante": "897",
+      "habilidade": 1.7742
+    },
+    {
+      "id_estudante": "898",
+      "habilidade": -1.1776
+    },
+    {
+      "id_estudante": "899",
+      "habilidade": -2.5335
+    },
+    {
+      "id_estudante": "900",
+      "habilidade": -0.6656
+    },
+    {
+      "id_estudante": "901",
+      "habilidade": 0.1619
+    },
+    {
+      "id_estudante": "902",
+      "habilidade": -0.9785
+    },
+    {
+      "id_estudante": "903",
+      "habilidade": 0.941
+    },
+    {
+      "id_estudante": "904",
+      "habilidade": 0.432
+    },
+    {
+      "id_estudante": "905",
+      "habilidade": -0.8996
+    },
+    {
+      "id_estudante": "906",
+      "habilidade": -0.2253
+    },
+    {
+      "id_estudante": "907",
+      "habilidade": 1.2054
+    },
+    {
+      "id_estudante": "908",
+      "habilidade": 0.5984
+    },
+    {
+      "id_estudante": "909",
+      "habilidade": 0.5851
+    },
+    {
+      "id_estudante": "910",
+      "habilidade": 1.2447
+    },
+    {
+      "id_estudante": "911",
+      "habilidade": -1.1869
+    },
+    {
+      "id_estudante": "912",
+      "habilidade": 0.4271
+    },
+    {
+      "id_estudante": "913",
+      "habilidade": 0.1425
+    },
+    {
+      "id_estudante": "914",
+      "habilidade": 0.0818
+    },
+    {
+      "id_estudante": "915",
+      "habilidade": 0.9061
+    },
+    {
+      "id_estudante": "916",
+      "habilidade": 1.5297
+    },
+    {
+      "id_estudante": "917",
+      "habilidade": -1.2126
+    },
+    {
+      "id_estudante": "918",
+      "habilidade": 0.8722
+    },
+    {
+      "id_estudante": "919",
+      "habilidade": -0.213
+    },
+    {
+      "id_estudante": "920",
+      "habilidade": 0.6162
+    },
+    {
+      "id_estudante": "921",
+      "habilidade": -1.6353
+    },
+    {
+      "id_estudante": "922",
+      "habilidade": -0.2247
+    },
+    {
+      "id_estudante": "923",
+      "habilidade": 0.9576
+    },
+    {
+      "id_estudante": "924",
+      "habilidade": -0.5246
+    },
+    {
+      "id_estudante": "925",
+      "habilidade": -0.6075
+    },
+    {
+      "id_estudante": "926",
+      "habilidade": -0.561
+    },
+    {
+      "id_estudante": "927",
+      "habilidade": 1.1538
+    },
+    {
+      "id_estudante": "928",
+      "habilidade": 0.9803
+    },
+    {
+      "id_estudante": "929",
+      "habilidade": -0.7427
+    },
+    {
+      "id_estudante": "930",
+      "habilidade": -0.136
+    },
+    {
+      "id_estudante": "931",
+      "habilidade": 1.0257
+    },
+    {
+      "id_estudante": "932",
+      "habilidade": -0.0969
+    },
+    {
+      "id_estudante": "933",
+      "habilidade": 1.804
+    },
+    {
+      "id_estudante": "934",
+      "habilidade": -0.2433
+    },
+    {
+      "id_estudante": "935",
+      "habilidade": -0.6996
+    },
+    {
+      "id_estudante": "936",
+      "habilidade": 0.5143
+    },
+    {
+      "id_estudante": "937",
+      "habilidade": -0.181
+    },
+    {
+      "id_estudante": "938",
+      "habilidade": -0.6305
+    },
+    {
+      "id_estudante": "939",
+      "habilidade": -0.5463
+    },
+    {
+      "id_estudante": "940",
+      "habilidade": 1.7532
+    },
+    {
+      "id_estudante": "941",
+      "habilidade": 0.2511
+    },
+    {
+      "id_estudante": "942",
+      "habilidade": 0.9085
+    },
+    {
+      "id_estudante": "943",
+      "habilidade": -0.9328
+    },
+    {
+      "id_estudante": "944",
+      "habilidade": -0.914
+    },
+    {
+      "id_estudante": "945",
+      "habilidade": -0.3173
+    },
+    {
+      "id_estudante": "946",
+      "habilidade": -0.2502
+    },
+    {
+      "id_estudante": "947",
+      "habilidade": -1.0739
+    },
+    {
+      "id_estudante": "948",
+      "habilidade": -1.2789
+    },
+    {
+      "id_estudante": "949",
+      "habilidade": 1.958
+    },
+    {
+      "id_estudante": "950",
+      "habilidade": -0.4754
+    },
+    {
+      "id_estudante": "951",
+      "habilidade": -1.807
+    },
+    {
+      "id_estudante": "952",
+      "habilidade": -2.2586
+    },
+    {
+      "id_estudante": "953",
+      "habilidade": 1.294
+    },
+    {
+      "id_estudante": "954",
+      "habilidade": 0.38
+    },
+    {
+      "id_estudante": "955",
+      "habilidade": 0.964
+    },
+    {
+      "id_estudante": "956",
+      "habilidade": -0.5089
+    },
+    {
+      "id_estudante": "957",
+      "habilidade": -1.9374
+    },
+    {
+      "id_estudante": "958",
+      "habilidade": 0.6891
+    },
+    {
+      "id_estudante": "959",
+      "habilidade": 1.083
+    },
+    {
+      "id_estudante": "960",
+      "habilidade": -0.021
+    },
+    {
+      "id_estudante": "961",
+      "habilidade": 0.2798
+    },
+    {
+      "id_estudante": "962",
+      "habilidade": -0.3779
+    },
+    {
+      "id_estudante": "963",
+      "habilidade": 0.0549
+    },
+    {
+      "id_estudante": "964",
+      "habilidade": -0.7968
+    },
+    {
+      "id_estudante": "965",
+      "habilidade": -0.583
+    },
+    {
+      "id_estudante": "966",
+      "habilidade": -0.6887
+    },
+    {
+      "id_estudante": "967",
+      "habilidade": -0.4908
+    },
+    {
+      "id_estudante": "968",
+      "habilidade": -1.5546
+    },
+    {
+      "id_estudante": "969",
+      "habilidade": -0.6517
+    },
+    {
+      "id_estudante": "970",
+      "habilidade": -0.4552
+    },
+    {
+      "id_estudante": "971",
+      "habilidade": -1.4035
+    },
+    {
+      "id_estudante": "972",
+      "habilidade": -1.3356
+    },
+    {
+      "id_estudante": "973",
+      "habilidade": -0.2115
+    },
+    {
+      "id_estudante": "974",
+      "habilidade": 1.272
+    },
+    {
+      "id_estudante": "975",
+      "habilidade": -0.8815
+    },
+    {
+      "id_estudante": "976",
+      "habilidade": -2.2612
+    },
+    {
+      "id_estudante": "977",
+      "habilidade": -1.6176
+    },
+    {
+      "id_estudante": "978",
+      "habilidade": 0.6453
+    },
+    {
+      "id_estudante": "979",
+      "habilidade": 0.7924
+    },
+    {
+      "id_estudante": "980",
+      "habilidade": -0.5528
+    },
+    {
+      "id_estudante": "981",
+      "habilidade": 0.0096
+    },
+    {
+      "id_estudante": "982",
+      "habilidade": 0.6845
+    },
+    {
+      "id_estudante": "983",
+      "habilidade": 1.381
+    },
+    {
+      "id_estudante": "984",
+      "habilidade": 0.6987
+    },
+    {
+      "id_estudante": "985",
+      "habilidade": -0.6866
+    },
+    {
+      "id_estudante": "986",
+      "habilidade": 1.7855
+    },
+    {
+      "id_estudante": "987",
+      "habilidade": 0.2169
+    },
+    {
+      "id_estudante": "988",
+      "habilidade": 0.0581
+    },
+    {
+      "id_estudante": "989",
+      "habilidade": -1.5037
+    },
+    {
+      "id_estudante": "990",
+      "habilidade": 0.4018
+    },
+    {
+      "id_estudante": "991",
+      "habilidade": 1.6809
+    },
+    {
+      "id_estudante": "992",
+      "habilidade": 1.2702
+    },
+    {
+      "id_estudante": "993",
+      "habilidade": -0.625
+    },
+    {
+      "id_estudante": "994",
+      "habilidade": 1.6014
+    },
+    {
+      "id_estudante": "995",
+      "habilidade": -1.8148
+    },
+    {
+      "id_estudante": "996",
+      "habilidade": 0.6228
+    },
+    {
+      "id_estudante": "997",
+      "habilidade": 1.183
+    },
+    {
+      "id_estudante": "998",
+      "habilidade": 0.311
+    },
+    {
+      "id_estudante": "999",
+      "habilidade": -1.0857
+    },
+    {
+      "id_estudante": "1000",
+      "habilidade": -0.8033
+    }
+  ]
+}

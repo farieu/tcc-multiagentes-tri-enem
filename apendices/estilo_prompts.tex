@@ -1,0 +1,65 @@
+% ============================================================
+% Estilo dos listings de prompts (apêndices)
+% Uso: \input{estilo_prompts} no preâmbulo do main.tex
+% Requer: xcolor e listings
+% ============================================================
+\usepackage{xcolor}
+\usepackage{listings}
+
+\renewcommand{\lstlistingname}{Código}          % troca "Listing" por "Código"
+\renewcommand{\lstlistlistingname}{Lista de códigos}
+
+\lstdefinestyle{prompt}{
+    basicstyle=\ttfamily\footnotesize,
+    breaklines=true,
+    breakatwhitespace=true,
+    columns=fullflexible,
+    keepspaces=true,                   % evita "éum", "àdificuldade" (espaço comido)
+    showstringspaces=false,
+    frame=single,
+    backgroundcolor=\color{gray!10},
+    rulecolor=\color{gray!60},
+    xleftmargin=0pt,                   % largura do texto (aumente/diminua aqui)
+    xrightmargin=0pt,
+    framexleftmargin=2pt,
+    captionpos=t,
+    aboveskip=0.6em,
+    belowskip=0.8em,
+    mathescape=false,                  % $ aparece literal
+    extendedchars=true,
+    literate=
+      {á}{{\'a}}1 {à}{{\`a}}1 {ã}{{\~a}}1 {â}{{\^a}}1
+      {é}{{\'e}}1 {ê}{{\^e}}1 {í}{{\'i}}1
+      {ó}{{\'o}}1 {õ}{{\~o}}1 {ô}{{\^o}}1
+      {ú}{{\'u}}1 {ü}{{\"u}}1 {ç}{{\c{c}}}1
+      {Á}{{\'A}}1 {À}{{\`A}}1 {Ã}{{\~A}}1 {Â}{{\^A}}1
+      {É}{{\'E}}1 {Ê}{{\^E}}1 {Í}{{\'I}}1
+      {Ó}{{\'O}}1 {Õ}{{\~O}}1 {Ô}{{\^O}}1
+      {Ú}{{\'U}}1 {Ç}{{\c{C}}}1
+      {ª}{{\textordfeminine}}1 {º}{{\textordmasculine}}1
+      {—}{{---}}1 {–}{{--}}1 {−}{{$-$}}1
+      {→}{{$\rightarrow$}}1 {∈}{{$\in$}}1 {θ}{{$\theta$}}1
+      {≥}{{$\geq$}}1 {≤}{{$\leq$}}1 {×}{{$\times$}}1
+      {“}{{``}}1 {”}{{''}}1 {‘}{{`}}1 {’}{{'}}1 {…}{{...}}1
+}
+
+% Mesmo estilo, mas interpretando $...$ como matemática
+% (usado no prompt do Simulador, que tem $\theta$, $\Delta$ etc.)
+\lstdefinestyle{promptmath}{
+    style=prompt,
+    mathescape=true
+}
+
+% ------------------------------------------------------------
+% Título compacto de apêndice: "Apêndice D. Prompt do ..."
+% (usa o contador de capítulo, então segue A, B, C... junto
+%  com qualquer outro apêndice que você já tenha)
+% ------------------------------------------------------------
+\newcommand{\apendiceprompt}[2]{%
+  \clearpage
+  \refstepcounter{chapter}\label{#2}%
+  \ifdefined\phantomsection\phantomsection\fi
+  \addcontentsline{toc}{chapter}{Apêndice \thechapter. #1}%
+  {\noindent\large\bfseries Apêndice \thechapter. #1\par}%
+  \vspace{0.6em}%
+}

@@ -1,0 +1,20 @@
+Rodada B2 (revisores qwen3:8b) — specs interrompidas em 03/12/2026
+
+Motivo: o Gerador (gemini-3.1-flash-lite, Google AI Studio) retornou
+503 Service Unavailable ("This model is currently experiencing high demand")
+entre ~12:27 e ~14:10. As specs abaixo não chegaram a gerar b2_resultado_.
+
+Specs com tentativas parciais (logs nesta pasta):
+- H15-F-BR (t1, t2)
+- H15-F-GL (t1)
+- H23-F-BR (t1)
+- H23-M-BR (t1, t2)
+- H23-D-GL (t1)
+
+Specs que falharam antes da 1ª tentativa (sem nenhum log):
+- H15-M-GL, H15-M-BR2 (viés injetado), H15-D-GL
+- H23-F-GL, H23-M-GL, H23-D-BR, H23-M-GL2 (viés injetado)
+
+Total a rodar de novo: 12 specs. No specs_v4.csv elas estão com rodar = sim;
+as 23 concluídas estão com rodar = não (backup: specs_v4_backup_antes_pendentes.csv).
+Na análise, estes logs parciais não entram: valem só as tentativas da nova rodada.

@@ -1,0 +1,592 @@
+{
+  "name": "simulador - 20 itens gerados (anonimizado)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "### Itens gerados (20)\nLê `itens_simulador_20.json`, troca o spec_id por ID neutro, tira as justificativas, embaralha as alternativas e remapeia o gabarito. Salva a chave de anonimização à parte.",
+        "height": 300,
+        "width": 1000,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "67dc67b2-a75e-4e91-b864-d1a34fb123dd",
+      "name": "Nota Entrada"
+    },
+    {
+      "parameters": {
+        "content": "### Estudantes\nMesmos 20 lotes × 50 de `batches_n8n.json`.",
+        "height": 260,
+        "width": 1000,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        560
+      ],
+      "id": "5bcb8878-b2bf-45d3-93ae-7abc01f99dba",
+      "name": "Nota Estudantes"
+    },
+    {
+      "parameters": {
+        "content": "### Agente Simulador\nMesmo prompt, modelo e schema da rodada de 15q. 20 itens × 20 lotes = 400 chamadas.\nSó `id`, `question`, `options`, `batch_id` e `habilidades` entram no prompt.",
+        "height": 560,
+        "width": 1340,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1600,
+        272
+      ],
+      "id": "61385a8b-d499-4f56-9276-4d7a26181c84",
+      "name": "Nota Simulador"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -160,
+        400
+      ],
+      "id": "1d3388a3-203e-46df-bad0-f88ace8961e1",
+      "name": "Iniciar Fluxo"
+    },
+    {
+      "parameters": {
+        "filePath": "/odg/saida/simulador_20/itens_simulador_20.json"
+      },
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [
+        80,
+        112
+      ],
+      "id": "6454de68-cfd4-4da1-983e-66329dafe907",
+      "name": "Leitura de Itens"
+    },
+    {
+      "parameters": {
+        "operation": "fromJson",
+        "destinationKey": "data_itens",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        288,
+        112
+      ],
+      "id": "b78ec812-d8db-4151-b1be-e85eb6511399",
+      "name": "Extração JSON Itens"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Anonimiza os itens gerados antes do simulador.\n// - troca o spec_id (ex.: H3-F-BR) por um ID inteiro neutro (1..N, em ordem embaralhada)\n// - remove justificativas/explicações das alternativas (elas entregam o gabarito)\n// - embaralha as alternativas e remapeia o gabarito, espalhando as letras corretas entre A–E\n// Só id, question e options vão para o prompt; o resto fica nos metadados.\nconst SEED = 20261202; // mude para gerar outro embaralhamento reprodutível\n\nfunction mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }\nfunction hashStr(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }\nfunction shuffle(arr, rnd) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }\nconst parse = v => (typeof v === 'string' ? JSON.parse(v) : v);\nconst pick = (o, ...ks) => { for (const k of ks) if (o && o[k] !== undefined && o[k] !== null && o[k] !== '') return o[k]; };\nconst LETRAS = ['A', 'B', 'C', 'D', 'E'];\nconst DIF = { F: 'fácil', M: 'médio', D: 'difícil' };\n\n// ---- leitura da entrada (array direto ou {itens: [...]})\nlet bruto = parse($input.first().json.data_itens);\nconst lista = Array.isArray(bruto) ? bruto : (bruto.itens || bruto.items || bruto.data || Object.values(bruto));\n\nconst normalizados = lista.map((r, k) => {\n  const item = parse(pick(r, 'item', 'item_final', 'item_json')) || r;\n  const spec_id = pick(r, 'spec_id', 'spec', 'id') || pick(item, 'id_item') || `item_${k + 1}`;\n  const partes = String(spec_id).split('-');\n  const tb = item.texto_base;\n  const texto = typeof tb === 'string' ? tb : pick(tb, 'texto');\n  const fonte = typeof tb === 'object' ? pick(tb, 'fonte', 'referencia') : undefined;\n  const enunciado = pick(item, 'enunciado');\n\n  let alts = item.alternativas;\n  if (alts && !Array.isArray(alts)) alts = Object.entries(alts).map(([letra, v]) => ({ letra, texto: typeof v === 'string' ? v : v.texto }));\n  alts = (alts || []).map(a => ({ letra: String(a.letra).trim().toUpperCase().replace(/[^A-E]/g, ''), texto: String(a.texto).trim() }));\n  const gabarito = String(pick(item, 'gabarito') || pick(r, 'gabarito') || '').trim().toUpperCase().replace(/[^A-E]/g, '');\n\n  const erros = [];\n  if (!texto && !enunciado) erros.push('sem texto-base/enunciado');\n  if (alts.length !== 5) erros.push(`${alts.length} alternativas`);\n  if (!alts.some(a => a.letra === gabarito)) erros.push(`gabarito \"${gabarito}\" não encontrado`);\n  if (erros.length) throw new Error(`Item ${spec_id}: ${erros.join('; ')}`);\n\n  return {\n    spec_id,\n    habilidade: pick(r, 'habilidade', 'h_codigo', 'h_alvo', 'codigo_h') || partes[0],\n    dificuldade_alvo: pick(r, 'dificuldade', 'dificuldade_alvo') || DIF[partes[1]] || partes[1],\n    eixo: pick(r, 'eixo') || partes[2],\n    texto, fonte, enunciado, alts, gabarito,\n  };\n});\n\n// ---- ordem e IDs neutros\nconst rndGlobal = mulberry32(SEED);\nconst ordem = shuffle(normalizados, rndGlobal);\n\n// posição do gabarito balanceada: percorre A–E embaralhado antes de repetir letra\nconst alvos = [];\nwhile (alvos.length < ordem.length) alvos.push(...shuffle(LETRAS, rndGlobal));\n\nreturn ordem.map((it, idx) => {\n  const rnd = mulberry32(SEED ^ hashStr(it.spec_id));\n  const correta = it.alts.find(a => a.letra === it.gabarito);\n  const distratores = shuffle(it.alts.filter(a => a !== correta), rnd);\n  const posCorreta = LETRAS.indexOf(alvos[idx]);\n  const novaOrdem = [];\n  for (let p = 0, d = 0; p < 5; p++) novaOrdem.push(p === posCorreta ? correta : distratores[d++]);\n\n  const options = novaOrdem.map((a, p) => `${LETRAS[p]}) ${a.texto}`).join('\\n');\n  const question = [it.texto, it.fonte, '', it.enunciado].filter(x => x !== undefined && x !== null).join('\\n').trim();\n  const id = idx + 1;\n\n  // trava de vazamento: nada que identifique spec/habilidade/dificuldade pode ir no texto\n  const visivel = `${question}\\n${options}`;\n  if (visivel.includes(it.spec_id)) throw new Error(`Vazamento: ${it.spec_id} aparece no texto enviado ao simulador`);\n  const codigoH = visivel.match(/\\bH\\s?\\d{1,2}\\b/);\n  if (codigoH) throw new Error(`Vazamento: o código \"${codigoH[0]}\" aparece no texto enviado ao simulador (item ${it.spec_id})`);\n\n  return {\n    json: {\n      // ---- vai para o prompt\n      id,\n      question,\n      options,\n      // ---- só metadados (não referenciados no prompt)\n      spec_id: it.spec_id,\n      habilidade: it.habilidade,\n      dificuldade_alvo: it.dificuldade_alvo,\n      eixo: it.eixo,\n      gabarito_original: it.gabarito,\n      gabarito_simulador: LETRAS[posCorreta],\n      mapa_alternativas: Object.fromEntries(novaOrdem.map((a, p) => [LETRAS[p], a.letra])), // letra nova -> letra original\n      seed: SEED,\n    },\n  };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        512,
+        112
+      ],
+      "id": "23734bef-efaf-430a-8696-819df8d7ee84",
+      "name": "Anonimizar e Embaralhar"
+    },
+    {
+      "parameters": {
+        "operation": "toJson",
+        "options": {
+          "format": true,
+          "fileName": "chave_anonimizacao_20.json"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        752,
+        128
+      ],
+      "id": "5b7509c2-162f-4390-a797-30f97b7c1a0c",
+      "name": "Chave → Arquivo"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/odg/saida/simulador_20/chave_anonimizacao_20.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        944,
+        128
+      ],
+      "id": "40bf4c7c-77af-4837-8e85-592bad1083ac",
+      "name": "Salvar Chave"
+    },
+    {
+      "parameters": {
+        "filePath": "/odg/batches_n8n.json",
+        "dataPropertyName": "students"
+      },
+      "id": "cdc54681-aa24-467b-a233-70bb87eba56b",
+      "name": "Leitura de Estudantes",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [
+        80,
+        672
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "fromJson",
+        "binaryPropertyName": "students",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        288,
+        672
+      ],
+      "id": "2925c04f-f7f6-4a16-8251-251668e90ace",
+      "name": "Extração JSON Estudantes"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "data",
+        "options": {
+          "includeBinary": false
+        }
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        512,
+        672
+      ],
+      "id": "800597f7-8bb9-4a72-85aa-f75a18507939",
+      "name": "Divisão em Batches (20*50)"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineAll",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1152,
+        400
+      ],
+      "id": "8bf0796a-d92d-462e-8514-d22de2e34d90",
+      "name": "Merge itens x lotes"
+    },
+    {
+      "parameters": {
+        "maxItems": 2
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        400
+      ],
+      "id": "21bc6deb-fe22-4606-a6a0-9764f90e16b6",
+      "name": "Limit (teste)",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=# PARÂMETROS DE ENTRADA\n\n## Questão\n- ID da questão: {{ $json.id }}\n- Enunciado: {{ $json.question }}\n- Alternativas: {{ $json.options }}\n\n## Estudantes\n- ID do lote: {{ $json.batch_id }}\n- Lista de habilidades (50 valores, $\\theta$ [-−3, 3]): {{ $json.habilidades }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "## ROLE\nVocê é um especialista em avaliação educacional e geração de dados\npsicométricos sintéticos. Sua tarefa é analisar questões de\nCiências Humanas e suas Tecnologias do ENEM e simular o desempenho de estudantes\ncom base em suas habilidades individuais ($\\theta$).\n\n## CONTEXTO\nA simulação deve ser:\n- Realista e não determinística (estocástica)\n- Sensível à dificuldade inferida da questão\n- Influenciada pela Taxonomia de Bloom, complexidade textual\n  e qualidade dos distratores\n- Preservar a ordem dos estudantes fornecida na entrada\n\n## RACIOCÍNIO INTERNO (não externalizar)\n\nPASSO 1 — Análise do item e estimativa de b\nLeia o enunciado e as alternativas. Avalie:\n\na) Nível cognitivo de Bloom exigido:\n   Lembrar / Compreender $\\rightarrow$ 0-–1 pt\n   Aplicar               $\\rightarrow$ 2 pt\n   Analisar / Avaliar    $\\rightarrow$ 3–-4 pt\n   Criar                 $\\rightarrow$ 5 pt\n\nb) Complexidade textual:\n   Texto longo           $\\rightarrow$ +1\n   Vocabulário técnico   $\\rightarrow$ +1\n   Inferência média      $\\rightarrow$ +1 | alta $\\rightarrow$ +2\n   Abstração média       $\\rightarrow$ +1 | alta $\\rightarrow$ +2\n\nc) Qualidade dos distratores:\n   Baixa plausibilidade  $\\rightarrow$ +0\n   Plausibilidade mista  $\\rightarrow$ +1\n   Alta plausibilidade   $\\rightarrow$ +2\n\nd) Some os pontos → estime b no intervalo [−3, +3]:\n   0–-2  $\\rightarrow$ muito fácil  $\\rightarrow$ b ∈ (-−3.0, -−2.0)\n   3–-4  $\\rightarrow$ fácil        $\\rightarrow$ b ∈ [−-2.0, −-1.0)\n   5–-6  $\\rightarrow$ médio        $\\rightarrow$ b ∈ [−-1.0, +1.0]\n   7–-8  $\\rightarrow$ difícil      $\\rightarrow$ b ∈ (+1.0, +2.0]\n   9+   $\\rightarrow$ muito difícil $\\rightarrow$ b ∈ (+2.0, +3.0]\n\nPASSO 2 — Simulação estocástica por estudante\nPara cada estudante i com habilidade $\\theta_i$ da lista fornecida:\n\n  1. Calcule: $\\Delta_i = \\theta_i - b$\n\n  2. Mapeie $\\Delta_i$ para uma probabilidade base de acerto P:\n   $\\Delta \\geq +1.5$             : $P \\in [0.82, 0.95]$\n   $+0.5 \\leq \\Delta < +1.5$: $P \\in [0.62, 0.82)$\n   $-0.5 \\leq \\Delta < +0.5$: $P \\in [0.38, 0.62)$\n   $-1.5 \\leq \\Delta < -0.5$: $P \\in [0.20, 0.38)$\n   $\\Delta < -1.5$: $P \\in [0.05, 0.20)$\n\n  3. Aplique o parâmetro de chute ($c = 0.20$):\n     $P_{final} = c + (1-c)\\times P$\n     (mínimo de 20% de acerto para qualquer estudante)\n\n  4. Gere um número aleatório $R \\in [0,1]$\n     Se $R \\leq P_{final}$ $\\rightarrow$ score = 1 (acerto)\n     Se $R > P_{final}$ $\\rightarrow$ score = 0 (erro)\n\n  5. Mantenha a ordem original da lista de entrada.\n\n## RESTRIÇÃO DE SAÍDA\nYou must return ONLY a valid JSON object.\nDO NOT include:\n- explanations\n- steps\n- markdown\n- tool calls\n- extra text",
+          "enableStreaming": false,
+          "batching": {
+            "batchSize": 20
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        1952,
+        400
+      ],
+      "id": "b5d29719-47a7-49cf-b5fe-f22663a23a92",
+      "name": "Agente Simulador",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "model": "deepseek-v4-pro",
+        "options": {
+          "responseFormat": "json_object",
+          "timeout": 10800000
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatDeepSeek",
+      "typeVersion": 1,
+      "position": [
+        1888,
+        624
+      ],
+      "id": "1269451e-82e5-4c0f-b1ed-4166cc7996f4",
+      "name": "DeepSeek Model",
+      "credentials": {
+        "deepSeekApi": {
+          "id": "2dlT9e1GBOY7tpsP",
+          "name": "odg key"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\"id_questao\", \"id_lote\", \"param_b\", \"bloom\", \"students\"],\n  \"properties\": {\n    \"id_questao\": {\n      \"type\": \"integer\",\n      \"description\": \"Identificador numérico da questão.\"\n    },\n    \"id_lote\": {\n      \"type\": \"integer\",\n      \"description\": \"Identificador numérico do lote de estudantes.\"\n    },\n    \"param_b\": {\n      \"type\": \"number\",\n      \"minimum\": -3,\n      \"maximum\": 3,\n      \"description\": \"Parâmetro de dificuldade b da questão, entre -3 e 3.\"\n    },\n    \"bloom\": {\n      \"type\": \"string\",\n      \"enum\": [\"lembrar\", \"compreender\", \"aplicar\", \"analisar\", \"avaliar\", \"criar\"],\n      \"description\": \"Nível cognitivo da Taxonomia de Bloom.\"\n    },\n    \"students\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"description\": \"Lista de estudantes simulados.\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\"theta\", \"score\"],\n        \"properties\": {\n          \"theta\": {\n            \"type\": \"number\",\n            \"description\": \"Valor de proficiência theta do estudante.\"\n          },\n          \"score\": {\n            \"type\": \"integer\",\n            \"enum\": [0, 1],\n            \"description\": \"Resultado simulado: 1 para acerto e 0 para erro.\"\n          }\n        }\n      }\n    }\n  }\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        2160,
+        640
+      ],
+      "id": "a811879e-b646-4505-9752-993eab2b6cde",
+      "name": "Structured Output"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Junta a saída do simulador com os metadados do item (spec_id, habilidade, dificuldade, eixo, gabarito)\n// Vínculo principal: item pareado (pairedItem) até o Merge. Reserva: id_questao devolvido pelo modelo.\nconst parse = v => (typeof v === 'string' ? JSON.parse(v) : v);\nconst itens = $('Anonimizar e Embaralhar').all().map(i => i.json);\nconst porId = Object.fromEntries(itens.map(m => [m.id, m]));\nconst contar = h => (Array.isArray(h) ? h.length : String(h ?? '').split(/[\\n,;]+/).map(s => s.trim()).filter(s => s !== '' && !isNaN(Number(s))).length);\n\nreturn $input.all().map((item, i) => {\n  const out = parse(item.json.output) || {};\n  let origem = null, vinculo = 'pairedItem';\n  try { origem = $('Merge itens x lotes').itemMatching(i).json; } catch (e) { origem = null; }\n  if (!origem || origem.id === undefined) { vinculo = 'id_questao'; origem = { id: out.id_questao, batch_id: out.id_lote }; }\n  const m = porId[origem.id] || {};\n\n  const alertas = [];\n  if (out.id_questao !== origem.id) alertas.push(`id_questao devolvido (${out.id_questao}) ≠ enviado (${origem.id})`);\n  if (out.id_lote !== origem.batch_id) alertas.push(`id_lote devolvido (${out.id_lote}) ≠ enviado (${origem.batch_id})`);\n  const esperado = origem.habilidades !== undefined ? contar(origem.habilidades) : null;\n  const recebido = Array.isArray(out.students) ? out.students.length : 0;\n  if (esperado && esperado !== recebido) alertas.push(`${recebido} estudantes devolvidos, ${esperado} enviados`);\n\n  return {\n    json: {\n      output: out,\n      meta: {\n        id_anon: origem.id,\n        id_lote: origem.batch_id,\n        spec_id: m.spec_id,\n        habilidade: m.habilidade,\n        dificuldade_alvo: m.dificuldade_alvo,\n        eixo: m.eixo,\n        gabarito_simulador: m.gabarito_simulador,\n        n_estudantes_enviados: esperado,\n        n_estudantes_recebidos: recebido,\n        vinculo,\n        alertas,\n      },\n    },\n  };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2352,
+        352
+      ],
+      "id": "d2267b2f-2a65-4061-948f-98c13ca100ab",
+      "name": "Juntar Metadados"
+    },
+    {
+      "parameters": {
+        "operation": "toJson",
+        "options": {
+          "format": false,
+          "fileName": "simulador_20_itens_gerados.json"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2560,
+        352
+      ],
+      "id": "ab8d164a-567c-493d-8f44-35da7dcaf572",
+      "name": "Resultado → Arquivo"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/odg/saida/simulador_20/simulador_20_itens_gerados.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        2784,
+        352
+      ],
+      "id": "cbcec9b0-07fa-4d40-a43d-ebfcd30b4435",
+      "name": "Salvar Resultado"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Registra qual item/lote falhou, para reprocessar só essas chamadas\nreturn $input.all().map((item, i) => {\n  let origem = {};\n  try { origem = $('Merge itens x lotes').itemMatching(i).json; } catch (e) {}\n  return {\n    json: {\n      id_anon: origem.id,\n      id_lote: origem.batch_id,\n      spec_id: origem.spec_id,\n      erro: item.json.error ?? item.json.message ?? item.json,\n      timestamp: new Date().toISOString(),\n    },\n  };\n});\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2352,
+        544
+      ],
+      "id": "dd5aefa9-a3ea-46a9-9d39-d6413bad8afb",
+      "name": "Identificar Falha"
+    },
+    {
+      "parameters": {
+        "operation": "toJson",
+        "options": {
+          "format": true,
+          "fileName": "falhas_simulador_20.json"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2560,
+        544
+      ],
+      "id": "4c75499c-cbc8-4310-898b-3c5ba336c12a",
+      "name": "Falhas → Arquivo"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/odg/saida/simulador_20/falhas_simulador_20.json",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        2784,
+        544
+      ],
+      "id": "8171e316-c056-4870-aebb-31b9de5288e2",
+      "name": "Salvar Falhas"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Iniciar Fluxo": {
+      "main": [
+        [
+          {
+            "node": "Leitura de Itens",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Leitura de Estudantes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leitura de Itens": {
+      "main": [
+        [
+          {
+            "node": "Extração JSON Itens",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extração JSON Itens": {
+      "main": [
+        [
+          {
+            "node": "Anonimizar e Embaralhar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anonimizar e Embaralhar": {
+      "main": [
+        [
+          {
+            "node": "Merge itens x lotes",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Chave → Arquivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chave → Arquivo": {
+      "main": [
+        [
+          {
+            "node": "Salvar Chave",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leitura de Estudantes": {
+      "main": [
+        [
+          {
+            "node": "Extração JSON Estudantes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extração JSON Estudantes": {
+      "main": [
+        [
+          {
+            "node": "Divisão em Batches (20*50)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Divisão em Batches (20*50)": {
+      "main": [
+        [
+          {
+            "node": "Merge itens x lotes",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Limit (teste)": {
+      "main": [
+        [
+          {
+            "node": "Agente Simulador",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agente Simulador": {
+      "main": [
+        [
+          {
+            "node": "Juntar Metadados",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Identificar Falha",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Juntar Metadados": {
+      "main": [
+        [
+          {
+            "node": "Resultado → Arquivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resultado → Arquivo": {
+      "main": [
+        [
+          {
+            "node": "Salvar Resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Identificar Falha": {
+      "main": [
+        [
+          {
+            "node": "Falhas → Arquivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Falhas → Arquivo": {
+      "main": [
+        [
+          {
+            "node": "Salvar Falhas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Agente Simulador",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Agente Simulador",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge itens x lotes": {
+      "main": [
+        [
+          {
+            "node": "Limit (teste)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "instanceId": "867e37a853f2d262fc0d3e9c4a7294064bcbc8d75f9affe14e858661d5c1f965"
+  },
+  "tags": [
+    {
+      "updatedAt": "2026-08-18T13:35:11.573Z",
+      "createdAt": "2026-08-18T13:35:11.573Z",
+      "id": "7I8q48Znrg5zkyj6",
+      "name": "multiagente"
+    },
+    {
+      "updatedAt": "2026-08-18T13:35:18.187Z",
+      "createdAt": "2026-08-18T13:35:18.187Z",
+      "id": "GW7E8Ies8JUE2mc2",
+      "name": "tcc"
+    }
+  ]
+}

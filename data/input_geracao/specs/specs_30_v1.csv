@@ -1,0 +1,31 @@
+spec_id,par_id,componente,h_codigo,dificuldade_alvo,bloom_alvo,eixo,contexto,item_injetado,rodar
+H3-F-BR,H3-F,história,H3,facil,entender,brasil/nordeste,Maracatu de baque virado no Recife atual e suas origens nas coroações de reis do Congo no período colonial,,sim
+H3-F-US,H3-F,história,H3,facil,entender,eua/global,Jazz em Nova Orleans atual e suas origens nas reuniões musicais de escravizados na Congo Square no século XIX,,sim
+H3-M-BR,H3-M,história,H3,medio,analisar,brasil/nordeste,Literatura de cordel e repente no Nordeste atual e suas raízes nas tradições orais ibéricas e na cultura sertaneja,,sim
+H3-M-US,H3-M,história,H3,medio,analisar,eua/global,"Hip-hop no Bronx, a partir dos anos 1970, e suas raízes nas tradições orais afro-diaspóricas",,sim
+H3-D-BR,H3-D,história,H3,dificil,avaliar,brasil/nordeste,Candomblé na Bahia atual e o processo histórico de perseguição e resistência das religiões de matriz africana,,sim
+H3-D-US,H3-D,história,H3,dificil,avaliar,eua/global,Práticas religiosas afro-americanas em Nova Orleans atual e o processo histórico de repressão às religiões de escravizados,,sim
+H5-F-BR,H5-F,geografia,H5,facil,entender,brasil/nordeste,Centro histórico de Olinda (PE) como patrimônio cultural reconhecido pela UNESCO,,sim
+H5-F-US,H5-F,geografia,H5,facil,entender,eua/global,Taos Pueblo (Novo México) como patrimônio cultural indígena reconhecido pela UNESCO,,sim
+H5-M-BR,H5-M,geografia,H5,medio,analisar,brasil/nordeste,Pinturas rupestres da Serra da Capivara (PI) como patrimônio dos primeiros grupos humanos da América do Sul,,sim
+H5-M-US,H5-M,geografia,H5,medio,analisar,eua/global,Habitações em penhascos de Mesa Verde (Colorado) como patrimônio dos povos ancestrais Pueblo,,sim
+H5-D-BR,H5-D,geografia,H5,dificil,avaliar,brasil/nordeste,Comunidades quilombolas do Nordeste e as disputas pelo reconhecimento de seu patrimônio cultural imaterial,,sim
+H5-D-US,H5-D,geografia,H5,dificil,avaliar,eua/global,Comunidades Gullah Geechee da costa da Carolina do Sul e da Geórgia e as disputas pelo reconhecimento de seu patrimônio cultural,,sim
+H11-F-BR,H11-F,geografia,H11,facil,entender,brasil/nordeste,Feira de Caruaru (PE) e as práticas de comércio popular no Agreste ao longo do século XX,,sim
+H11-F-US,H11-F,geografia,H11,facil,entender,eua/global,French Market de Nova Orleans e as práticas de comércio popular ao longo do século XX,,sim
+H11-M-BR,H11-M,geografia,H11,medio,analisar,brasil/nordeste,Migração nordestina para São Paulo entre 1950 e 1970 e as redes de sociabilidade formadas pelos migrantes,,sim
+H11-M-US,H11-M,geografia,H11,medio,analisar,eua/global,Grande Migração afro-americana do Sul para Chicago entre 1916 e 1970 e as redes de sociabilidade formadas pelos migrantes,,sim
+H11-D-BR,H11-D,geografia,H11,dificil,avaliar,brasil/nordeste,Retirantes das secas no Ceará (1877–1879 e 1932) e os campos de contenção criados para impedir sua chegada a Fortaleza,,sim
+H11-D-US,H11-D,geografia,H11,dificil,avaliar,eua/global,Migrantes do Dust Bowl na Califórnia nos anos 1930 e as barreiras criadas para impedir sua entrada no estado,,sim
+H15-F-BR,H15-F,história,H15,facil,entender,brasil/nordeste,"Cangaço no sertão nordestino (1920–1938) e o conflito entre cangaceiros, coronéis e forças volantes",,sim
+H15-F-US,H15-F,história,H15,facil,entender,eua/global,"Conflitos no Velho Oeste dos EUA (1870–1890) entre fora da lei, grandes fazendeiros e forças da lei locais",,sim
+H15-M-BR,H15-M,história,H15,medio,analisar,brasil/nordeste,Ligas Camponesas em Pernambuco (1955–1964) e o conflito entre trabalhadores rurais e proprietários de terra,,sim
+H15-M-US,H15-M,história,H15,medio,analisar,eua/global,"Greve dos trabalhadores rurais de Delano, Califórnia (1965–1970), e o conflito entre trabalhadores e produtores de uva",,sim
+H15-D-BR,H15-D,história,H15,dificil,avaliar,brasil/nordeste,Guerra de Canudos (1896–1897) e o conflito entre o arraial de Belo Monte e o Estado republicano,,sim
+H15-D-US,H15-D,história,H15,dificil,avaliar,eua/global,Massacre de Wounded Knee (1890) e o conflito entre os Lakota e o Exército dos EUA,,sim
+H23-F-BR,H23-F,história,H23,facil,entender,brasil/nordeste,Constituição Federal de 1988 e a garantia de direitos fundamentais de cidadania,,sim
+H23-F-US,H23-F,história,H23,facil,entender,eua/global,Bill of Rights (1791) e a garantia de direitos individuais na Constituição dos EUA,,sim
+H23-M-BR,H23-M,história,H23,medio,analisar,brasil/nordeste,Conquista do voto feminino no Brasil (Código Eleitoral de 1932) e a ampliação da cidadania política,,sim
+H23-M-US,H23-M,história,H23,medio,analisar,eua/global,"Conquista do voto feminino nos EUA (19ª Emenda, 1920) e a ampliação da cidadania política",,sim
+H23-D-BR,H23-D,história,H23,dificil,avaliar,brasil/nordeste,"Lei de Anistia de 1979 e o debate ético sobre justiça, memória e responsabilização pela ditadura militar",,sim
+H23-D-US,H23-D,história,H23,dificil,avaliar,eua/global,Confinamento de nipo-americanos (1942) e o debate ético sobre reparação no Civil Liberties Act de 1988,,sim

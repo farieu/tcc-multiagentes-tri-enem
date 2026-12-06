@@ -1,0 +1,19 @@
+4.2
+
+A Tabela \ref{tab:custos} apresenta o consumo de tokens e os custos de inferência dos quatro cenários avaliados. No modelo Flash, a adoção do formato TOON reduziu em $25{,}22\%$ os tokens de entrada, sem impacto expressivo no total geral, dado o aumento da saída --- comportamento atribuído à maior verbosidade do modelo ao seguir a gramática tabular do TOON. O Pro demonstrou redução mais consistente tanto na entrada quanto na saída, resultando em economia total de $24,64\%$ nos \textit{tokens}.
+
+A análise dos custos computacionais evidencia que o formato emergente TOON apresentou vantagem operacional consistente em relação ao JSON em ambos os modelos. Embora no Flash V4, a diferença no consumo seja modesta, no modelo Pro o impacto foi substancial, consumindo aproximadamente $781{.}000$ \textit{tokens} a menos que o JSON, correspondendo a uma redução de cerca de $25\%$ no volume total. 
+
+Projetada para cenários de calibração em larga escala, essa diferença torna-se economicamente relevante. Considerando que, conforme demonstrado na PP01, a adoção do formato TOON não implicou perda expressiva de fidelidade em relação ao JSON --- com variações pontuais e sem padrão sistemático de degradação ---, os resultados sugerem a possibilidade de reduzir o custo operacional sem comprometer a capacidade dos modelos em reproduzir a lógica de resposta, reforçando o TOON como uma alternativa emergente e viável para simulações.
+
+
+
+
+opcao 2
+
+
+A Tabela \ref{tab:custos} apresenta o consumo de tokens e os custos de inferência dos quatro cenários avaliados. A adoção do formato TOON propiciou uma redução consistente no volume de tokens de entrada em ambas as arquiteturas, situando-se de forma estável no patamar de $25\%$ de economia, ratificada pelo baixo Coeficiente de Variação (CV) registrado ao longo das inferências, o que evidencia a estabilidade da abordagem proposta.
+
+Contudo, observou-se divergência entre os modelos nos tokens de saída. No Flash, apesar de reduzir os \textit{tokens} de entrada, não houve impacto expressivo no total geral dado o incremento no volume de saída, o que indica menor eficiência desse componente em aderir a gramática tabular proposta. O Pro demonstrou redução mais consistente na aderência sintática, reduzindo tanto na entrada quanto na saída. Em termos absolutos, essa otimização apresentou uma economia de aproximadamente $781{.}000$ \textit{tokens} em relação do formato JSON.
+
+Desse modo, a utilização do formato TOON configura-se como uma alternativa viável e economicamente escalável para cenários de calibração em larga escala. Conforme evidenciado na PP01, a compactação dos dados não acarretou perda expressiva de fidelidade ou padrões sistemáticos de degradação nas respostas. Os resultados sugerem a viabilidade do uso em mitigar o custo operacional de inferência sem comprometer a capacidade dos modelos em reproduzir a lógica de resposta e fidelidade nas simulações.

@@ -1,0 +1,9 @@
+{
+  "versao_pipeline": "B2-revisores-qwen3-8b",
+  "spec_id": "H5-M-GL2",
+  "status": "aprovado",
+  "tentativas": 1,
+  "item_final": "{\"texto_base\":{\"texto\":\"A partir da década de 1970, artistas aborígenes da Austrália central passaram a transpor para telas acrílicas os padrões de pontos e linhas usados em pinturas corporais e no chão para narrar histórias ancestrais ligadas ao território. Em poucas décadas, essas obras passaram a integrar acervos de museus e galerias internacionais.\",\"tipo\":\"elaborado\"},\"enunciado\":\"Produzidas por povos que ainda conservam um modo de vida próximo ao da pré-história, essas pinturas ganharam espaço em museus. A valorização descrita no texto evidencia o\",\"alternativas\":[{\"letra\":\"A\",\"texto\":\"reconhecimento de narrativas ancestrais como arte em novos suportes.\",\"justificativa\":\"Gabarito: responde ao que o texto descreve.\"},{\"letra\":\"B\",\"texto\":\"abandono dos temas tradicionais para atender ao mercado europeu.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"C\",\"texto\":\"troca das pinturas corporais por técnicas de escolas de arte.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"D\",\"texto\":\"uso das telas como registro oficial das fronteiras australianas.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"},{\"letra\":\"E\",\"texto\":\"interesse dos museus por objetos arqueológicos pré-coloniais.\",\"justificativa\":\"Distrator: interpretação sem apoio no texto.\"}],\"gabarito\":\"A\",\"resumo_alteracoes\":\"\"}",
+  "timestamp": "2026-12-03T10:28:42.341Z",
+  "obs": ""
+}

@@ -1,0 +1,32 @@
+\documentclass[10pt,varwidth=16cm,border=0.5pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{amssymb}
+\usepackage[most]{tcolorbox}\usepackage{enumitem}
+\newcommand{\hlr}[1]{\textcolor{red!75!black}{\textbf{#1}}}
+\newcommand{\hlo}[1]{\textcolor{orange!85!black}{\textbf{#1}}}
+\newtcolorbox{quadroitem}[3]{enhanced,width=\linewidth,colback=white,colframe=#1,colbacklower=#1!7,
+  boxrule=0.7pt,arc=2pt,left=6pt,right=6pt,top=5pt,bottom=4pt,
+  fontupper=\sffamily\footnotesize,fontlower=\sffamily\scriptsize\raggedright,
+  fonttitle=\sffamily\bfseries\small,coltitle=white,
+  title={#2\hfill\mdseries\footnotesize #3},
+  segmentation style={solid,draw=#1!60,line width=0.5pt}}
+\begin{document}
+\begin{quadroitem}{green!40!black}{Item aprovado — dificuldade-alvo difícil}{H11 $\cdot$ Avaliar $\cdot$ contexto brasileiro}
+\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{minipage}[t]{0.525\linewidth}\raggedright
+\textbf{Tema:} Quilombo dos Palmares e as práticas de organização e resistência de africanos escravizados no período colonial\par\smallskip
+\textit{O Quilombo dos Palmares não deve ser compreendido como um refúgio de escravizados fugidos, mas como um projeto de sociedade que emergiu no contexto das tensões do período colonial. A Serra da Barriga serviu de palco para a confluência de indivíduos originários de diversas regiões da África, cujas bagagens culturais foram reconfiguradas diante da necessidade de sobrevivência. A estabilidade política e o crescimento demográfico de Palmares dependiam, em grande medida, da mediação entre os conhecimentos agrícolas trazidos pelos africanos, a apropriação de técnicas de defesa e a negociação constante com os povoados coloniais vizinhos, estabelecendo um sistema complexo de trocas que desafiava a lógica do domínio colonial.}\par\smallskip
+O Quilombo dos Palmares, ao longo do século XVII, tornou-se um símbolo de resistência ao sistema colonial. Considerando a complexidade da formação dessa sociedade, como se pode avaliar o papel das práticas culturais e organizacionais dos grupos que compuseram Palmares em relação à sua permanência no tempo e no espaço?
+\end{minipage}\hfill\textcolor{green!40!black!40}{\vrule width 0.4pt}\hfill
+\begin{minipage}[t]{0.445\linewidth}\raggedright
+\begin{enumerate}[leftmargin=1.5em,labelsep=0.4em,itemsep=3pt,topsep=0pt]
+\item[A)] A estrutura política de Palmares configurou-se pela transposição direta de hierarquias de linhagem das sociedades da África Centro-Ocidental, consolidando o poder através da manutenção de tradições ancestrais inalteradas.
+\item[B)] O distanciamento das redes de comércio regional foi a estratégia central para garantir a autonomia produtiva e proteger os recursos coletivos da cobiça dos colonizadores.
+\item[\textbf{C)}] A longevidade do quilombo resultou da capacidade de seus habitantes em sintetizar diferentes tradições culturais e conhecimentos técnicos para adaptar-se ao ambiente da Serra da Barriga. \textcolor{green!45!black}{$\checkmark$}
+\item[D)] A resistência palmarina pautou-se pelo fortalecimento de milícias armadas, priorizando a preparação para o conflito bélico em detrimento da estruturação de sistemas produtivos agrícolas.
+\item[E)] A organização social de Palmares encontrou barreiras para sua manutenção a longo prazo devido às limitações impostas pela geografia da Serra da Barriga e pela fragilidade das redes de comunicação internas.
+\end{enumerate}
+\end{minipage}
+\tcblower
+\textbf{Dificuldade-alvo:} difícil $\cdot$ \textbf{Bloom} alvo Avaliar / revisor Analisar $\cdot$ \textbf{Habilidade} alvo H11 / revisor H11 $\cdot$ \textbf{Gabarito:} C\\\textbf{Trajetória:} 1ª: reprovado (Ética) $\rightarrow$ 2ª: reprovado (Habilidade, Técnica) $\rightarrow$ 3ª: aprovado
+\end{quadroitem}
+\end{document}
